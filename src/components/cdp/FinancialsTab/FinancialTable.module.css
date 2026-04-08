@@ -1,0 +1,92 @@
+/* Shared financial table styles */
+.tableScroll {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+/* Header */
+.table thead tr {
+  background: var(--color-bg-secondary);
+  border-bottom: 2px solid var(--color-border-accent);
+}
+
+.table thead th {
+  padding: var(--space-3) var(--space-4);
+  text-align: right;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.labelCol {
+  text-align: left !important;
+  min-width: 220px;
+  position: sticky;
+  left: 0;
+  background: var(--color-bg-secondary);
+  z-index: 1;
+}
+
+.yearCol { min-width: 110px; }
+
+/* Body rows */
+.table tbody tr {
+  border-bottom: 1px solid var(--color-border-subtle);
+  transition: background var(--transition-fast);
+}
+
+.table tbody tr:hover { background: var(--color-bg-glass-hover); }
+
+.table tbody tr:last-child { border-bottom: none; }
+
+.labelCell {
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+  position: sticky;
+  left: 0;
+  background: var(--color-bg-card);
+  z-index: 1;
+}
+
+.table tbody tr:hover .labelCell { background: var(--color-bg-glass-hover); }
+
+.valueCell {
+  padding: var(--space-3) var(--space-4);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+}
+
+/* Special row types */
+.boldRow .labelCell { font-weight: 700; color: var(--color-text-primary); }
+.boldRow .valueCell { font-weight: 700; color: var(--color-text-primary); }
+.boldRow { background: rgba(255,255,255,0.02); }
+
+.sectionHeader td {
+  padding: var(--space-2) var(--space-4);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-light);
+  background: var(--color-accent-dim);
+  border-top: 1px solid var(--color-border-accent);
+}
+
+/* Value states */
+.positive { color: var(--color-success) !important; }
+.negative { color: var(--color-danger) !important; }
+
+/* Empty state wrapper */
+.emptyWrapper { padding: var(--space-6); }

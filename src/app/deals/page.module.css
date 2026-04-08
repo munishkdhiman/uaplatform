@@ -1,0 +1,20 @@
+.page { display: flex; flex-direction: column; gap: var(--space-6); }
+
+.tableWrap {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.sideBuy { color: var(--color-success); font-weight: 700; font-size: 0.82rem; }
+.sideSell { color: var(--color-danger); font-weight: 700; font-size: 0.82rem; }
+
+.infoBar {
+  text-align: center;
+  padding: var(--space-4);
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-lg);
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}

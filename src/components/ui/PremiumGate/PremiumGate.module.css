@@ -1,0 +1,102 @@
+.gateWrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 120px;
+}
+
+/* Blurred content */
+.blurredContent {
+  filter: blur(7px);
+  user-select: none;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* Frosted overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  z-index: 10;
+  border-radius: inherit;
+}
+
+.lockBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-6) var(--space-8);
+  background: var(--color-bg-glass);
+  border: 1px solid var(--color-border-accent);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-popup);
+  text-align: center;
+  animation: popIn 0.2s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.lockIcon { font-size: 1.8rem; }
+
+.gateLabel {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.gateSubtext {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.ctaBtn {
+  margin-top: var(--space-2);
+  padding: var(--space-2) var(--space-5);
+  border: none;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.loginBtn {
+  background: var(--color-accent);
+  color: white;
+}
+.loginBtn:hover { background: var(--color-accent-light); transform: translateY(-1px); }
+
+.upgradeBtn {
+  background: linear-gradient(135deg, var(--color-gold), #f97316);
+  color: var(--color-bg-base);
+}
+.upgradeBtn:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(245,158,11,0.35); }
+
+/* Compact variant — for inline elements like CIN/PAN */
+.compact { min-height: 32px; }
+.compact .lockBadge {
+  padding: var(--space-2) var(--space-4);
+  flex-direction: row;
+  gap: var(--space-3);
+  border-radius: var(--radius-md);
+}
+.compact .lockIcon { font-size: 0.9rem; }
+.compact .gateLabel { font-size: 0.75rem; }
+.compact .gateSubtext { display: none; }
+.compact .ctaBtn {
+  padding: 2px var(--space-3);
+  font-size: 0.7rem;
+  margin-top: 0;
+}

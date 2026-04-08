@@ -1,0 +1,3001 @@
+{
+    "metadata": {
+        "api_version": "1.3",
+        "last_updated": "2022-10-01",
+        "identifier_changed": false
+    },
+    "data": {
+        "company": {
+            "cin": "U93000HR2012NPL046012",
+            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+            "efiling_status": "Active",
+            "incorporation_date": "2012-05-21",
+            "paid_up_capital": 100000,
+            "sum_of_charges": 0,
+            "authorized_capital": 100000,
+            "active_compliance": "ACTIVE compliant",
+            "cirp_status": null,
+            "lei": {
+                "number": null,
+                "status": null,
+                "registration_date": null,
+                "last_updated_date": null,
+                "next_renewal_date": null
+            },
+            "registered_address": {
+                "full_address": "8th Floor, Building No. 9A   DLF Cyber City Phase - III, Gurgaon, Gurgaon, Haryana - 122002",
+                "address_line1": "8th Floor, Building No. 9A   DLF Cyber City Phase - III",
+                "address_line2": null,
+                "city": "Gurgaon",
+                "pincode": "122002",
+                "state": "Haryana"
+            },
+            "business_address": {
+                "address_line1": "8th Floor, Building No-9A,",
+                "address_line2": "DLF Cyber City, Phase-III",
+                "city": "Gurgaon",
+                "pincode": 122002,
+                "state": "Haryana"
+            },
+            "pan": "AAGCR0591L",
+            "website": null,
+            "classification": "Not For Profit Company",
+            "status": "Unlisted",
+            "next_cin": null,
+            "last_agm_date": "2024-09-23",
+            "last_filing_date": "2024-03-31",
+            "email": "investorpoint@kecrpg.com"
+        },
+        "description": {
+            "desc_thousand_char": "RP Goenka Group of Companies Employees Welfare Association (RGGCEWA), as per its annual filings, is primarily incorporated to manage the funds and grants for social and economical development, advancement and propagation of education, welfare as well as upliftment of the employees of the RPG group companies and their families. RGGCEWA was incorporated in 2012 and has its registered office located in Haryana."
+        },
+        "name_history": [],
+        "authorized_signatories": [
+            {
+                "pan": "ABWPS5920L",
+                "din": "08416983",
+                "name": "NAWAL KISHORE SHARMA",
+                "designation": "Director",
+                "din_status": "Approved",
+                "gender": "Male",
+                "date_of_birth": "1969-09-02",
+                "age": 57,
+                "date_of_appointment": "2019-04-10",
+                "date_of_appointment_for_current_designation": "2019-09-27",
+                "date_of_cessation": null,
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2019-09-27",
+                        "filing_date": null
+                    },
+                    {
+                        "event": null,
+                        "designation_after_event": "Additional Director",
+                        "event_date": "2019-04-10",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "AIEPG2375C",
+                "din": "10149543",
+                "name": "AMIT GOYAL",
+                "designation": "Director",
+                "din_status": "Approved",
+                "gender": "Male",
+                "date_of_birth": "1982-03-09",
+                "age": 44,
+                "date_of_appointment": "2023-06-09",
+                "date_of_appointment_for_current_designation": "2023-08-03",
+                "date_of_cessation": null,
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2023-08-03",
+                        "filing_date": null
+                    },
+                    {
+                        "event": null,
+                        "designation_after_event": "Additional Director",
+                        "event_date": "2023-06-09",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "AALPD5772D",
+                "din": "07236810",
+                "name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                "designation": "Director",
+                "din_status": "Approved",
+                "gender": "Male",
+                "date_of_birth": "1972-04-15",
+                "age": 54,
+                "date_of_appointment": "2015-07-29",
+                "date_of_appointment_for_current_designation": "2015-09-30",
+                "date_of_cessation": null,
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2015-09-30",
+                        "filing_date": null
+                    },
+                    {
+                        "event": null,
+                        "designation_after_event": "Additional Director",
+                        "event_date": "2015-07-29",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "AABPK0188N",
+                "din": "00026981",
+                "name": "VIMALKUMAR RAMBALLABH KEJRIWAL",
+                "designation": "Director",
+                "din_status": "Approved",
+                "gender": "Male",
+                "date_of_birth": "1961-02-04",
+                "age": 65,
+                "date_of_appointment": "2014-06-23",
+                "date_of_appointment_for_current_designation": "2014-09-30",
+                "date_of_cessation": "2015-07-29",
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2014-09-30",
+                        "filing_date": null
+                    },
+                    {
+                        "event": null,
+                        "designation_after_event": "Additional Director",
+                        "event_date": "2014-06-23",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "AFRPK4846E",
+                "din": "00431075",
+                "name": "PANKAJ KALANI",
+                "designation": "Director",
+                "din_status": "Approved",
+                "gender": "Male",
+                "date_of_birth": "1972-04-16",
+                "age": 54,
+                "date_of_appointment": "2018-03-29",
+                "date_of_appointment_for_current_designation": "2018-09-28",
+                "date_of_cessation": "2023-09-04",
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2018-09-28",
+                        "filing_date": null
+                    },
+                    {
+                        "event": null,
+                        "designation_after_event": "Additional Director",
+                        "event_date": "2018-03-29",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "AASPG2225P",
+                "din": "00822588",
+                "name": "RAMAWTAR GUPTA",
+                "designation": "Director",
+                "din_status": "Deactivated due to non-filing of DIR-3 KYC",
+                "gender": "Male",
+                "date_of_birth": "1961-12-05",
+                "age": 65,
+                "date_of_appointment": "2012-05-21",
+                "date_of_appointment_for_current_designation": "2012-05-21",
+                "date_of_cessation": "2018-03-29",
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2012-05-21",
+                        "filing_date": null
+                    }
+                ]
+            },
+            {
+                "pan": "ADAPD8726B",
+                "din": "00045622",
+                "name": "VARDHAN VASANT DHARKAR",
+                "designation": "Director",
+                "din_status": "Deactivated due to non-filing of DIR-3 KYC",
+                "gender": "Male",
+                "date_of_birth": "1962-05-27",
+                "age": 64,
+                "date_of_appointment": "2012-05-21",
+                "date_of_appointment_for_current_designation": "2012-05-21",
+                "date_of_cessation": "2014-06-25",
+                "nationality": "India",
+                "dsc_status": null,
+                "dsc_expiry_date": null,
+                "father_name": null,
+                "address": {
+                    "address_line1": null,
+                    "address_line2": null,
+                    "city": null,
+                    "state": null,
+                    "pincode": null,
+                    "country": null
+                },
+                "association_history": [
+                    {
+                        "event": null,
+                        "designation_after_event": "Director",
+                        "event_date": "2012-05-21",
+                        "filing_date": null
+                    }
+                ]
+            }
+        ],
+        "director_network": [
+            {
+                "name": "VIMALKUMAR RAMBALLABH KEJRIWAL",
+                "pan": "AABPK0188N",
+                "din": "00026981",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U55101TN1977PLC007261",
+                            "legal_name": "SPENCER INTERNATIONAL HOTELS LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1977-01-21",
+                            "paid_up_capital": 20524200,
+                            "sum_of_charges": 120000000,
+                            "city": "Chennai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2015-07-15",
+                            "date_of_appointment_for_current_designation": "2015-07-15",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U31506MH2010PTC207498",
+                            "legal_name": "JAY RAILWAY PROJECTS PRIVATE LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "2010-09-07",
+                            "paid_up_capital": 10000000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2010-09-14",
+                            "date_of_appointment_for_current_designation": "2011-09-05",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U99999MH1970GAP014629",
+                            "legal_name": "INDIAN ELECTRICAL AND ELECTRONICS MANUFACFTURERS ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1948-02-25",
+                            "paid_up_capital": 0,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2017-10-30",
+                            "date_of_appointment_for_current_designation": "2017-10-30",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "L45200MH2005PLC152061",
+                            "legal_name": "KEC INTERNATIONAL LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2005-03-18",
+                            "paid_up_capital": 532400000,
+                            "sum_of_charges": 594001650000,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Managing Director",
+                            "date_of_appointment": "2015-07-29",
+                            "date_of_appointment_for_current_designation": "2025-04-01",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U40102MH2008PTC179720",
+                            "legal_name": "KEC POWER INDIA PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2008-03-05",
+                            "paid_up_capital": 4710220,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2008-03-05",
+                            "date_of_appointment_for_current_designation": "2008-03-05",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U74999MH1984PTC033786",
+                            "legal_name": "RAYCHEM-RPG PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1984-08-18",
+                            "paid_up_capital": 30000000,
+                            "sum_of_charges": 4500000000,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2018-06-28",
+                            "date_of_appointment_for_current_designation": "2018-09-27",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "L26100MH1962PLC012406",
+                            "legal_name": "F G P LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1962-06-27",
+                            "paid_up_capital": 118950510,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2005-06-28",
+                            "date_of_appointment_for_current_designation": "2005-06-28",
+                            "date_of_cessation": "2019-03-29"
+                        },
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2014-06-23",
+                            "date_of_appointment_for_current_designation": "2014-09-30",
+                            "date_of_cessation": "2015-07-29"
+                        },
+                        {
+                            "cin": "L40100MH2003PLC138835",
+                            "legal_name": "OCTAV INVESTMENTS LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "2003-01-24",
+                            "paid_up_capital": 30149000,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2005-08-25",
+                            "date_of_appointment_for_current_designation": "2005-08-25",
+                            "date_of_cessation": "2007-08-06"
+                        },
+                        {
+                            "cin": "L28900MH1945PLC004421",
+                            "legal_name": "SUMMIT SECURITIES LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "1945-05-07",
+                            "paid_up_capital": 485079000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2006-01-12",
+                            "date_of_appointment_for_current_designation": "2006-01-12",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U74900MH2016PTC386268",
+                            "legal_name": "KEC SPUR INFRASTRUCTURE PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2016-03-01",
+                            "paid_up_capital": 3000000,
+                            "sum_of_charges": 3350000000,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2021-10-13",
+                            "date_of_appointment_for_current_designation": "2022-06-30",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U40101RJ2015PLC057349",
+                            "legal_name": "ADANI TRANSMISSION BIKANER SIKAR LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2015-09-03",
+                            "paid_up_capital": 445000000,
+                            "sum_of_charges": 1726574500,
+                            "city": "Jaipur",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2015-09-03",
+                            "date_of_appointment_for_current_designation": "2015-09-03",
+                            "date_of_cessation": "2017-10-10"
+                        },
+                        {
+                            "cin": "U27320MH2024PLC432988",
+                            "legal_name": "KEC ASIAN CABLES LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2024-10-01",
+                            "paid_up_capital": 51000000,
+                            "sum_of_charges": 13894745957,
+                            "city": "Mumbai",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2024-10-01",
+                            "date_of_appointment_for_current_designation": "2025-04-01",
+                            "date_of_cessation": null
+                        }
+                    ],
+                    "llps": []
+                }
+            },
+            {
+                "name": "VARDHAN VASANT DHARKAR",
+                "pan": "ADAPD8726B",
+                "din": "00045622",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U31506MH2010PTC207498",
+                            "legal_name": "JAY RAILWAY PROJECTS PRIVATE LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "2010-09-07",
+                            "paid_up_capital": 10000000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2010-09-14",
+                            "date_of_appointment_for_current_designation": "2011-09-05",
+                            "date_of_cessation": "2014-06-25"
+                        },
+                        {
+                            "cin": "U64200MH2008PTC184541",
+                            "legal_name": "PRISM TELECOM PRIVATE LIMITED",
+                            "company_status": "STRIKE OFF",
+                            "incorporation_date": "2008-07-10",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2008-07-10",
+                            "date_of_appointment_for_current_designation": "2008-07-10",
+                            "date_of_cessation": "2014-06-25"
+                        },
+                        {
+                            "cin": "L45203MH2001PLC131728",
+                            "legal_name": "AJR INFRA AND TOLLING LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2001-04-23",
+                            "paid_up_capital": 1883661448,
+                            "sum_of_charges": 34958000000,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director appointed in casual vacancy",
+                            "date_of_appointment": "2017-11-20",
+                            "date_of_appointment_for_current_designation": "2017-11-20",
+                            "date_of_cessation": "2019-01-17"
+                        },
+                        {
+                            "cin": "L45200GJ1986PLC008717",
+                            "legal_name": "JMC PROJECTS (INDIA) LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "1986-06-05",
+                            "paid_up_capital": 335810340,
+                            "sum_of_charges": 0,
+                            "city": "AHMEDABAD",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Whole-time director",
+                            "date_of_appointment": "2020-08-11",
+                            "date_of_appointment_for_current_designation": "2020-08-11",
+                            "date_of_cessation": "2020-12-31"
+                        },
+                        {
+                            "cin": "U40102MH2008PTC179720",
+                            "legal_name": "KEC POWER INDIA PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2008-03-05",
+                            "paid_up_capital": 4710220,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2009-08-03",
+                            "date_of_appointment_for_current_designation": "2012-09-11",
+                            "date_of_cessation": "2014-06-25"
+                        },
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2012-05-21",
+                            "date_of_appointment_for_current_designation": "2012-05-21",
+                            "date_of_cessation": "2014-06-25"
+                        },
+                        {
+                            "cin": "U45203MH2011PTC264642",
+                            "legal_name": "WAINGANGA EXPRESSWAY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2011-06-02",
+                            "paid_up_capital": 300000000,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2020-01-14",
+                            "date_of_appointment_for_current_designation": "2020-08-10",
+                            "date_of_cessation": "2020-12-31"
+                        },
+                        {
+                            "cin": "U74900MH2010PTC261958",
+                            "legal_name": "BRIJ BHOOMI EXPRESSWAY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2010-12-06",
+                            "paid_up_capital": 227570500,
+                            "sum_of_charges": 730300000,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2020-01-14",
+                            "date_of_appointment_for_current_designation": "2020-08-10",
+                            "date_of_cessation": "2020-12-31"
+                        },
+                        {
+                            "cin": "U45203MH2012PTC271978",
+                            "legal_name": "VINDHYACHAL EXPRESSWAY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-01-16",
+                            "paid_up_capital": 270500500,
+                            "sum_of_charges": 5210500000,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2020-01-14",
+                            "date_of_appointment_for_current_designation": "2020-08-10",
+                            "date_of_cessation": "2020-12-31"
+                        },
+                        {
+                            "cin": "U45100MH2014PTC260191",
+                            "legal_name": "GAMMON ENGINEERS AND CONTRACTORS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2014-12-17",
+                            "paid_up_capital": 571457150,
+                            "sum_of_charges": 69510400000,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2017-08-10",
+                            "date_of_appointment_for_current_designation": "2017-09-28",
+                            "date_of_cessation": "2019-08-29"
+                        }
+                    ],
+                    "llps": []
+                }
+            },
+            {
+                "name": "PANKAJ KALANI",
+                "pan": "AFRPK4846E",
+                "din": "00431075",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U31300MP1989PTC005550",
+                            "legal_name": "UNIVERSAL ELECTRICALS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1989-10-20",
+                            "paid_up_capital": 500700,
+                            "sum_of_charges": 0,
+                            "city": "SATNA  .",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2004-02-27",
+                            "date_of_appointment_for_current_designation": "2004-02-27",
+                            "date_of_cessation": "2012-07-01"
+                        },
+                        {
+                            "cin": "U31506MH2010PTC207498",
+                            "legal_name": "JAY RAILWAY PROJECTS PRIVATE LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "2010-09-07",
+                            "paid_up_capital": 10000000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2014-06-25",
+                            "date_of_appointment_for_current_designation": "2014-09-29",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U64200MH2008PTC184541",
+                            "legal_name": "PRISM TELECOM PRIVATE LIMITED",
+                            "company_status": "STRIKE OFF",
+                            "incorporation_date": "2008-07-10",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2014-06-23",
+                            "date_of_appointment_for_current_designation": "2014-09-29",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U51109WB1996PLC076597",
+                            "legal_name": "AUGUST AGENTS LTD",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1996-01-15",
+                            "paid_up_capital": 152502000,
+                            "sum_of_charges": 0,
+                            "city": "KOLKATA",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2006-05-08",
+                            "date_of_appointment_for_current_designation": "2006-05-08",
+                            "date_of_cessation": "2012-06-30"
+                        },
+                        {
+                            "cin": "U40102MH2008PTC179720",
+                            "legal_name": "KEC POWER INDIA PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2008-03-05",
+                            "paid_up_capital": 4710220,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2015-12-17",
+                            "date_of_appointment_for_current_designation": "2016-07-29",
+                            "date_of_cessation": "2023-09-22"
+                        },
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2018-03-29",
+                            "date_of_appointment_for_current_designation": "2018-09-28",
+                            "date_of_cessation": "2023-09-04"
+                        },
+                        {
+                            "cin": "U45400WB2007PTC225988",
+                            "legal_name": "PANSON PROPERTIES PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2007-07-20",
+                            "paid_up_capital": 12672200,
+                            "sum_of_charges": 0,
+                            "city": "KOLKATA",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Additional Director",
+                            "date_of_appointment": "2023-01-24",
+                            "date_of_appointment_for_current_designation": "2023-01-24",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U31300MP1987PTC055569",
+                            "legal_name": "UNIVERSAL TELELINKS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "1987-04-01",
+                            "paid_up_capital": 500070,
+                            "sum_of_charges": 0,
+                            "city": "SATNA",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2006-03-21",
+                            "date_of_appointment_for_current_designation": "2006-03-21",
+                            "date_of_cessation": "2012-07-01"
+                        },
+                        {
+                            "cin": "U74900MH2016PTC386268",
+                            "legal_name": "KEC SPUR INFRASTRUCTURE PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2016-03-01",
+                            "paid_up_capital": 3000000,
+                            "sum_of_charges": 3350000000,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2021-10-13",
+                            "date_of_appointment_for_current_designation": "2022-06-30",
+                            "date_of_cessation": "2023-09-27"
+                        },
+                        {
+                            "cin": "U41001MH2025PTC457653",
+                            "legal_name": "FUTUREAL AGRAWALS TRULINE DEVELOPERS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-09-20",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-09-20",
+                            "date_of_appointment_for_current_designation": "2025-09-20",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC457652",
+                            "legal_name": "FUTUREAL AGRAWALS SILVERLINE REALTY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-09-20",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-09-20",
+                            "date_of_appointment_for_current_designation": "2025-09-20",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC457651",
+                            "legal_name": "FUTUREAL AGRAWALS BRIGHTOAK INFRA PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-09-20",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-09-20",
+                            "date_of_appointment_for_current_designation": "2025-09-20",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC457658",
+                            "legal_name": "FUTUREAL AGRAWALS WESTMARK PROJECTS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-09-20",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-09-20",
+                            "date_of_appointment_for_current_designation": "2025-09-20",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC459656",
+                            "legal_name": "FUTUREAL AGRAWALS EASTBRIDGE DEVELOPERS PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-10-24",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-10-24",
+                            "date_of_appointment_for_current_designation": "2025-10-24",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC459654",
+                            "legal_name": "FUTUREAL AGRAWALS HILLCREST REALTY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-10-24",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-10-24",
+                            "date_of_appointment_for_current_designation": "2025-10-24",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U41001MH2025PTC459620",
+                            "legal_name": "FUTUREAL AGRAWALS PRIMARK REALTY PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2025-10-24",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2025-10-24",
+                            "date_of_appointment_for_current_designation": "2025-10-24",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U96030MH2010PTC206720",
+                            "legal_name": "KEC EMPLOYEES WELFARE  PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2010-08-18",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2014-06-25",
+                            "date_of_appointment_for_current_designation": "2014-09-29",
+                            "date_of_cessation": "2023-09-22"
+                        }
+                    ],
+                    "llps": [
+                        {
+                            "llpin": "ACG-3185",
+                            "legal_name": "FUTUREAL MANGALMOORTI ASPIRE LLP",
+                            "status": "ACTIVE",
+                            "incorporation_date": "2024-03-29",
+                            "total_obligation_of_contribution": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Thane",
+                            "cirp_status": null,
+                            "designation": "Designated Partner",
+                            "date_of_appointment": null,
+                            "date_of_appointment_for_current_designation": "2024-03-29",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "llpin": "ACH-9776",
+                            "legal_name": "MAHABHUMI TRADE LLP",
+                            "status": "ACTIVE",
+                            "incorporation_date": "2024-06-24",
+                            "total_obligation_of_contribution": 1000000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "cirp_status": null,
+                            "designation": "Designated Partner",
+                            "date_of_appointment": null,
+                            "date_of_appointment_for_current_designation": "2024-06-24",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "llpin": "AAV-8265",
+                            "legal_name": "HALLMARK LUXURY DEVELOPER LLP",
+                            "status": "ACTIVE",
+                            "incorporation_date": "2021-02-10",
+                            "total_obligation_of_contribution": 600000,
+                            "sum_of_charges": 0,
+                            "city": "NAVI MUMBAI",
+                            "cirp_status": null,
+                            "designation": "Designated Partner",
+                            "date_of_appointment": null,
+                            "date_of_appointment_for_current_designation": "2025-07-05",
+                            "date_of_cessation": null
+                        }
+                    ]
+                }
+            },
+            {
+                "name": "RAMAWTAR GUPTA",
+                "pan": "AASPG2225P",
+                "din": "00822588",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U64200MH2008PTC184541",
+                            "legal_name": "PRISM TELECOM PRIVATE LIMITED",
+                            "company_status": "STRIKE OFF",
+                            "incorporation_date": "2008-07-10",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2009-07-14",
+                            "date_of_appointment_for_current_designation": "2009-08-04",
+                            "date_of_cessation": "2018-03-29"
+                        },
+                        {
+                            "cin": "U23209MH1989PLC219947",
+                            "legal_name": "PETROCHEM INTERNATIONAL LTD",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "1989-12-08",
+                            "paid_up_capital": 225177800,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2010-10-25",
+                            "date_of_appointment_for_current_designation": "2011-09-26",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2012-05-21",
+                            "date_of_appointment_for_current_designation": "2012-05-21",
+                            "date_of_cessation": "2018-03-29"
+                        },
+                        {
+                            "cin": "L40100MH2003PLC138835",
+                            "legal_name": "OCTAV INVESTMENTS LIMITED",
+                            "company_status": "AMALGAMATED",
+                            "incorporation_date": "2003-01-24",
+                            "paid_up_capital": 30149000,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2006-10-10",
+                            "date_of_appointment_for_current_designation": "2007-08-02",
+                            "date_of_cessation": "2007-08-06"
+                        }
+                    ],
+                    "llps": []
+                }
+            },
+            {
+                "name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                "pan": "AALPD5772D",
+                "din": "07236810",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2015-07-29",
+                            "date_of_appointment_for_current_designation": "2015-09-30",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U96030MH2010PTC206720",
+                            "legal_name": "KEC EMPLOYEES WELFARE  PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2010-08-18",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "MUMBAI",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2023-06-06",
+                            "date_of_appointment_for_current_designation": "2023-08-23",
+                            "date_of_cessation": null
+                        }
+                    ],
+                    "llps": []
+                }
+            },
+            {
+                "name": "NAWAL KISHORE SHARMA",
+                "pan": "ABWPS5920L",
+                "din": "08416983",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2019-04-10",
+                            "date_of_appointment_for_current_designation": "2019-09-27",
+                            "date_of_cessation": null
+                        }
+                    ],
+                    "llps": []
+                }
+            },
+            {
+                "name": "AMIT GOYAL",
+                "pan": "AIEPG2375C",
+                "din": "10149543",
+                "network": {
+                    "companies": [
+                        {
+                            "cin": "U40102MH2008PTC179720",
+                            "legal_name": "KEC POWER INDIA PRIVATE LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2008-03-05",
+                            "paid_up_capital": 4710220,
+                            "sum_of_charges": 0,
+                            "city": "Mumbai",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2023-05-05",
+                            "date_of_appointment_for_current_designation": "2023-07-27",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U93000HR2012NPL046012",
+                            "legal_name": "RP GOENKA GROUP OF COMPANIES EMPLOYEES WELFARE ASSOCIATION",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2012-05-21",
+                            "paid_up_capital": 100000,
+                            "sum_of_charges": 0,
+                            "city": "Gurgaon",
+                            "active_compliance": "ACTIVE compliant",
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2023-06-09",
+                            "date_of_appointment_for_current_designation": "2023-08-03",
+                            "date_of_cessation": null
+                        },
+                        {
+                            "cin": "U27320MH2024PLC432988",
+                            "legal_name": "KEC ASIAN CABLES LIMITED",
+                            "company_status": "ACTIVE",
+                            "incorporation_date": "2024-10-01",
+                            "paid_up_capital": 51000000,
+                            "sum_of_charges": 13894745957,
+                            "city": "Mumbai",
+                            "active_compliance": null,
+                            "cirp_status": null,
+                            "designation": "Director",
+                            "date_of_appointment": "2024-10-01",
+                            "date_of_appointment_for_current_designation": "2024-10-01",
+                            "date_of_cessation": null
+                        }
+                    ],
+                    "llps": []
+                }
+            }
+        ],
+        "contact_details": {
+            "email": [
+                {
+                    "emailId": "investorpoint@kecrpg.com",
+                    "status": null
+                },
+                {
+                    "emailId": "raoj@kecrpg.com",
+                    "status": "Our attempt to reach this email was not successful"
+                }
+            ],
+            "phone": [
+                {
+                    "phoneNumber": "02266670200",
+                    "status": null
+                }
+            ]
+        },
+        "open_charges": [],
+        "open_charges_latest_event": [],
+        "charge_sequence": [],
+        "financials": [
+            {
+                "year": "2022-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2022-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 0.58,
+                    "return_on_capital_employed": 0.88,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": 2705.71,
+                    "current_ratio": 224.89,
+                    "quick_ratio": 224.89,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 445499354,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 157491,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 14934514,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 20449,
+                        "given_assets_total": 460611808
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 457478658,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 2965950,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 67200,
+                        "other_current_liabilities": 0,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 460611808
+                    },
+                    "subTotals": {
+                        "total_equity": 457578658,
+                        "total_non_current_liabilities": 2965950,
+                        "total_current_liabilities": 67200,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 15112454,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 445499354
+                    },
+                    "metadata": {
+                        "doc_id": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/85ed29ef1815ffdf7ead6ffe6f240d3av1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 1425162,
+                        "operating_profit": -1425162,
+                        "other_income": 5437731,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 4012569,
+                        "interest": 1483,
+                        "profit_before_tax_and_exceptional_items_before_tax": 4011086,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 4011086,
+                        "income_tax": 1368568,
+                        "profit_for_period_from_continuing_operations": 2642518,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 2642518
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 1425162
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/85ed29ef1815ffdf7ead6ffe6f240d3av1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "SHAILENDRA DADHICH",
+                    "auditor_firm_name": "DHIRAJ & DHEERAJ",
+                    "pan": "AAHFK1784C",
+                    "membership_number": "425098",
+                    "firm_registration_number": "102454W",
+                    "address": "511/512, Atlanta Estate, Opp. Westin Hotel, Western Express Highway, Goregaon (East), Mumbai MH IN 400063"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2021-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2022-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 0.04,
+                    "return_on_capital_employed": 0.06,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": null,
+                    "current_ratio": 263.77,
+                    "quick_ratio": 263.77,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 482159198,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 54043,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 12358648,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 37245,
+                        "given_assets_total": 494609134
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 487302098,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 7159836,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 47200,
+                        "other_current_liabilities": 0,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 494609134
+                    },
+                    "subTotals": {
+                        "total_equity": 487402098,
+                        "total_non_current_liabilities": 7159836,
+                        "total_current_liabilities": 47200,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 12449936,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 482159198
+                    },
+                    "metadata": {
+                        "doc_id": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/85ed29ef1815ffdf7ead6ffe6f240d3av1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 50167,
+                        "operating_profit": -50167,
+                        "other_income": 334565,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 284398,
+                        "interest": 0,
+                        "profit_before_tax_and_exceptional_items_before_tax": 284398,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 284398,
+                        "income_tax": 84203,
+                        "profit_for_period_from_continuing_operations": 200195,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 200195
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 50167
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/85ed29ef1815ffdf7ead6ffe6f240d3av1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "SHAILENDRA DADHICH",
+                    "auditor_firm_name": "DHIRAJ & DHEERAJ",
+                    "pan": "AAHFK1784C",
+                    "membership_number": "425098",
+                    "firm_registration_number": "102454W",
+                    "address": "511/512, Atlanta Estate, Opp. Westin Hotel, Western Express Highway, Goregaon (East), Mumbai MH IN 400063"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2020-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2021-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 2.82,
+                    "return_on_capital_employed": 2.87,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": 1998.37,
+                    "current_ratio": 611.13,
+                    "quick_ratio": 611.13,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 217961572,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 409169,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 11803016,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 10356,
+                        "given_assets_total": 230184113
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 230064113,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 20000,
+                        "other_current_liabilities": 0,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 230184113
+                    },
+                    "subTotals": {
+                        "total_equity": 230164113,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 20000,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 12222541,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 217961572
+                    },
+                    "metadata": {
+                        "doc_id": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/2b64253a151fd46671bb5d77c4268abdv1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 991729,
+                        "operating_profit": -991729,
+                        "other_income": 7594339,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 6602610,
+                        "interest": 3304,
+                        "profit_before_tax_and_exceptional_items_before_tax": 6599306,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 6599306,
+                        "income_tax": 107443,
+                        "profit_for_period_from_continuing_operations": 6491863,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 6491863
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 991729
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/2b64253a151fd46671bb5d77c4268abdv1.pdf",
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "RAMCHANDRA JIWANLAL RATHI",
+                    "auditor_firm_name": "R J RATHI & CO",
+                    "pan": "AABPR1246E",
+                    "membership_number": "032421",
+                    "firm_registration_number": "130023W",
+                    "address": "1-B-144, Kalpataru Gardens, Ashoknagar, Near Flyover, Kandivali (East) Mumbai MH IN 400101"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2019-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2020-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 0.56,
+                    "return_on_capital_employed": 0.58,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": 1670.27,
+                    "current_ratio": 121.91,
+                    "quick_ratio": 121.91,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 352028502,
+                        "deferred_tax_assets_net": 3928,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 111411,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 5642534,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 0,
+                        "given_assets_total": 357786375
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 357639175,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 43200,
+                        "other_current_liabilities": 4000,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 357786375
+                    },
+                    "subTotals": {
+                        "total_equity": 357739175,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 47200,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 5753945,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 352032430
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 1013468,
+                        "operating_profit": -1013468,
+                        "other_income": 3082934,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 2069466,
+                        "interest": 1239,
+                        "profit_before_tax_and_exceptional_items_before_tax": 2068227,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 2068227,
+                        "income_tax": 72525,
+                        "profit_for_period_from_continuing_operations": 1995702,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 1995702
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 1013468
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 47200,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "VAKHARIA ROHIT CHAMPAKLAL",
+                    "auditor_firm_name": "R C VAKHARIA & CO",
+                    "pan": "AAAPV7225L",
+                    "membership_number": "033728",
+                    "firm_registration_number": "111237W",
+                    "address": "404, Metro Avenue, Opp. WEH Metro Station, Andheri Kurla Road, Andheri East Mumbai MH INDIA 400099"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2018-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2019-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": -0.02,
+                    "return_on_capital_employed": 0,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": -11.29,
+                    "current_ratio": 77.44,
+                    "quick_ratio": 77.44,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 458659298,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 58899,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 3704671,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 0,
+                        "given_assets_total": 462422868
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 458248402,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 4025867,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 10800,
+                        "other_current_liabilities": 37799,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 462422868
+                    },
+                    "subTotals": {
+                        "total_equity": 458348402,
+                        "total_non_current_liabilities": 4025867,
+                        "total_current_liabilities": 48599,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 3763570,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 458659298
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 2089292,
+                        "operating_profit": -2089292,
+                        "other_income": 2082010,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": -7282,
+                        "interest": 645,
+                        "profit_before_tax_and_exceptional_items_before_tax": -7927,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": -7927,
+                        "income_tax": 64702,
+                        "profit_for_period_from_continuing_operations": -72629,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": -72629
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 2089292
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 47200,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "VAKHARIA ROHIT CHAMPAKLAL",
+                    "auditor_firm_name": "R C VAKHARIA & CO",
+                    "pan": "AAAPV7225L",
+                    "membership_number": "033728",
+                    "firm_registration_number": "111237W",
+                    "address": "404, Metro Avenue, Opp. WEH Metro Station, Andheri Kurla Road, Andheri East Mumbai MH IN 400099"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2017-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2018-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": -0.76,
+                    "return_on_capital_employed": -0.76,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": null,
+                    "current_ratio": 42.59,
+                    "quick_ratio": 42.59,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 244281461,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 0,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 336713,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 3541952,
+                        "given_assets_total": 248160126
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 247969061,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 78750,
+                        "other_current_liabilities": 12315,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 248160126
+                    },
+                    "subTotals": {
+                        "total_equity": 248069061,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 91065,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 3878665,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 244281461
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 1924025,
+                        "operating_profit": -1924025,
+                        "other_income": 42442,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": -1881583,
+                        "interest": 0,
+                        "profit_before_tax_and_exceptional_items_before_tax": -1881583,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": -1881583,
+                        "income_tax": 0,
+                        "profit_for_period_from_continuing_operations": -1881583,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": -1881583
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 1924025
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "NAINAR RAWTHER SAIRABEE",
+                    "auditor_firm_name": "DELOITTE HASKINS & SELLS",
+                    "pan": "AABFD7919A",
+                    "membership_number": "040081",
+                    "firm_registration_number": "117365W",
+                    "address": "TOWER 3, 27TH - 32ND FL, INDIABULLS FINANCE CENTRE ELPHINSTONE MILLS COMPOUND, ELPHINSTONE MUMBAI MH INDIA 400013"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2016-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2017-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 2.28,
+                    "return_on_capital_employed": 2.35,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": 36.46,
+                    "current_ratio": 63.51,
+                    "quick_ratio": 63.51,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 15518583,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 0,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 5759873,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 0,
+                        "given_assets_total": 21278456
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 21087766,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 78375,
+                        "other_current_liabilities": 12315,
+                        "short_term_provisions": 0,
+                        "given_liabilities_total": 21278456
+                    },
+                    "subTotals": {
+                        "total_equity": 21187766,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 90690,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 5759873,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 15518583
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 1734844,
+                        "operating_profit": -1734844,
+                        "other_income": 2232491,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 497647,
+                        "interest": 13648,
+                        "profit_before_tax_and_exceptional_items_before_tax": 483999,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 483999,
+                        "income_tax": 0,
+                        "profit_for_period_from_continuing_operations": 483999,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 483999
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 1734844
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "NAINAR RAWTHER SAIRABEE",
+                    "auditor_firm_name": "DELOITTE HASKINS & SELLS",
+                    "pan": "AABFD7919A",
+                    "membership_number": "040081",
+                    "firm_registration_number": "117365W",
+                    "address": "TOWER 3, 27TH - 32ND FL, INDIABULLS FINANCE CENTRE ELPHINSTONE MILLS COMPOUND, ELPHINSTONE MUMBAI MH INDIA 400013"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2015-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2016-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": null,
+                    "ebitda_margin": null,
+                    "return_on_equity": 0.58,
+                    "return_on_capital_employed": 0.59,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": 64.71,
+                    "current_ratio": 33.19,
+                    "quick_ratio": 33.19,
+                    "inventory_by_sales_days": null,
+                    "debtors_by_sales_days": null,
+                    "payables_by_sales_days": null,
+                    "cash_conversion_cycle": null,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 15518583,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 0,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 5346261,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 0,
+                        "given_assets_total": 20864844
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 20603767,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 101770,
+                        "other_current_liabilities": 12315,
+                        "short_term_provisions": 46992,
+                        "given_liabilities_total": 20864844
+                    },
+                    "subTotals": {
+                        "total_equity": 20703767,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 161077,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 5346261,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 15518583
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": 0,
+                        "trade_receivable_exceeding_six_months": 0
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 0,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 582302,
+                        "operating_profit": -582302,
+                        "other_income": 704997,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 122695,
+                        "interest": 1896,
+                        "profit_before_tax_and_exceptional_items_before_tax": 120799,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 120799,
+                        "income_tax": 0,
+                        "profit_for_period_from_continuing_operations": 120799,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 120799
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 582302
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 0,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 0,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": {
+                    "auditor_name": "NAINAR RAWTHER SAIRABEE",
+                    "auditor_firm_name": "DELOITTE HASKINS & SELLS",
+                    "pan": "AABFD7919A",
+                    "membership_number": "040081",
+                    "firm_registration_number": "117365W",
+                    "address": "TOWER 3, 27TH - 32ND FL, INDIABULLS FINANCE CENTRE ELPHINSTONE MILLS COMPOUND, ELPHINSTONE(W) MUMBAI MH IN 400013"
+                },
+                "auditor_comments": {
+                    "report_has_adverse_remarks": false,
+                    "disclosures_auditor_report": [],
+                    "disclosures_director_report": []
+                },
+                "auditor_additional": null
+            },
+            {
+                "year": "2014-03-31",
+                "nature": "STANDALONE",
+                "stated_on": "2015-03-31",
+                "filing_type": "E_FORM",
+                "filing_standard": "Schedule III",
+                "ratios": {
+                    "revenue_growth": null,
+                    "gross_profit_margin": null,
+                    "net_margin": 42.03,
+                    "ebitda_margin": 60.83,
+                    "return_on_equity": 0.68,
+                    "return_on_capital_employed": 0.98,
+                    "debt_ratio": 0,
+                    "debt_by_equity": 0,
+                    "interest_coverage_ratio": null,
+                    "current_ratio": 0.42,
+                    "quick_ratio": 0.42,
+                    "inventory_by_sales_days": 0,
+                    "debtors_by_sales_days": 0,
+                    "payables_by_sales_days": 112.08,
+                    "cash_conversion_cycle": -112.08,
+                    "sales_by_net_fixed_assets": null
+                },
+                "bs": {
+                    "assets": {
+                        "tangible_assets": 0,
+                        "producing_properties": null,
+                        "intangible_assets": 0,
+                        "preproducing_properties": null,
+                        "tangible_assets_capital_work_in_progress": 0,
+                        "intangible_assets_under_development": 0,
+                        "noncurrent_investments": 15518583,
+                        "deferred_tax_assets_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_asset_account": null,
+                        "long_term_loans_and_advances": 0,
+                        "other_noncurrent_assets": 0,
+                        "current_investments": 0,
+                        "inventories": 0,
+                        "trade_receivables": 0,
+                        "cash_and_bank_balances": 57677,
+                        "short_term_loans_and_advances": 0,
+                        "other_current_assets": 0,
+                        "given_assets_total": 15576260
+                    },
+                    "liabilities": {
+                        "share_capital": 100000,
+                        "reserves_and_surplus": 15340183,
+                        "money_received_against_share_warrants": 0,
+                        "share_application_money_pending_allotment": 0,
+                        "deferred_government_grants": null,
+                        "minority_interest": null,
+                        "long_term_borrowings": 0,
+                        "deferred_tax_liabilities_net": 0,
+                        "foreign_curr_monetary_item_trans_diff_liability_account": null,
+                        "other_long_term_liabilities": 0,
+                        "long_term_provisions": 0,
+                        "short_term_borrowings": 0,
+                        "trade_payables": 76770,
+                        "other_current_liabilities": 12315,
+                        "short_term_provisions": 46992,
+                        "given_liabilities_total": 15576260
+                    },
+                    "subTotals": {
+                        "total_equity": 15440183,
+                        "total_non_current_liabilities": 0,
+                        "total_current_liabilities": 136077,
+                        "net_fixed_assets": 0,
+                        "total_current_assets": 57677,
+                        "capital_wip": 0,
+                        "total_debt": 0,
+                        "total_other_non_current_assets": 15518583
+                    },
+                    "metadata": {
+                        "doc_id": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    },
+                    "notes": {
+                        "gross_fixed_assets": null,
+                        "trade_receivable_exceeding_six_months": null
+                    }
+                },
+                "pnl": {
+                    "lineItems": {
+                        "net_revenue": 250000,
+                        "total_cost_of_materials_consumed": 0,
+                        "total_purchases_of_stock_in_trade": 0,
+                        "total_changes_in_inventories_or_finished_goods": 0,
+                        "total_employee_benefit_expense": 0,
+                        "total_other_expenses": 97923,
+                        "operating_profit": 152077,
+                        "other_income": 0,
+                        "depreciation": 0,
+                        "profit_before_interest_and_tax": 152077,
+                        "interest": 0,
+                        "profit_before_tax_and_exceptional_items_before_tax": 152077,
+                        "exceptional_items_before_tax": 0,
+                        "profit_before_tax": 152077,
+                        "income_tax": 46992,
+                        "profit_for_period_from_continuing_operations": 105085,
+                        "profit_from_discontinuing_operation_after_tax": 0,
+                        "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+                        "profit_after_tax": 105085
+                    },
+                    "subTotals": {
+                        "total_operating_cost": 97923
+                    },
+                    "revenue_breakup": {
+                        "sale_of_goods_manufactured_domestic": 0,
+                        "sale_of_goods_traded_domestic": 0,
+                        "sale_or_supply_of_services_domestic": 250000,
+                        "sale_of_goods_manufactured_export": 0,
+                        "sale_of_goods_traded_export": 0,
+                        "sale_or_supply_of_services_export": 0
+                    },
+                    "depreciation_breakup": {
+                        "depreciation_and_amortization": 0
+                    },
+                    "metadata": {
+                        "docId": null,
+                        "xml_to_pdf_converted_doc_id": null
+                    }
+                },
+                "cash_flow": null,
+                "pnl_key_schedule": {
+                    "managerial_remuneration": 0,
+                    "payment_to_auditors": 84270,
+                    "insurance_expenses": 0,
+                    "power_and_fuel": 0
+                },
+                "auditor": null,
+                "auditor_comments": null,
+                "auditor_additional": null
+            }
+        ],
+        "nbfc_financials": [],
+        "financial_parameters": [
+            {
+                "year": "2022",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2021",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2020",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": 0,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2019",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 2903128,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2018",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2017",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2016",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": 0,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2015",
+                "nature": "STANDALONE",
+                "earning_fc": 0,
+                "expenditure_fc": 0,
+                "transaction_related_parties_as_18": 0,
+                "employee_benefit_expense": 0,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": null,
+                "gross_fixed_assets": 0,
+                "trade_receivable_exceeding_six_months": 0,
+                "proposed_dividend": "No"
+            },
+            {
+                "year": "2014",
+                "nature": "STANDALONE",
+                "earning_fc": null,
+                "expenditure_fc": null,
+                "transaction_related_parties_as_18": null,
+                "employee_benefit_expense": null,
+                "number_of_employees": null,
+                "prescribed_csr_expenditure": null,
+                "total_amount_csr_spent_for_financial_year": null,
+                "gross_fixed_assets": null,
+                "trade_receivable_exceeding_six_months": null,
+                "proposed_dividend": "No"
+            }
+        ],
+        "industry_segments": [
+            {
+                "industry": "Unclassified Industry",
+                "segments": [
+                    "Unclassified Segment"
+                ]
+            }
+        ],
+        "principal_business_activities": [],
+        "related_party_transactions": [
+            {
+                "financial_year": "2022-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2021-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2020-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2019-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2018-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2017-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2016-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            },
+            {
+                "financial_year": "2015-03-31",
+                "company": [],
+                "llp": [],
+                "individual": [],
+                "others": []
+            }
+        ],
+        "establishments_registered_with_epfo": [],
+        "shareholdings": [
+            {
+                "shareholders": "promoter",
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "category": "equity",
+                "indian_held_no_of_shares": 5100,
+                "indian_held_percentage_of_shares": 51,
+                "nri_held_no_of_shares": 0,
+                "nri_held_percentage_of_shares": 0,
+                "foreign_held_other_than_nri_no_of_shares": 0,
+                "foreign_held_other_than_nri_percentage_of_shares": 0,
+                "central_government_held_no_of_shares": 0,
+                "central_government_held_percentage_of_shares": 0,
+                "state_government_held_no_of_shares": 0,
+                "state_government_held_percentage_of_shares": 0,
+                "government_company_held_no_shares": 0,
+                "government_company_held_percentage_of_shares": 0,
+                "insurance_company_held_no_of_shares": 0,
+                "insurance_company_held_percentage_of_shares": 0,
+                "bank_held_no_of_shares": 0,
+                "bank_held_percentage_of_shares": 0,
+                "financial_institutions_held_no_of_shares": 0,
+                "financial_institutions_held_percentage_of_shares": 0,
+                "financial_institutions_investors_held_no_of_shares": 0,
+                "financial_institutions_investors_held_percentage_of_shares": 0,
+                "mutual_funds_held_no_of_shares": 0,
+                "mutual_funds_held_percentage_of_shares": 0,
+                "venture_capital_held_no_of_shares": 0,
+                "venture_capital_held_percentage_of_shares": 0,
+                "body_corporate_held_no_of_shares": 4900,
+                "body_corporate_held_percentage_of_shares": 49,
+                "others_held_no_of_shares": 0,
+                "others_held_percentage_of_shares": 0,
+                "total_no_of_shares": 10000,
+                "total_percentage_of_shares": 100
+            },
+            {
+                "shareholders": "promoter",
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "category": "preference",
+                "indian_held_no_of_shares": 0,
+                "indian_held_percentage_of_shares": null,
+                "nri_held_no_of_shares": 0,
+                "nri_held_percentage_of_shares": null,
+                "foreign_held_other_than_nri_no_of_shares": 0,
+                "foreign_held_other_than_nri_percentage_of_shares": null,
+                "central_government_held_no_of_shares": 0,
+                "central_government_held_percentage_of_shares": null,
+                "state_government_held_no_of_shares": 0,
+                "state_government_held_percentage_of_shares": null,
+                "government_company_held_no_shares": 0,
+                "government_company_held_percentage_of_shares": null,
+                "insurance_company_held_no_of_shares": 0,
+                "insurance_company_held_percentage_of_shares": null,
+                "bank_held_no_of_shares": 0,
+                "bank_held_percentage_of_shares": null,
+                "financial_institutions_held_no_of_shares": 0,
+                "financial_institutions_held_percentage_of_shares": null,
+                "financial_institutions_investors_held_no_of_shares": 0,
+                "financial_institutions_investors_held_percentage_of_shares": null,
+                "mutual_funds_held_no_of_shares": 0,
+                "mutual_funds_held_percentage_of_shares": null,
+                "venture_capital_held_no_of_shares": 0,
+                "venture_capital_held_percentage_of_shares": null,
+                "body_corporate_held_no_of_shares": 0,
+                "body_corporate_held_percentage_of_shares": null,
+                "others_held_no_of_shares": 0,
+                "others_held_percentage_of_shares": null,
+                "total_no_of_shares": 0,
+                "total_percentage_of_shares": 0
+            },
+            {
+                "shareholders": "public",
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "category": "equity",
+                "indian_held_no_of_shares": 0,
+                "indian_held_percentage_of_shares": 0,
+                "nri_held_no_of_shares": 0,
+                "nri_held_percentage_of_shares": 0,
+                "foreign_held_other_than_nri_no_of_shares": 0,
+                "foreign_held_other_than_nri_percentage_of_shares": 0,
+                "central_government_held_no_of_shares": 0,
+                "central_government_held_percentage_of_shares": 0,
+                "state_government_held_no_of_shares": 0,
+                "state_government_held_percentage_of_shares": 0,
+                "government_company_held_no_shares": 0,
+                "government_company_held_percentage_of_shares": 0,
+                "insurance_company_held_no_of_shares": 0,
+                "insurance_company_held_percentage_of_shares": 0,
+                "bank_held_no_of_shares": 0,
+                "bank_held_percentage_of_shares": 0,
+                "financial_institutions_held_no_of_shares": 0,
+                "financial_institutions_held_percentage_of_shares": 0,
+                "financial_institutions_investors_held_no_of_shares": 0,
+                "financial_institutions_investors_held_percentage_of_shares": 0,
+                "mutual_funds_held_no_of_shares": 0,
+                "mutual_funds_held_percentage_of_shares": 0,
+                "venture_capital_held_no_of_shares": 0,
+                "venture_capital_held_percentage_of_shares": 0,
+                "body_corporate_held_no_of_shares": 0,
+                "body_corporate_held_percentage_of_shares": 0,
+                "others_held_no_of_shares": 0,
+                "others_held_percentage_of_shares": 0,
+                "total_no_of_shares": 0,
+                "total_percentage_of_shares": 0
+            },
+            {
+                "shareholders": "public",
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "category": "preference",
+                "indian_held_no_of_shares": 0,
+                "indian_held_percentage_of_shares": null,
+                "nri_held_no_of_shares": 0,
+                "nri_held_percentage_of_shares": null,
+                "foreign_held_other_than_nri_no_of_shares": 0,
+                "foreign_held_other_than_nri_percentage_of_shares": null,
+                "central_government_held_no_of_shares": 0,
+                "central_government_held_percentage_of_shares": null,
+                "state_government_held_no_of_shares": 0,
+                "state_government_held_percentage_of_shares": null,
+                "government_company_held_no_shares": 0,
+                "government_company_held_percentage_of_shares": null,
+                "insurance_company_held_no_of_shares": 0,
+                "insurance_company_held_percentage_of_shares": null,
+                "bank_held_no_of_shares": 0,
+                "bank_held_percentage_of_shares": null,
+                "financial_institutions_held_no_of_shares": 0,
+                "financial_institutions_held_percentage_of_shares": null,
+                "financial_institutions_investors_held_no_of_shares": 0,
+                "financial_institutions_investors_held_percentage_of_shares": null,
+                "mutual_funds_held_no_of_shares": 0,
+                "mutual_funds_held_percentage_of_shares": null,
+                "venture_capital_held_no_of_shares": 0,
+                "venture_capital_held_percentage_of_shares": null,
+                "body_corporate_held_no_of_shares": 0,
+                "body_corporate_held_percentage_of_shares": null,
+                "others_held_no_of_shares": 0,
+                "others_held_percentage_of_shares": null,
+                "total_no_of_shares": 0,
+                "total_percentage_of_shares": 0
+            }
+        ],
+        "shareholdings_more_than_five_percent": [
+            {
+                "company": [
+                    {
+                        "name": "KEC INTERNATIONAL LIMITED",
+                        "shareholding_percentage": 49,
+                        "no_of_shares": 4900
+                    }
+                ],
+                "llp": [],
+                "individual": [
+                    {
+                        "name": "DILIP SOMANI",
+                        "shareholding_percentage": 10,
+                        "no_of_shares": 1000
+                    },
+                    {
+                        "name": "PANKAJ KALANI",
+                        "shareholding_percentage": 21,
+                        "no_of_shares": 2100
+                    },
+                    {
+                        "name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                        "shareholding_percentage": 10,
+                        "no_of_shares": 1000
+                    },
+                    {
+                        "name": "RAJEEV AGGARWAL",
+                        "shareholding_percentage": 10,
+                        "no_of_shares": 1000
+                    }
+                ],
+                "others": [],
+                "financial_year": "2022-03-31"
+            },
+            {
+                "company": [],
+                "llp": [],
+                "individual": [
+                    {
+                        "name": "PANKAJ KALANI",
+                        "shareholding_percentage": 21,
+                        "no_of_shares": 2100
+                    },
+                    {
+                        "name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                        "shareholding_percentage": 10,
+                        "no_of_shares": 1000
+                    }
+                ],
+                "others": [],
+                "financial_year": "2021-03-31"
+            },
+            {
+                "company": [],
+                "llp": [],
+                "individual": [
+                    {
+                        "name": "PANKAJ KALANI",
+                        "shareholding_percentage": 11,
+                        "no_of_shares": 1100
+                    },
+                    {
+                        "name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                        "shareholding_percentage": 10,
+                        "no_of_shares": 1000
+                    }
+                ],
+                "others": [],
+                "financial_year": "2020-03-31"
+            }
+        ],
+        "shareholdings_summary": [
+            {
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "total_equity_shares": 10000,
+                "total_preference_shares": 0,
+                "promoter": 5,
+                "public": null,
+                "total": 5,
+                "metadata": {
+                    "doc_id": "337/U93000HR2012NPL046012/mca/AnnualReturnsEform/6fdc627c39443f1db58bec2675893896v1.pdf",
+                    "xml_to_pdf_converted_doc_id": null
+                }
+            }
+        ],
+        "director_shareholdings": [
+            {
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "din_pan": "00431075",
+                "full_name": "PANKAJ KALANI",
+                "designation": "Director",
+                "date_of_cessation": null,
+                "no_of_shares": 2100,
+                "percentage_holding": 21
+            },
+            {
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "din_pan": "07236810",
+                "full_name": "PURUSHOTTAM RAMESHWARJI DARAK",
+                "designation": "Director",
+                "date_of_cessation": null,
+                "no_of_shares": 1000,
+                "percentage_holding": 10
+            },
+            {
+                "year": "2022",
+                "financial_year": "2022-03-31",
+                "din_pan": "08416983",
+                "full_name": "NAWAL KISHORE SHARMA",
+                "designation": "Director",
+                "date_of_cessation": null,
+                "no_of_shares": 0,
+                "percentage_holding": 0
+            }
+        ],
+        "bifr_history": [],
+        "cdr_history": [],
+        "defaulter_list": [],
+        "legal_history": [],
+        "credit_ratings": [],
+        "credit_rating_rationale": [],
+        "unaccepted_rating": null,
+        "holding_entities": null,
+        "subsidiary_entities": null,
+        "associate_entities": null,
+        "joint_ventures": null,
+        "securities_allotment": [],
+        "peer_comparison": [],
+        "gst_details": [],
+        "struckoff248_details": {
+            "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+            "restored_status": null
+        },
+        "msme_supplier_payment_delays": [],
+        "legal_cases_of_financial_disputes": [],
+        "probe_financial_score": [],
+        "key_indicators": {
+            "revenue": "Less than 5 cr.",
+            "profit": "Between 0.1 and 1 cr.",
+            "employee_count": null,
+            "pending_cases_filed_against_this_corporate": false,
+            "bureau_defaults": false,
+            "gst_filing_delay": null,
+            "epf_payment_delay": null
+        },
+        "filing_dates": {
+            "aoc_4": {
+                "financial_year": "2022-03-31",
+                "filing_date": "2022-09-13"
+            },
+            "mgt_7": {
+                "financial_year": "2022-03-31",
+                "filing_date": "2022-09-22"
+            }
+        }
+    }
+}

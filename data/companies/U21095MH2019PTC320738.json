@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2021-11-16",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U21095MH2019PTC320738",
+      "legal_name": "KOCHAR PAPERTEK PRIVATE LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2019-02-06",
+      "paid_up_capital": 100000,
+      "sum_of_charges": 0,
+      "authorized_capital": 1000000,
+      "active_compliance": null,
+      "cirp_status": null,
+      "lei": {
+        "number": null,
+        "status": null,
+        "registration_date": null,
+        "last_updated_date": null,
+        "next_renewal_date": null
+      },
+      "registered_address": {
+        "full_address": "Mouza No. 6, Rimodh, Ajanti   Tah. - Hinganghat, HINGANGHAT, Wardha, Maharashtra - 442301",
+        "address_line1": "Mouza No. 6, Rimodh, Ajanti   Tah. - Hinganghat",
+        "address_line2": null,
+        "city": "HINGANGHAT",
+        "pincode": "442301",
+        "state": "Maharashtra"
+      },
+      "business_address": {
+        "address_line1": "Mouza No-6, Rimodh, Ajanti,",
+        "address_line2": "Taulk-Hinganghat",
+        "city": "Wardha",
+        "pincode": 442301,
+        "state": "Maharashtra"
+      },
+      "pan": "AAHCK4863F",
+      "website": null,
+      "classification": "Private Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2023-09-30",
+      "last_filing_date": "2023-03-31",
+      "email": "kbbmhgt@gmail.com"
+    },
+    "description": {
+      "desc_thousand_char": "Kochar Papertek Private Limited (KPPL), as per its MoA, was incorporated with the object to carry on in India or elsewhere the business of manufacturing, processing, treating, reconditioning, importing, exporting, buying and selling, or otherwise dealing into all types and kinds of kraft paper, kraft boards, paper cones, paper tubes, corrugated boxes, and all other paper products and to do all incidental acts and things necessary for the attainment of the above objects."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "ADTPK5362P",
+        "din": "05001044",
+        "name": "RAKHI DINESH KOCHAR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Female",
+        "date_of_birth": "1973-08-11",
+        "age": 53,
+        "date_of_appointment": "2019-02-06",
+        "date_of_appointment_for_current_designation": "2019-02-06",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2019-02-06",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AESPK9755L",
+        "din": "08353436",
+        "name": "KIRAN KOCHAR GIRISHKUMAR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Female",
+        "date_of_birth": "1963-03-06",
+        "age": 63,
+        "date_of_appointment": "2019-02-06",
+        "date_of_appointment_for_current_designation": "2019-02-06",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": []
+      }
+    ],
+    "director_network": [
+      {
+        "name": "RAKHI DINESH KOCHAR",
+        "pan": "ADTPK5362P",
+        "din": "05001044",
+        "network": {
+          "companies": [
+            {
+              "cin": "U21095MH2019PTC320738",
+              "legal_name": "KOCHAR PAPERTEK PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-02-06",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "HINGANGHAT",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2019-02-06",
+              "date_of_appointment_for_current_designation": "2019-02-06",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U21094MH2020PTC338854",
+              "legal_name": "KOCHAR PAPERKRAFT PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2020-03-14",
+              "paid_up_capital": 1500000,
+              "sum_of_charges": 499900000,
+              "city": "HINGANGHAT",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2020-03-14",
+              "date_of_appointment_for_current_designation": "2020-03-14",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": [
+            {
+              "llpin": "AAA-0126",
+              "legal_name": "K. B. BOARD MILLS LLP",
+              "status": "ACTIVE",
+              "incorporation_date": "2009-08-19",
+              "total_obligation_of_contribution": 10000000,
+              "sum_of_charges": 364922225,
+              "city": "HINGANGHAT",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2009-08-19",
+              "date_of_cessation": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "KIRAN KOCHAR GIRISHKUMAR",
+        "pan": "AESPK9755L",
+        "din": "08353436",
+        "network": {
+          "companies": [
+            {
+              "cin": "U21095MH2019PTC320738",
+              "legal_name": "KOCHAR PAPERTEK PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-02-06",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "HINGANGHAT",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2019-02-06",
+              "date_of_appointment_for_current_designation": "2019-02-06",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "kbbmhgt@gmail.com",
+          "status": null
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "+919822471108",
+          "status": null
+        }
+      ]
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [],
+    "nbfc_financials": [],
+    "financial_parameters": [],
+    "industry_segments": [
+      {
+        "industry": "Packaging",
+        "segments": [
+          "Paper and Laminated and Corrugated"
+        ]
+      }
+    ],
+    "principal_business_activities": [],
+    "related_party_transactions": [],
+    "establishments_registered_with_epfo": [],
+    "shareholdings": [],
+    "shareholdings_more_than_five_percent": [],
+    "shareholdings_summary": [],
+    "director_shareholdings": [],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [],
+    "peer_comparison": [],
+    "gst_details": [],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": [],
+    "key_indicators": {
+      "revenue": "-",
+      "profit": "-",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": null,
+      "epf_payment_delay": null
+    },
+    "filing_dates": {
+      "aoc_4": null,
+      "mgt_7": null
+    }
+  }
+}

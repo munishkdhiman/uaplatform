@@ -1,0 +1,38 @@
+[
+  {
+    "id": "usr_guest_demo",
+    "email": "free@test.com",
+    "name": "Free User",
+    "passwordHash": "$2b$10$gya.9ubQccVnEgaNg/SkZOE.KIRp1CLwkL5o56UN.SpBvEKUuAejO",
+    "tier": "free",
+    "role": "user",
+    "emailVerified": true,
+    "phone": null,
+    "twoFactorEnabled": false,
+    "createdAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "usr_premium_demo",
+    "email": "premium@test.com",
+    "name": "Premium User",
+    "passwordHash": "$2b$10$gya.9ubQccVnEgaNg/SkZOE.KIRp1CLwkL5o56UN.SpBvEKUuAejO",
+    "tier": "premium",
+    "role": "user",
+    "emailVerified": true,
+    "phone": "9876543210",
+    "twoFactorEnabled": false,
+    "createdAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "usr_admin",
+    "email": "assetsunlisted@gmail.com",
+    "name": "UA Admin",
+    "passwordHash": "$2b$10$1wWdiCDvmXaxp8g8ybW3yeKLQjEc5HiTtlnUI6GM/WyUszk09uZqq",
+    "tier": "premium",
+    "role": "admin",
+    "emailVerified": true,
+    "phone": null,
+    "twoFactorEnabled": false,
+    "createdAt": "2026-01-01T00:00:00Z"
+  }
+]

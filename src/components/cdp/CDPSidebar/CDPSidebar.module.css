@@ -1,0 +1,220 @@
+/* CDPSidebar.module.css — UA Brand Guidelines v2.1 */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 80px;
+}
+
+/* ── Base Card ── */
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-1);
+}
+
+/* ── Astro Insight ── */
+.astroCard {
+  background: var(--color-primary-dim);
+  border-color: var(--color-primary-subtle);
+  border-top: 3px solid var(--color-primary);
+}
+
+.astroHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.astroIcon {
+  font-size: 18px;
+}
+
+.astroTitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-primary);
+  flex-grow: 1;
+}
+
+.funBadge {
+  background: #fff;
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-primary-subtle);
+  letter-spacing: 0.5px;
+}
+
+.astroText {
+  font-family: var(--font-serif);
+  font-size: 13px;
+  color: var(--color-primary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.disclaimer {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: var(--color-primary-hover);
+  font-weight: 500;
+  opacity: 0.75;
+  border-top: 1px dashed var(--color-primary-subtle);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+/* ── Probe Financial Score ── */
+.scoreHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.scoreTitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.scoreBars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.scoreItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.scoreLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scoreName {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-graphite);
+}
+
+.scoreValue {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.scoreBarBg {
+  height: 6px;
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.scoreFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.8s ease;
+}
+
+.poor { background: var(--color-danger); }
+.fair { background: var(--color-gold); }
+.good { background: var(--color-success); }
+
+.scoreNote {
+  font-family: var(--font-serif);
+  font-size: 11px;
+  color: var(--color-slate);
+  margin-top: 12px;
+  font-style: italic;
+}
+
+/* ── Key Indicators ── */
+.indicatorsCard {
+  border-top: 3px solid var(--color-tertiary);
+}
+
+.indicatorsTitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 16px;
+}
+
+.indicatorsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.indicatorItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+  gap: 8px;
+}
+
+.indicatorItem:last-child {
+  border-bottom: none;
+}
+
+.indicatorLabel {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-slate);
+}
+
+.indicatorValue {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.indicatorValue.positive {
+  color: var(--color-success);
+  background: var(--color-success-dim);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 11px;
+}
+
+.indicatorValue.negative {
+  color: var(--color-danger);
+  background: var(--color-danger-dim);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 11px;
+}
+
+.indicatorValue.warning {
+  color: var(--color-warning);
+  background: var(--color-warning-dim);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-size: 11px;
+}

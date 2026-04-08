@@ -1,49 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+/* ─── UA Brand Guidelines v2.1 — Design Tokens ───────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* ── Backgrounds ── */
+  --color-bg-base: #FFFFFF;
+  --color-bg-primary: #FAFAFA;  /* Snow */
+  --color-bg-secondary: #F4F4F5; /* Pearl */
+  --color-bg-card: #FFFFFF;
+  --color-bg-glass: rgba(0, 0, 0, 0.02);
+  --color-bg-glass-hover: rgba(0, 0, 0, 0.04);
+  --color-bg-overlay: rgba(0, 0, 0, 0.4);
+
+  /* ── Borders ── */
+  --color-border: #E4E4E7;         /* Mist */
+  --color-border-subtle: #F4F4F5;  /* Pearl */
+  --color-border-accent: rgba(91, 71, 192, 0.25);
+  --color-border-hover: #18181B;
+
+  /* ── Primary — Amethyst ── */
+  --color-primary: #5B47C0;
+  --color-primary-hover: #6D5BD0;
+  --color-primary-subtle: #EEEAFC; /* Tint 100 */
+  --color-primary-dim: #F7F5FE;    /* Wash 50 */
+
+  /* Legacy accent aliases (backwards compat) */
+  --color-accent: #5B47C0;
+  --color-accent-light: #EEEAFC;
+  --color-accent-dim: rgba(91, 71, 192, 0.08);
+  --color-accent-dark: #4a38b0;
+  --color-text-accent: #5B47C0;
+
+  /* ── Secondary — Hot Pink ── */
+  --color-secondary: #C4367A;
+  --color-secondary-hover: #D44A8B;
+  --color-secondary-subtle: #FDE7F0;
+  --color-secondary-dim: #FEF1F7;
+
+  /* ── Tertiary — Electric Cyan ── */
+  --color-tertiary: #0E7490;
+  --color-tertiary-hover: #1096B5;
+  --color-tertiary-subtle: #E0F7FA;
+  --color-tertiary-dim: #F0FDFA;
+
+  /* ── Semantic ── */
+  --color-success: #0A7E54;
+  --color-success-dim: #ECFDF5;
+  --color-success-subtle: #ECFDF5;
+  --color-danger: #C03030;
+  --color-danger-dim: #FEF2F2;
+  --color-warning: #7C5E0A;
+  --color-warning-dim: #FFFBEB;
+  --color-gold: #7C5E0A;
+  --color-gold-dim: rgba(124, 94, 10, 0.1);
+  --color-info: #0E7490;
+  --color-info-dim: rgba(14, 116, 144, 0.08);
+
+  /* ── Neutral Scale (Zinc) ── */
+  --color-ink:       #18181B;
+  --color-graphite:  #3F3F46;
+  --color-zinc:      #52525B;
+  --color-slate:     #71717A;
+  --color-silver:    #A1A1AA; /* Decorative only — never for text */
+  --color-mist:      #E4E4E7;
+  --color-pearl:     #F4F4F5;
+  --color-snow:      #FAFAFA;
+
+  /* ── Text ── */
+  --color-text-primary: #18181B;
+  --color-text-secondary: #52525B;
+  --color-text-muted: #71717A;
+
+  /* ── Shadows ── */
+  --shadow-1: 0 1px 3px rgba(24,24,27,.04);
+  --shadow-2: 0 4px 20px rgba(24,24,27,.05);
+  --shadow-3: 0 8px 36px rgba(24,24,27,.07);
+  --shadow-4: 0 20px 60px rgba(24,24,27,.09);
+  --shadow-pri: 0 6px 24px rgba(91,71,192,.22);
+  --shadow-sec: 0 6px 24px rgba(196,54,122,.20);
+  --shadow-ter: 0 6px 24px rgba(14,116,144,.20);
+  /* Legacy aliases */
+  --shadow-card: var(--shadow-1);
+  --shadow-sm: var(--shadow-1);
+  --shadow-elevated: var(--shadow-2);
+  --shadow-glow: 0 0 16px rgba(91,71,192,.15);
+  --shadow-popup: var(--shadow-3);
+
+  /* ── Spacing (4px base) ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ── Border Radii ── */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* ── Typography — UA Folio Three-font System ── */
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* ── Transitions ── */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+
+  /* ── Layout ── */
+  --navbar-height: 56px;
+  --chatbar-height: 52px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Base Reset ─────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
-  height: 100%;
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+  font-size: 15px;
+  scroll-behavior: smooth;
 }
 
 body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+  min-height: 100vh;
 }
 
 a {
-  color: inherit;
+  color: var(--color-accent);
   text-decoration: none;
+  transition: color var(--transition-fast);
+}
+a:hover {
+  color: var(--color-accent-dark);
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* ─── Typography Utilities ────────────────────────────────────────────────────── */
+.text-muted { color: var(--color-text-muted); }
+.text-secondary { color: var(--color-text-secondary); }
+.text-accent { color: var(--color-text-accent); }
+.text-success { color: var(--color-success); }
+.text-danger { color: var(--color-danger); }
+.text-gold { color: var(--color-gold); }
+.font-mono { font-family: var(--font-mono); }
+
+/* ─── Card Styles ────────────────────────────────────────────────────────────── */
+.glass-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.card-elevated {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-elevated);
+}
+
+/* ─── Badge Styles ───────────────────────────────────────────────────────────── */
+.badge-pro {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.6rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: white;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-analyst {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.6rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--color-gold), #f97316);
+  color: white;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ─── App Shell ──────────────────────────────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-content {
+  flex: 1;
+  padding: var(--space-6) var(--space-8);
+  padding-top: calc(var(--navbar-height) + var(--space-6));
+  padding-bottom: calc(var(--chatbar-height) + var(--space-6));
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ─── Focus Ring ─────────────────────────────────────────────────────────────── */
+*:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* ─── Gradient Text ──────────────────────────────────────────────────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ─── Section Header ─────────────────────────────────────────────────────────── */
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* ─── Page Header ────────────────────────────────────────────────────────────── */
+.page-header {
+  margin-bottom: var(--space-6);
+}
+.page-header h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+.page-header p {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  margin-top: var(--space-1);
+}
+
+/* ─── Disclaimer Banner ──────────────────────────────────────────────────────── */
+.disclaimer-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-warning-dim);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: var(--radius-lg);
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-6);
+}
+.disclaimer-banner strong {
+  color: var(--color-text-primary);
+}
+
+/* ─── Footer Disclaimer (sticky bottom) ──────────────────────────────────────── */
+.footer-disclaimer {
+  text-align: center;
+  padding: var(--space-4) var(--space-6);
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-base);
+  line-height: 1.5;
+}
+
+/* ─── Data Table ─────────────────────────────────────────────────────────────── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.data-table thead th {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-primary);
+}
+.data-table tbody td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+  color: var(--color-text-primary);
+}
+.data-table tbody tr:hover {
+  background: var(--color-bg-glass);
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding: var(--space-4);
+    padding-top: calc(var(--navbar-height) + var(--space-4));
+    padding-bottom: calc(var(--chatbar-height) + var(--space-4));
   }
 }

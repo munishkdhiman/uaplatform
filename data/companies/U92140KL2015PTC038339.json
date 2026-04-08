@@ -1,0 +1,3858 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2025-11-25",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U92140KL2015PTC038339",
+      "legal_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2015-04-23",
+      "paid_up_capital": 45000000,
+      "sum_of_charges": 109000000,
+      "authorized_capital": 50000000,
+      "active_compliance": "ACTIVE compliant",
+      "cirp_status": null,
+      "lei": {
+        "number": null,
+        "status": null,
+        "registration_date": null,
+        "last_updated_date": null,
+        "next_renewal_date": null
+      },
+      "registered_address": {
+        "full_address": "26/ 18,19,20,21 & 23   MADHAVA JN, HARIPAD, Alappuzha, Kerala - 690514",
+        "address_line1": "26/ 18,19,20,21 & 23   MADHAVA JN",
+        "address_line2": null,
+        "city": "HARIPAD",
+        "pincode": "690514",
+        "state": "Kerala"
+      },
+      "business_address": {
+        "address_line1": "26/18,19, 20, 21 & 23,",
+        "address_line2": "Madhava Junction, Haripad",
+        "city": "Alappuzha",
+        "pincode": 690514,
+        "state": "Kerala"
+      },
+      "pan": "AAFCV0901M",
+      "website": null,
+      "classification": "Private Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2025-09-30",
+      "last_filing_date": "2025-03-31",
+      "email": "vismayasmultiplexhpd@gmail.com"
+    },
+    "description": {
+      "desc_thousand_char": "Vismayas Multiplex Private Limited (VMPL), as per its annual filings, is engaged in the business of multiplexes by owning or leasing theatres, places of performing centers, to organize staging music festivals, Drama festivals, and all forms of performing arts, to carry on distribution, import/export of commercial films and rights to films, programs, and relay of programs inside and outside the country, to sell, act as distributors, agents of commercial films, programs and to own and lease restaurants, food courts, cafes, catering units within entertainment centers, multiplexes and to set up franchise operations of food courts and restaurants."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "AAUPS8228G",
+        "din": "02207147",
+        "name": "SUCHITRA MOHANLAL",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Female",
+        "date_of_birth": "1966-06-03",
+        "age": 60,
+        "date_of_appointment": "2015-04-23",
+        "date_of_appointment_for_current_designation": "2015-04-23",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2015-04-23",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AAXPM5597M",
+        "din": "00149939",
+        "name": "MOHANLAL VISWANATHAN NAIR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1960-05-22",
+        "age": 66,
+        "date_of_appointment": "2015-04-23",
+        "date_of_appointment_for_current_designation": "2015-04-23",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2015-04-23",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "ADDPA6348P",
+        "din": "01662075",
+        "name": "MALEKUDY JOSEPH ANTONY",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1965-05-25",
+        "age": 61,
+        "date_of_appointment": "2015-04-26",
+        "date_of_appointment_for_current_designation": "2016-09-29",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2016-09-29",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2015-04-26",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "MOHANLAL VISWANATHAN NAIR",
+        "pan": "AAXPM5597M",
+        "din": "00149939",
+        "network": {
+          "companies": [
+            {
+              "cin": "U92490KL2008PTC021684",
+              "legal_name": "VISMAYAS MAX STUDIO COMPLEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-01-14",
+              "paid_up_capital": 4746440,
+              "sum_of_charges": 0,
+              "city": "THIRUVANANTHAPURAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-01-14",
+              "date_of_appointment_for_current_designation": "2008-01-14",
+              "date_of_cessation": "2015-07-25"
+            },
+            {
+              "cin": "U85310KL2003PTC015882",
+              "legal_name": "SANTHAM RETIREMENT VILLAGES (INDIA) PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2003-01-10",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "THIRUVANANTHAPURAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2003-01-10",
+              "date_of_appointment_for_current_designation": "2003-01-10",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U55101MH2006PTC158678",
+              "legal_name": "PRANAVAH TASTE BUDS RESTAURANT PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2006-01-05",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 5000000,
+              "city": "Mumbai",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2006-01-05",
+              "date_of_appointment_for_current_designation": "2006-01-05",
+              "date_of_cessation": "2010-11-24"
+            },
+            {
+              "cin": "U63040KL1999PLC013073",
+              "legal_name": "KERALA TRAVELS INTER SERVE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1999-06-10",
+              "paid_up_capital": 15741810,
+              "sum_of_charges": 31000000,
+              "city": "VELLAYAMBALAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2001-05-02",
+              "date_of_appointment_for_current_designation": "2001-05-02",
+              "date_of_cessation": "2015-08-25"
+            },
+            {
+              "cin": "U92100KL2008PTC023313",
+              "legal_name": "MAX LAB CINEMAS AND ENTERTAINMENT PRIVATE LIMITED",
+              "company_status": "CONVERTED TO LLP",
+              "incorporation_date": "2008-10-23",
+              "paid_up_capital": 5100000,
+              "sum_of_charges": 0,
+              "city": "THAMMANAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-10-23",
+              "date_of_appointment_for_current_designation": "2008-10-23",
+              "date_of_cessation": "2019-06-23"
+            },
+            {
+              "cin": "U92111KL2005PTC018261",
+              "legal_name": "SYMPHONY TV AND ENTERTAINMENTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2005-06-06",
+              "paid_up_capital": 12700000,
+              "sum_of_charges": 3200000,
+              "city": "THIRUVANANTHAPURAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2005-12-28",
+              "date_of_appointment_for_current_designation": "2005-12-28",
+              "date_of_cessation": "2024-04-27"
+            },
+            {
+              "cin": "U92140KL2008PTC021643",
+              "legal_name": "LAAB M SCREENS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-01-07",
+              "paid_up_capital": 26025230,
+              "sum_of_charges": 0,
+              "city": "ERNAKULAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-01-07",
+              "date_of_appointment_for_current_designation": "2008-01-07",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U85190TN2009NPL071210",
+              "legal_name": "COMMON WEALTH INCLUSIVE GROWTH FOUNDATION",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-04-02",
+              "paid_up_capital": 550000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-04-20",
+              "date_of_appointment_for_current_designation": "2010-09-30",
+              "date_of_cessation": "2018-07-17"
+            },
+            {
+              "cin": "U55101KL2008PTC022695",
+              "legal_name": "EARTHSTAR HOTELS AND HOLIDAY HOMES PRIVA TE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2008-06-27",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "THIRUVANANTHAPURAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-06-27",
+              "date_of_appointment_for_current_designation": "2008-06-27",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U93090KL2000PLC013591",
+              "legal_name": "FALCON INFRASTRUCTURES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2000-01-13",
+              "paid_up_capital": 297344550,
+              "sum_of_charges": 24500000,
+              "city": "ERNAKULAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2004-08-09",
+              "date_of_appointment_for_current_designation": "2004-08-09",
+              "date_of_cessation": "2015-07-23"
+            },
+            {
+              "cin": "U92111KL2003PTC016388",
+              "legal_name": "NAVARASA CREATIONS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2003-08-19",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "KOTTAYAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2003-08-28",
+              "date_of_appointment_for_current_designation": "2003-08-28",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74999TN2011PTC082245",
+              "legal_name": "MLS STRIKERS ENTERTAINMENT PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2011-09-07",
+              "paid_up_capital": 1052640,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-09-07",
+              "date_of_appointment_for_current_designation": "2011-09-07",
+              "date_of_cessation": "2012-03-31"
+            },
+            {
+              "cin": "L15124KL1992PLC006674",
+              "legal_name": "UNIROYAL MARINE EXPORTS LTD",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-08-21",
+              "paid_up_capital": 64795000,
+              "sum_of_charges": 308267500,
+              "city": "CALICUT",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "1992-08-21",
+              "date_of_appointment_for_current_designation": "1992-08-21",
+              "date_of_cessation": "2025-11-30"
+            },
+            {
+              "cin": "U85310KL2015NPL037866",
+              "legal_name": "VISWASANTHI DEVELOPMENT FOUNDATION",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-01-23",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "COCHIN",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2015-09-14",
+              "date_of_appointment_for_current_designation": "2015-09-14",
+              "date_of_cessation": "2015-12-15"
+            },
+            {
+              "cin": "U92140KL2015PTC038339",
+              "legal_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-04-23",
+              "paid_up_capital": 45000000,
+              "sum_of_charges": 109000000,
+              "city": "HARIPAD",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-04-23",
+              "date_of_appointment_for_current_designation": "2015-04-23",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74110KL2007PTC021499",
+              "legal_name": "VISMAYASMAX ANIMATIONS ACADEMY AND STUDIOS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-12-03",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 23500000,
+              "city": "SASTHAMANGALAM P O",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2017-02-02",
+              "date_of_appointment_for_current_designation": "2017-02-02",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U92419KL2019PTC060189",
+              "legal_name": "VISMAYAS MULTIPLEX (SHORNUR) PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-11-04",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "HARIPAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2019-11-04",
+              "date_of_appointment_for_current_designation": "2019-11-04",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74999KA2006PTC166028",
+              "legal_name": "MATRIZE HOLDINGS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2006-07-05",
+              "paid_up_capital": 200000,
+              "sum_of_charges": 0,
+              "city": "BANGALORE",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2009-02-09",
+              "date_of_appointment_for_current_designation": "2009-02-09",
+              "date_of_cessation": "2013-02-21"
+            },
+            {
+              "cin": "U59111KL2023PTC083837",
+              "legal_name": "VISUAL MAGIC AVGC PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-10-06",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Thiruvananthapuram",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-10-06",
+              "date_of_appointment_for_current_designation": "2023-10-06",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": [
+            {
+              "llpin": "AAP-7149",
+              "legal_name": "MAX LAB CINEMAS AND ENTERTAINMENT LLP",
+              "status": "ACTIVE",
+              "incorporation_date": "2019-06-24",
+              "total_obligation_of_contribution": 5100000,
+              "sum_of_charges": 0,
+              "city": "ERNAKULAM",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2019-06-24",
+              "date_of_cessation": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "MALEKUDY JOSEPH ANTONY",
+        "pan": "ADDPA6348P",
+        "din": "01662075",
+        "network": {
+          "companies": [
+            {
+              "cin": "U92100KL2008PTC023313",
+              "legal_name": "MAX LAB CINEMAS AND ENTERTAINMENT PRIVATE LIMITED",
+              "company_status": "CONVERTED TO LLP",
+              "incorporation_date": "2008-10-23",
+              "paid_up_capital": 5100000,
+              "sum_of_charges": 0,
+              "city": "THAMMANAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-10-23",
+              "date_of_appointment_for_current_designation": "2008-10-23",
+              "date_of_cessation": "2019-06-23"
+            },
+            {
+              "cin": "U92140KL2008PTC021643",
+              "legal_name": "LAAB M SCREENS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-01-07",
+              "paid_up_capital": 26025230,
+              "sum_of_charges": 0,
+              "city": "ERNAKULAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-01-07",
+              "date_of_appointment_for_current_designation": "2008-01-07",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U92140KL2015PTC038339",
+              "legal_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-04-23",
+              "paid_up_capital": 45000000,
+              "sum_of_charges": 109000000,
+              "city": "HARIPAD",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-04-26",
+              "date_of_appointment_for_current_designation": "2016-09-29",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U92419KL2019PTC060189",
+              "legal_name": "VISMAYAS MULTIPLEX (SHORNUR) PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-11-04",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "HARIPAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2020-01-13",
+              "date_of_appointment_for_current_designation": "2020-01-13",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U92419KL2021PTC070746",
+              "legal_name": "AASHIRVAD CINEMAS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-09-06",
+              "paid_up_capital": 5100000,
+              "sum_of_charges": 350000000,
+              "city": "ERNAKULAM",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-09-06",
+              "date_of_appointment_for_current_designation": "2021-09-06",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": [
+            {
+              "llpin": "AAP-7149",
+              "legal_name": "MAX LAB CINEMAS AND ENTERTAINMENT LLP",
+              "status": "ACTIVE",
+              "incorporation_date": "2019-06-24",
+              "total_obligation_of_contribution": 5100000,
+              "sum_of_charges": 0,
+              "city": "ERNAKULAM",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2019-06-24",
+              "date_of_cessation": null
+            },
+            {
+              "llpin": "ABC-5154",
+              "legal_name": "AAAS REALTORS AND DEVELOPERS LLP",
+              "status": "ACTIVE",
+              "incorporation_date": "2022-09-22",
+              "total_obligation_of_contribution": 150000,
+              "sum_of_charges": 0,
+              "city": "Kunnathunad",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2022-09-22",
+              "date_of_cessation": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "SUCHITRA MOHANLAL",
+        "pan": "AAUPS8228G",
+        "din": "02207147",
+        "network": {
+          "companies": [
+            {
+              "cin": "U92490KL2008PTC021684",
+              "legal_name": "VISMAYAS MAX STUDIO COMPLEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-01-14",
+              "paid_up_capital": 4746440,
+              "sum_of_charges": 0,
+              "city": "THIRUVANANTHAPURAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2008-07-17",
+              "date_of_appointment_for_current_designation": "2008-07-17",
+              "date_of_cessation": "2015-07-25"
+            },
+            {
+              "cin": "U85310KL2015NPL037866",
+              "legal_name": "VISWASANTHI DEVELOPMENT FOUNDATION",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-01-23",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "COCHIN",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2015-09-14",
+              "date_of_appointment_for_current_designation": "2015-09-14",
+              "date_of_cessation": "2015-12-15"
+            },
+            {
+              "cin": "U92140KL2015PTC038339",
+              "legal_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-04-23",
+              "paid_up_capital": 45000000,
+              "sum_of_charges": 109000000,
+              "city": "HARIPAD",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-04-23",
+              "date_of_appointment_for_current_designation": "2015-04-23",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U92419KL2019PTC060189",
+              "legal_name": "VISMAYAS MULTIPLEX (SHORNUR) PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-11-04",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "HARIPAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2019-11-04",
+              "date_of_appointment_for_current_designation": "2019-11-04",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U59111KL2023PTC083837",
+              "legal_name": "VISUAL MAGIC AVGC PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-10-06",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Thiruvananthapuram",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-10-06",
+              "date_of_appointment_for_current_designation": "2023-10-06",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": [
+            {
+              "llpin": "AAC-6563",
+              "legal_name": "VAMS GENERAL TRADING LIMITED LIABILITY P ARTNERSHIP",
+              "status": "STRIKE OFF",
+              "incorporation_date": "2014-09-01",
+              "total_obligation_of_contribution": 1000000,
+              "sum_of_charges": 0,
+              "city": "COCHIN",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2014-09-01",
+              "date_of_cessation": null
+            }
+          ]
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "vismayasmultiplexhpd@gmail.com",
+          "status": null
+        },
+        {
+          "emailId": "vismayasmultiplex@gmail.com",
+          "status": null
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "04773292084",
+          "status": null
+        },
+        {
+          "phoneNumber": "3292084",
+          "status": "Our attempt to contact this phone was not successful"
+        }
+      ]
+    },
+    "open_charges": [
+      {
+        "id": 100135211,
+        "date": "2021-08-17",
+        "holder_name": "STATE BANK OF INDIA",
+        "amount": 109000000,
+        "type": "Modification"
+      }
+    ],
+    "open_charges_latest_event": [
+      {
+        "id": 100135211,
+        "date": "2021-08-17",
+        "holder_name": "STATE BANK OF INDIA",
+        "amount": 109000000,
+        "type": "Modification",
+        "property_type": "Immovable property or any interest there in Movable property (not being pledge)",
+        "number_of_chargeholder": 1,
+        "instrument_description": "1. Letter of Arrangement dated 16.8.2021\r2. Supplemental agreement of loan-cum-hypothecation dated 16.8.2021.\r3. Letter of confirmation of mortgage by deposit of title deeds dated 17.8.2021",
+        "filing_date": "2021-09-09",
+        "rate_of_interest": "Term Loan - 1.50% above EBLR\rWCTL (GECL 1.0) - 0.75% above EBLR\rWCTL (GECL 3.0) - 1% above EBLR",
+        "terms_of_payment": "Term Loan - repayable in 90 months with a moratorium of 27 months.\rWCTL (GECL 1.0) - repayable in 48 months with a moratorium of 12 months.\rWCTL (GECL 3.0) - repayable in 72 months with a moratorium of 24 months.",
+        "property_particulars": "1. All movable assets of the Company situated at Vismayas Multiplex Private Limited, Madhava Jn , Harippad, Alapuzha.\r2. Equitable mortgage over 37.22 ares of land in Sy.No.281/16,281/16-2, 281/17,281/20,281/23,281/23-2, in block No 8 of Harippad Village, Karthikapally Taluk, Alappuzha District in the name of Vismayas Multiplex Private Limited.",
+        "extent_and_operation": "The charge created by he Company on the movable property to secure the existing  term loan of Rs.8.50 crores and WCTL  of Rs.1.20 crores is modified and extended for the additional WCTL (GECL 3.0) of Rs.1.20 crores and the total amount secured is enhanced to Rs.10.90 crores.",
+        "other_terms": "The additional credit facility is secured by way of extension on the collateral security of equitable mortgage of 37.22 ares of land in Sy.Nos 281/16,281/16-2, 281/17, 281/23-2,281/20 and 281/23 in Block No 8,Karthikappally Taluk,Harippad Village,Alappuzha District and personal guarantee of Shri V. Mohanlal, Director of the Company.",
+        "modification_particulars": "By the present modification of the charge created on 26/10/2017 for a term loan of Rs.85,000,000 which was  modified on 10/06/2020 for  WCTL of Rs.1.20 crores and is now further modified to secure the additional WCTL (GECL 3.0) of Rs.1.20 crores now sanctioned , there by the total amount is enhanced to Rs.10.90 crores.",
+        "joint_holding": "NO",
+        "consortium_holding": "NO"
+      }
+    ],
+    "charge_sequence": [
+      {
+        "charge_id": 100135211,
+        "status": "Modification",
+        "date": "2020-06-10",
+        "amount": 12000000,
+        "holder_name": "STATE BANK OF INDIA",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in,Movable property (not being pledge)",
+        "filing_date": "2020-07-07",
+        "property_particulars": "1. Equitable mortgage over 37.22 ares of land in Sy. No. 281/16-2, 281/23-2, 281/16, 281/20, 281/23 with all improvements and proposed building thereon at Haripad Village, Alappuzha.\r2. First charge over entire movable fixed and current assets of borrower Company ."
+      },
+      {
+        "charge_id": 100135211,
+        "status": "Modification",
+        "date": "2020-06-10",
+        "amount": 97000000,
+        "holder_name": "STATE BANK OF INDIA",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in,Movable property (not being pledge)",
+        "filing_date": "2020-12-30",
+        "property_particulars": "1. Equitable mortgage over 37.22 ares of land in Sy. No. 281/16-2, 281/23-2, 281/16, 281/17,281/20, 281/23 with all improvements and proposed building thereon at Haripad Village, Alappuzha."
+      },
+      {
+        "charge_id": 100135211,
+        "status": "Creation",
+        "date": "2017-10-26",
+        "amount": 85000000,
+        "holder_name": "STATE BANK OF INDIA",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in,Movable property (not being pledge)",
+        "filing_date": "2017-11-23",
+        "property_particulars": "1. Equitable mortgage over 37.22 ares of land in Sy. No. 281/16-2, 281/23-2, 281/16, 281/20, 281/23 with all improvements and proposed building thereon at Haripad Village.\r2. First charge over entire movable fixed and current assets of borrower Company ."
+      }
+    ],
+    "financials": [
+      {
+        "year": "2025-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 7.54,
+          "gross_profit_margin": 90.89,
+          "net_margin": 23.82,
+          "ebitda_margin": 29.46,
+          "return_on_equity": 151.9,
+          "return_on_capital_employed": 18.42,
+          "debt_ratio": 0.81,
+          "debt_by_equity": 8.23,
+          "interest_coverage_ratio": 10.77,
+          "current_ratio": 1.02,
+          "quick_ratio": 0.99,
+          "inventory_by_sales_days": 1.69,
+          "debtors_by_sales_days": 34.44,
+          "payables_by_sales_days": 1.52,
+          "cash_conversion_cycle": 34.61,
+          "sales_by_net_fixed_assets": 0.72
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 121568630.06,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 988308.82,
+            "other_noncurrent_assets": 837187,
+            "current_investments": 0,
+            "inventories": 402612.43,
+            "trade_receivables": 8207867.04,
+            "cash_and_bank_balances": 3935375.54,
+            "short_term_loans_and_advances": 2059639.46,
+            "other_current_assets": 0,
+            "given_assets_total": 137999620.35
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -31359239.21,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 106980465,
+            "deferred_tax_liabilities_net": 2670900,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 396333,
+            "short_term_borrowings": 5228047.09,
+            "trade_payables": 361633.24,
+            "other_current_liabilities": 8708407.23,
+            "short_term_provisions": 13074,
+            "given_liabilities_total": 137999620.35
+          },
+          "subTotals": {
+            "total_equity": 13640760.79,
+            "total_non_current_liabilities": 110047698,
+            "total_current_liabilities": 14311161.56,
+            "net_fixed_assets": 121568630.06,
+            "total_current_assets": 14605494.47,
+            "capital_wip": 0,
+            "total_debt": 112208512.09,
+            "total_other_non_current_assets": 1825495.82
+          },
+          "metadata": {
+            "doc_id": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/63a191a5225aecaf74cbb681f7e8502av1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 121568630.06,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 86979885.2,
+            "total_cost_of_materials_consumed": 7927000,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 4362210.28,
+            "total_other_expenses": 49064469.67,
+            "operating_profit": 25626205.25,
+            "other_income": 6110941.22,
+            "depreciation": 8556802.06,
+            "profit_before_interest_and_tax": 23180344.41,
+            "interest": 2152086,
+            "profit_before_tax_and_exceptional_items_before_tax": 21028258.41,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 21028258.41,
+            "income_tax": 308590,
+            "profit_for_period_from_continuing_operations": 20719668.41,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 20719668.41
+          },
+          "subTotals": {
+            "total_operating_cost": 61353679.95
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 86979885.2,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 8556802.06
+          },
+          "metadata": {
+            "docId": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/63a191a5225aecaf74cbb681f7e8502av1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 525795,
+          "insurance_expenses": 149493,
+          "power_and_fuel": 6222982
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM Kerala India 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2024-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 12.42,
+          "gross_profit_margin": 90.34,
+          "net_margin": 15.19,
+          "ebitda_margin": 27.31,
+          "return_on_equity": null,
+          "return_on_capital_employed": 13.15,
+          "debt_ratio": 0.96,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": 3.14,
+          "current_ratio": 0.38,
+          "quick_ratio": 0.36,
+          "inventory_by_sales_days": 2.23,
+          "debtors_by_sales_days": 24.5,
+          "payables_by_sales_days": 1.77,
+          "cash_conversion_cycle": 24.96,
+          "sales_by_net_fixed_assets": 0.62
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 130125432.12,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 290550.82,
+            "other_noncurrent_assets": 821807,
+            "current_investments": 0,
+            "inventories": 493609.66,
+            "trade_receivables": 5429355.76,
+            "cash_and_bank_balances": 5563350.87,
+            "short_term_loans_and_advances": 1573669.91,
+            "other_current_assets": 0,
+            "given_assets_total": 144297776.14
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -52078907.62,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 113909572,
+            "deferred_tax_liabilities_net": 2362310,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 225300,
+            "long_term_provisions": 367301,
+            "short_term_borrowings": 24653807.09,
+            "trade_payables": 391678.31,
+            "other_current_liabilities": 9455456.36,
+            "short_term_provisions": 11259,
+            "given_liabilities_total": 144297776.14
+          },
+          "subTotals": {
+            "total_equity": -7078907.62,
+            "total_non_current_liabilities": 116864483,
+            "total_current_liabilities": 34512200.76,
+            "net_fixed_assets": 130125432.12,
+            "total_current_assets": 13059986.2,
+            "capital_wip": 0,
+            "total_debt": 138563379.09,
+            "total_other_non_current_assets": 1112357.82
+          },
+          "metadata": {
+            "doc_id": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/63a191a5225aecaf74cbb681f7e8502av1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 130125432.12,
+            "trade_receivable_exceeding_six_months": 543494.01
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 80880044.78,
+            "total_cost_of_materials_consumed": 7812000,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 3902259.94,
+            "total_other_expenses": 47077906.79,
+            "operating_profit": 22087878.05,
+            "other_income": 3801233.66,
+            "depreciation": 8600089.73,
+            "profit_before_interest_and_tax": 17289021.98,
+            "interest": 5501498.5,
+            "profit_before_tax_and_exceptional_items_before_tax": 11787523.48,
+            "exceptional_items_before_tax": 1112753,
+            "profit_before_tax": 12900276.48,
+            "income_tax": 613430,
+            "profit_for_period_from_continuing_operations": 12286846.48,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 12286846.48
+          },
+          "subTotals": {
+            "total_operating_cost": 58792166.73
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 80880044.78,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 8600089.73
+          },
+          "metadata": {
+            "docId": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/63a191a5225aecaf74cbb681f7e8502av1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 384336.44,
+          "insurance_expenses": 155207.67,
+          "power_and_fuel": 5922716
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2023-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2024-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 166.43,
+          "gross_profit_margin": 89.29,
+          "net_margin": -4.36,
+          "ebitda_margin": 22.78,
+          "return_on_equity": null,
+          "return_on_capital_employed": 7.22,
+          "debt_ratio": 1.06,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": 1.35,
+          "current_ratio": 0.23,
+          "quick_ratio": 0.22,
+          "inventory_by_sales_days": 1.87,
+          "debtors_by_sales_days": 15.94,
+          "payables_by_sales_days": 0.58,
+          "cash_conversion_cycle": 17.23,
+          "sales_by_net_fixed_assets": 0.52
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 139141085.18,
+            "producing_properties": null,
+            "intangible_assets": 43287.67,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 550112.42,
+            "other_noncurrent_assets": 821807,
+            "current_investments": 0,
+            "inventories": 368606.47,
+            "trade_receivables": 3142074.42,
+            "cash_and_bank_balances": 2324860.91,
+            "short_term_loans_and_advances": 1762827.06,
+            "other_current_assets": 0,
+            "given_assets_total": 148154661.13
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -64365754.1,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 129768466,
+            "deferred_tax_liabilities_net": 1748880.01,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 2992185.8,
+            "long_term_provisions": 266976,
+            "short_term_borrowings": 27328008.09,
+            "trade_payables": 115235.91,
+            "other_current_liabilities": 5264567.42,
+            "short_term_provisions": 36096,
+            "given_liabilities_total": 148154661.13
+          },
+          "subTotals": {
+            "total_equity": -19365754.1,
+            "total_non_current_liabilities": 134776507.81,
+            "total_current_liabilities": 32743907.42,
+            "net_fixed_assets": 139184372.85,
+            "total_current_assets": 7598368.86,
+            "capital_wip": 0,
+            "total_debt": 157096474.09,
+            "total_other_non_current_assets": 1371919.42
+          },
+          "metadata": {
+            "doc_id": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/f27e0caa32db312d12536c07c8730b5fv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 139184372.85,
+            "trade_receivable_exceeding_six_months": 210609
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 71942091.38,
+            "total_cost_of_materials_consumed": 7703000,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 4099243.5,
+            "total_other_expenses": 43754123.21,
+            "operating_profit": 16385724.67,
+            "other_income": 3787757.51,
+            "depreciation": 10223726.36,
+            "profit_before_interest_and_tax": 9949755.82,
+            "interest": 7383748,
+            "profit_before_tax_and_exceptional_items_before_tax": 2566007.82,
+            "exceptional_items_before_tax": -3951975.52,
+            "profit_before_tax": -1385967.7,
+            "income_tax": 1748880,
+            "profit_for_period_from_continuing_operations": -3134847.7,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -3134847.7
+          },
+          "subTotals": {
+            "total_operating_cost": 55556366.71
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 71942091.38,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 10223726.36
+          },
+          "metadata": {
+            "docId": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/f27e0caa32db312d12536c07c8730b5fv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 345500,
+          "insurance_expenses": 180561,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2022-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2023-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 507.35,
+          "gross_profit_margin": null,
+          "net_margin": -50.75,
+          "ebitda_margin": 11.15,
+          "return_on_equity": null,
+          "return_on_capital_employed": -5.14,
+          "debt_ratio": 1.04,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": -1.19,
+          "current_ratio": 0.24,
+          "quick_ratio": 0.23,
+          "inventory_by_sales_days": 3.93,
+          "debtors_by_sales_days": 23.47,
+          "payables_by_sales_days": 2.05,
+          "cash_conversion_cycle": 25.35,
+          "sales_by_net_fixed_assets": 0.17
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 155562083.01,
+            "producing_properties": null,
+            "intangible_assets": 126010.32,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 950769.41,
+            "other_noncurrent_assets": 821807,
+            "current_investments": 0,
+            "inventories": 290625,
+            "trade_receivables": 1736071.37,
+            "cash_and_bank_balances": 1962899.6,
+            "short_term_loans_and_advances": 890202.51,
+            "other_current_assets": 0,
+            "given_assets_total": 162340468.22
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -61230906.4,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 153162281,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 4912572,
+            "long_term_provisions": 199204,
+            "short_term_borrowings": 14950409.09,
+            "trade_payables": 151995.32,
+            "other_current_liabilities": 5171683.21,
+            "short_term_provisions": 23230,
+            "given_liabilities_total": 162340468.22
+          },
+          "subTotals": {
+            "total_equity": -16230906.4,
+            "total_non_current_liabilities": 158274057,
+            "total_current_liabilities": 20297317.62,
+            "net_fixed_assets": 155688093.33,
+            "total_current_assets": 4879798.48,
+            "capital_wip": 0,
+            "total_debt": 168112690.09,
+            "total_other_non_current_assets": 1772576.41
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 155688000,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 27002725.85,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 3545680.7,
+            "total_other_expenses": 20446615.32,
+            "operating_profit": 3010429.83,
+            "other_income": 1525431.86,
+            "depreciation": 12349118.14,
+            "profit_before_interest_and_tax": -7813256.45,
+            "interest": 6558506.83,
+            "profit_before_tax_and_exceptional_items_before_tax": -14371763.28,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -14371763.28,
+            "income_tax": -668260,
+            "profit_for_period_from_continuing_operations": -13703503.28,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -13703503.28
+          },
+          "subTotals": {
+            "total_operating_cost": 23992296.02
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 27002725.85,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 12349118.14
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 215000,
+          "insurance_expenses": 178277,
+          "power_and_fuel": 2242632
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2021-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2022-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -92.41,
+          "gross_profit_margin": null,
+          "net_margin": -550.49,
+          "ebitda_margin": -76.74,
+          "return_on_equity": null,
+          "return_on_capital_employed": -11.18,
+          "debt_ratio": 0.95,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": -3.05,
+          "current_ratio": 0.41,
+          "quick_ratio": 0.39,
+          "inventory_by_sales_days": 15.19,
+          "debtors_by_sales_days": 101.47,
+          "payables_by_sales_days": 14.94,
+          "cash_conversion_cycle": 101.72,
+          "sales_by_net_fixed_assets": 0.03
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 167813000,
+            "producing_properties": null,
+            "intangible_assets": 224000,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 1088000,
+            "other_noncurrent_assets": 822000,
+            "current_investments": 0,
+            "inventories": 185000,
+            "trade_receivables": 1236000,
+            "cash_and_bank_balances": 3194000,
+            "short_term_loans_and_advances": 495000,
+            "other_current_assets": 0,
+            "given_assets_total": 175057000
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -47527000,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 158501000,
+            "deferred_tax_liabilities_net": 668000,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 5699000,
+            "long_term_provisions": 238000,
+            "short_term_borrowings": 7413000,
+            "trade_payables": 182000,
+            "other_current_liabilities": 4855000,
+            "short_term_provisions": 28000,
+            "given_liabilities_total": 175057000
+          },
+          "subTotals": {
+            "total_equity": -2527000,
+            "total_non_current_liabilities": 165106000,
+            "total_current_liabilities": 12478000,
+            "net_fixed_assets": 168037000,
+            "total_current_assets": 5110000,
+            "capital_wip": 0,
+            "total_debt": 165914000,
+            "total_other_non_current_assets": 1910000
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 168037211.47,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 4446000,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 1989000,
+            "total_other_expenses": 5869000,
+            "operating_profit": -3412000,
+            "other_income": 406000,
+            "depreciation": 15264000,
+            "profit_before_interest_and_tax": -18270000,
+            "interest": 5984000,
+            "profit_before_tax_and_exceptional_items_before_tax": -24254000,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -24254000,
+            "income_tax": 221000,
+            "profit_for_period_from_continuing_operations": -24475000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -24475000
+          },
+          "subTotals": {
+            "total_operating_cost": 7858000
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 4446000,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 15264000
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 125000,
+          "insurance_expenses": 118000,
+          "power_and_fuel": 1230000
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2020-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2021-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 259.88,
+          "gross_profit_margin": null,
+          "net_margin": -24.22,
+          "ebitda_margin": 18.16,
+          "return_on_equity": -64.65,
+          "return_on_capital_employed": -4.01,
+          "debt_ratio": 0.83,
+          "debt_by_equity": 7.09,
+          "interest_coverage_ratio": -0.99,
+          "current_ratio": 0.72,
+          "quick_ratio": 0.65,
+          "inventory_by_sales_days": 2.3,
+          "debtors_by_sales_days": 6.19,
+          "payables_by_sales_days": 1.83,
+          "cash_conversion_cycle": 6.66,
+          "sales_by_net_fixed_assets": 0.32
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 182978244,
+            "producing_properties": null,
+            "intangible_assets": 322950.32,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 1046797,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 369396.36,
+            "trade_receivables": 993060.24,
+            "cash_and_bank_balances": 1794183.47,
+            "short_term_loans_and_advances": 448912,
+            "other_current_assets": 0,
+            "given_assets_total": 187953543.39
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -23052410.58,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 155530775,
+            "deferred_tax_liabilities_net": 446990,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 4900207,
+            "long_term_provisions": 116124,
+            "short_term_borrowings": 0,
+            "trade_payables": 293454.67,
+            "other_current_liabilities": 4703510.3,
+            "short_term_provisions": 14893,
+            "given_liabilities_total": 187953543.39
+          },
+          "subTotals": {
+            "total_equity": 21947589.42,
+            "total_non_current_liabilities": 160994096,
+            "total_current_liabilities": 5011857.97,
+            "net_fixed_assets": 183301194.32,
+            "total_current_assets": 3605552.07,
+            "capital_wip": 0,
+            "total_debt": 155530775,
+            "total_other_non_current_assets": 1046797
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 208647948.68,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 58575795.63,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 7900680,
+            "total_other_expenses": 40037676.25,
+            "operating_profit": 10637439.38,
+            "other_income": 961299,
+            "depreciation": 18723151.6,
+            "profit_before_interest_and_tax": -7124413.22,
+            "interest": 7171977,
+            "profit_before_tax_and_exceptional_items_before_tax": -14296390.22,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -14296390.22,
+            "income_tax": -106630,
+            "profit_for_period_from_continuing_operations": -14189760.22,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -14189760.22
+          },
+          "subTotals": {
+            "total_operating_cost": 47938356.25
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 58575795.63,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 18723151.6
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 165000,
+          "insurance_expenses": 110984,
+          "power_and_fuel": 4515897
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2019-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2020-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": -49.68,
+          "ebitda_margin": 15.52,
+          "return_on_equity": -22.38,
+          "return_on_capital_employed": -1.93,
+          "debt_ratio": 0.79,
+          "debt_by_equity": 4.66,
+          "interest_coverage_ratio": -1.11,
+          "current_ratio": 1.69,
+          "quick_ratio": 1.66,
+          "inventory_by_sales_days": 5.85,
+          "debtors_by_sales_days": 28.67,
+          "payables_by_sales_days": 6.04,
+          "cash_conversion_cycle": 28.48,
+          "sales_by_net_fixed_assets": 0.08
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 198420645.82,
+            "producing_properties": null,
+            "intangible_assets": 178132.65,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 607049,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 792158,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 260710.01,
+            "trade_receivables": 1278260.43,
+            "cash_and_bank_balances": 4637466.37,
+            "short_term_loans_and_advances": 6414667.36,
+            "other_current_assets": 0,
+            "given_assets_total": 212589089.64
+          },
+          "liabilities": {
+            "share_capital": 45000000,
+            "reserves_and_surplus": -8862650.36,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 168465288,
+            "deferred_tax_liabilities_net": 553620,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 269202.16,
+            "other_current_liabilities": 7163629.84,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 212589089.64
+          },
+          "subTotals": {
+            "total_equity": 36137349.64,
+            "total_non_current_liabilities": 169018908,
+            "total_current_liabilities": 7432832,
+            "net_fixed_assets": 198598778.47,
+            "total_current_assets": 12591104.17,
+            "capital_wip": 607049,
+            "total_debt": 168465288,
+            "total_other_non_current_assets": 792158
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 198598778.47,
+            "trade_receivable_exceeding_six_months": 1278260.43
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 16276405.58,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 2343791,
+            "total_other_expenses": 11405917.66,
+            "operating_profit": 2526696.92,
+            "other_income": 127000,
+            "depreciation": 6597404.76,
+            "profit_before_interest_and_tax": -3943707.84,
+            "interest": 3552622.75,
+            "profit_before_tax_and_exceptional_items_before_tax": -7496330.59,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -7496330.59,
+            "income_tax": 590540,
+            "profit_for_period_from_continuing_operations": -8086870.59,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -8086870.59
+          },
+          "subTotals": {
+            "total_operating_cost": 13749708.66
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 16276405.58,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 6597404.76
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 122500,
+          "insurance_expenses": 40390,
+          "power_and_fuel": 1570941.14
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2018-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2019-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -0.57,
+          "return_on_capital_employed": -0.23,
+          "debt_ratio": 0.56,
+          "debt_by_equity": 1.32,
+          "interest_coverage_ratio": -86.27,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 22416046,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 63902716.95,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 36920,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 4577254,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 1190991.28,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 92123928.23
+          },
+          "liabilities": {
+            "share_capital": 40200000,
+            "reserves_and_surplus": -775779.77,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 17623270,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 34303183,
+            "trade_payables": 0,
+            "other_current_liabilities": 773255,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 92123928.23
+          },
+          "subTotals": {
+            "total_equity": 39424220.23,
+            "total_non_current_liabilities": 17623270,
+            "total_current_liabilities": 35076438,
+            "net_fixed_assets": 22416046,
+            "total_current_assets": 1190991.28,
+            "capital_wip": 63902716.95,
+            "total_debt": 51926453,
+            "total_other_non_current_assets": 4614174
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 86344960.95,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 182668.77,
+            "operating_profit": -182668.77,
+            "other_income": 0,
+            "depreciation": 24370,
+            "profit_before_interest_and_tax": -207038.77,
+            "interest": 2400,
+            "profit_before_tax_and_exceptional_items_before_tax": -209438.77,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -209438.77,
+            "income_tax": 14810,
+            "profit_for_period_from_continuing_operations": -224248.77,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -224248.77
+          },
+          "subTotals": {
+            "total_operating_cost": 182668.77
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 24370
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 66750,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2017-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2018-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": null,
+          "return_on_capital_employed": -0.41,
+          "debt_ratio": 1.02,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.01,
+          "quick_ratio": 0.01,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 22308762,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 813367,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 51730,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 960000,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 143660,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 24277519
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": -551531,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 24673050,
+            "trade_payables": 0,
+            "other_current_liabilities": 56000,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 24277519
+          },
+          "subTotals": {
+            "total_equity": -451531,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 24729050,
+            "net_fixed_assets": 22308762,
+            "total_current_assets": 143660,
+            "capital_wip": 813367,
+            "total_debt": 24673050,
+            "total_other_non_current_assets": 1011730
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 22308762,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 96400,
+            "operating_profit": -96400,
+            "other_income": 0,
+            "depreciation": 1828,
+            "profit_before_interest_and_tax": -98228,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -98228,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -98228,
+            "income_tax": 32964,
+            "profit_for_period_from_continuing_operations": -131192,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -131192
+          },
+          "subTotals": {
+            "total_operating_cost": 96400
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 1828
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 41904,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL IN 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2016-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2017-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": null,
+          "return_on_capital_employed": -2.25,
+          "debt_ratio": 1.01,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": -690.83,
+          "current_ratio": 0.01,
+          "quick_ratio": 0.01,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 22180500,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 84694,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 10000,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 174467,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 22449661
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": -420339,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 22750000,
+            "trade_payables": 0,
+            "other_current_liabilities": 20000,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 22449661
+          },
+          "subTotals": {
+            "total_equity": -320339,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 22770000,
+            "net_fixed_assets": 22180500,
+            "total_current_assets": 174467,
+            "capital_wip": 0,
+            "total_debt": 22750000,
+            "total_other_non_current_assets": 94694
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 22180500,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 504303,
+            "operating_profit": -504303,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -504303,
+            "interest": 730,
+            "profit_before_tax_and_exceptional_items_before_tax": -505033,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -505033,
+            "income_tax": -84694,
+            "profit_for_period_from_continuing_operations": -420339,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -420339
+          },
+          "subTotals": {
+            "total_operating_cost": 504303
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 48500,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "SANILKUMAR MADHAVIKUTTY BHASKARAN",
+          "auditor_firm_name": "KUMAR & BIJU ASSOCIATES LLP",
+          "pan": "AACFK9815F",
+          "membership_number": "029122",
+          "firm_registration_number": "006113S",
+          "address": "F-1 CHORUS, KOCHAR ROAD SASTHAMANGALAM P O THIRUVANANTHAPURAM KL INDIA 695010"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2025",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 4362210.28,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 121568630.06,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2024",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 3902259.94,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 130125432.12,
+        "trade_receivable_exceeding_six_months": 543494.01,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2023",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 4099243.5,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 139184372.85,
+        "trade_receivable_exceeding_six_months": 210609,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2022",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 3546000,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 155688000,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2021",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 1988941,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 168037211.47,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2020",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 7900680,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 208647948.68,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2019",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 2343791,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 198598778.47,
+        "trade_receivable_exceeding_six_months": 1278260.43,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2018",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 86344960.95,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2017",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 22308762,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2016",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 22180500,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "Events and Entertainment",
+        "segments": [
+          "Cinema and Multiplex"
+        ]
+      }
+    ],
+    "principal_business_activities": [
+      {
+        "year": "2024",
+        "main_activity_group_code": "J",
+        "main_activity_group_description": "Information and communication",
+        "business_activity_code": "J3",
+        "business_activity_description": "Motion picture, video and television programme production, sound recording and music publishing activities",
+        "percentage_of_turnover": 100
+      }
+    ],
+    "related_party_transactions": [
+      {
+        "financial_year": "2025-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2024-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2023-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2022-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2021-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2020-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2019-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2018-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2017-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2016-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      }
+    ],
+    "establishments_registered_with_epfo": [
+      {
+        "establishment_id": "KRKCH1938455000",
+        "establishment_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+        "working_status": "LIVE ESTABLISHMENT",
+        "principal_business_activities": "THEATERS HOLDING DRAMATIC PERFORMANCES",
+        "date_of_setup": "2015-04-23",
+        "address": "Near Madhav Junction Haripad,Haripad,KERALA,690514,India",
+        "city": "Haripad",
+        "exemption_status_edli": "UNEXEMPTED",
+        "exemption_status_pension": "UNEXEMPTED",
+        "exemption_status_pf": "UNEXEMPTED",
+        "latest_wage_month": "AUG-25",
+        "latest_date_of_credit": null,
+        "no_of_employees": 3,
+        "amount": 11525,
+        "payment_timeliness": "Payment After Due Date in last 12 Months.",
+        "filing_details": [
+          {
+            "wage_month": "AUG-25",
+            "trrn": "2732509002427",
+            "date_of_credit": "2025-09-16",
+            "payment_due_date": "2025-09-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "JUL-25",
+            "trrn": "2732508005661",
+            "date_of_credit": "2025-08-15",
+            "payment_due_date": "2025-08-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-25",
+            "trrn": "2732507006232",
+            "date_of_credit": "2025-07-16",
+            "payment_due_date": "2025-07-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "MAY-25",
+            "trrn": "2732506003959",
+            "date_of_credit": "2025-06-16",
+            "payment_due_date": "2025-06-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "APR-25",
+            "trrn": "2732505005906",
+            "date_of_credit": "2025-05-14",
+            "payment_due_date": "2025-05-15",
+            "no_of_employees": 3,
+            "amount": 10643,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "2732504002622",
+            "date_of_credit": "2025-04-13",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-25",
+            "trrn": "2732503003506",
+            "date_of_credit": "2025-03-11",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 3,
+            "amount": 11060,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-25",
+            "trrn": "2732502001407",
+            "date_of_credit": "2025-02-12",
+            "payment_due_date": "2025-02-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-24",
+            "trrn": "2732501002274",
+            "date_of_credit": "2025-01-18",
+            "payment_due_date": "2025-01-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "NOV-24",
+            "trrn": "2732412001555",
+            "date_of_credit": "2024-12-13",
+            "payment_due_date": "2024-12-15",
+            "no_of_employees": 3,
+            "amount": 11302,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-24",
+            "trrn": "2732411001663",
+            "date_of_credit": "2024-11-17",
+            "payment_due_date": "2024-11-15",
+            "no_of_employees": 3,
+            "amount": 11057,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "SEP-24",
+            "trrn": "2732410001189",
+            "date_of_credit": "2024-10-16",
+            "payment_due_date": "2024-10-15",
+            "no_of_employees": 3,
+            "amount": 10210,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "AUG-24",
+            "trrn": "2732409001546",
+            "date_of_credit": "2024-10-16",
+            "payment_due_date": "2024-09-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "JUL-24",
+            "trrn": "2732408001248",
+            "date_of_credit": "2024-08-10",
+            "payment_due_date": "2024-08-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-24",
+            "trrn": "2732407001356",
+            "date_of_credit": "2024-07-06",
+            "payment_due_date": "2024-07-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-24",
+            "trrn": "2732406001530",
+            "date_of_credit": "2024-06-13",
+            "payment_due_date": "2024-06-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-24",
+            "trrn": "2732405006077",
+            "date_of_credit": "2024-05-15",
+            "payment_due_date": "2024-05-15",
+            "no_of_employees": 3,
+            "amount": 11055,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-24",
+            "trrn": "2732404001184",
+            "date_of_credit": "2024-04-09",
+            "payment_due_date": "2024-04-15",
+            "no_of_employees": 3,
+            "amount": 11425,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-24",
+            "trrn": "2732403000969",
+            "date_of_credit": "2024-03-06",
+            "payment_due_date": "2024-03-15",
+            "no_of_employees": 3,
+            "amount": 11405,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-24",
+            "trrn": "2732402000925",
+            "date_of_credit": "2024-02-07",
+            "payment_due_date": "2024-02-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-23",
+            "trrn": "2732401001572",
+            "date_of_credit": "2024-01-12",
+            "payment_due_date": "2024-01-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-23",
+            "trrn": "2732312000903",
+            "date_of_credit": "2023-12-01",
+            "payment_due_date": "2023-12-15",
+            "no_of_employees": 3,
+            "amount": 11525,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-23",
+            "trrn": "2732311001057",
+            "date_of_credit": "2023-11-13",
+            "payment_due_date": "2023-11-15",
+            "no_of_employees": 3,
+            "amount": 10735,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-23",
+            "trrn": "2732310001266",
+            "date_of_credit": "2023-10-09",
+            "payment_due_date": "2023-10-15",
+            "no_of_employees": 3,
+            "amount": 11464,
+            "payment_timeliness": "Paid on Time"
+          }
+        ]
+      }
+    ],
+    "shareholdings": [
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 4500000,
+        "indian_held_percentage_of_shares": 100,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 4500000,
+        "total_percentage_of_shares": 100
+      },
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      }
+    ],
+    "shareholdings_more_than_five_percent": [
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "MOHANLAL",
+            "shareholding_percentage": 99.98,
+            "no_of_shares": 4499000
+          }
+        ],
+        "others": [],
+        "financial_year": "2024-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "MOHANLAL",
+            "shareholding_percentage": 99.98,
+            "no_of_shares": 4499000
+          }
+        ],
+        "others": [],
+        "financial_year": "2023-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "MOHANLAL",
+            "shareholding_percentage": 99.98,
+            "no_of_shares": 4499000
+          }
+        ],
+        "others": [],
+        "financial_year": "2022-03-31"
+      }
+    ],
+    "shareholdings_summary": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "total_equity_shares": 4500000,
+        "total_preference_shares": 0,
+        "promoter": 3,
+        "public": null,
+        "total": 3,
+        "metadata": {
+          "doc_id": "633/U92140KL2015PTC038339/mca/AnnualReturnsEform/fd7330513a901d912b7a81d44e9fbb51v1.pdf",
+          "xml_to_pdf_converted_doc_id": null
+        }
+      }
+    ],
+    "director_shareholdings": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "00149939",
+        "full_name": "MOHANLAL VISWANATHAN NAIR",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 4499000,
+        "percentage_holding": 99.98
+      },
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "02207147",
+        "full_name": "SUCHITRA MOHANLAL",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 900,
+        "percentage_holding": 0.02
+      },
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "01662075",
+        "full_name": "MALEKUDY JOSEPH ANTONY",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 100,
+        "percentage_holding": 0
+      }
+    ],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2018-08-10",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 4800000,
+        "number_of_securities_allotted": 480000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2018-01-16",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 3100000,
+        "number_of_securities_allotted": 310000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2017-11-18",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 27100000,
+        "number_of_securities_allotted": 2710000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2017-08-18",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 8900000,
+        "number_of_securities_allotted": 890000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2017-06-30",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 1000000,
+        "number_of_securities_allotted": 100000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      }
+    ],
+    "peer_comparison": [
+      {
+        "bizIndustry": "Events and Entertainment",
+        "bizSegment": "Cinema and Multiplex",
+        "refYear": "2025",
+        "peers": [
+          {
+            "cin": "U92190PN2009PTC134204",
+            "legalName": "ABHIRUCHI FUN & FOOD VILLAGE PRIVATE LIMITED",
+            "revenue": 94676957.44,
+            "city": "PUNE"
+          },
+          {
+            "cin": "U93000MH2009PTC193284",
+            "legalName": "K SERA SERA BOX OFFICE PRIVATE LIMITED",
+            "revenue": 91966000,
+            "city": "MUMBAI"
+          },
+          {
+            "cin": "U92140KL2015PTC038339",
+            "legalName": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+            "revenue": 86979885.2,
+            "city": "Alappuzha"
+          },
+          {
+            "cin": "U74140MH2020PTC339275",
+            "legalName": "STARLIGHT BOX THEATRES PRIVATE LIMITED",
+            "revenue": 74514169,
+            "city": "MUMBAI"
+          },
+          {
+            "cin": "U59141DL1971PTC005510",
+            "legalName": "MALHOTRA BROTHERS (EXHIBITORS) PRIVATE LIMITED",
+            "revenue": 74337049,
+            "city": "NEW DELHI"
+          }
+        ],
+        "benchMarks": [
+          {
+            "year": "2025",
+            "no_of_peers_in_sample": 30,
+            "revenue": 8.697988520000001,
+            "revenue_growth": 7.54,
+            "net_margin": 23.82,
+            "ebitda_margin": 29.46,
+            "return_on_equity": 151.9,
+            "sales_by_net_fixed_assets": 0.72,
+            "inventory_holding_period": 1.69,
+            "debtor_days_outstanding": 34.44,
+            "trade_payable_days": 1.52,
+            "cash_conversion_cycle": 34.60999999999999,
+            "debt_by_equity": 8.23,
+            "median_revenue": 3.9320346,
+            "median_revenue_growth": 2.43,
+            "median_net_margin": 5.734999999999999,
+            "median_ebitda_margin": 20.744999999999997,
+            "median_return_on_equity": 7.24,
+            "median_sales_by_net_fixed_assets": 0.63,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 22.145000000000003,
+            "median_trade_payable_days": 22.73,
+            "median_cash_conversion_cycle": 2.42,
+            "median_debt_by_equity": 0.905
+          },
+          {
+            "year": "2024",
+            "no_of_peers_in_sample": 29,
+            "revenue": 8.088004478,
+            "revenue_growth": 12.42,
+            "net_margin": 15.19,
+            "ebitda_margin": 27.31,
+            "return_on_equity": null,
+            "sales_by_net_fixed_assets": 0.62,
+            "inventory_holding_period": 2.23,
+            "debtor_days_outstanding": 24.5,
+            "trade_payable_days": 1.77,
+            "cash_conversion_cycle": 24.96,
+            "debt_by_equity": null,
+            "median_revenue": 3.2835482,
+            "median_revenue_growth": 9.645,
+            "median_net_margin": 7.66,
+            "median_ebitda_margin": 23.1,
+            "median_return_on_equity": 6.03,
+            "median_sales_by_net_fixed_assets": 0.63,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 18.84,
+            "median_trade_payable_days": 14.27,
+            "median_cash_conversion_cycle": 3.45,
+            "median_debt_by_equity": 1.05
+          },
+          {
+            "year": "2023",
+            "no_of_peers_in_sample": 28,
+            "revenue": 7.194209138,
+            "revenue_growth": 166.43,
+            "net_margin": -4.36,
+            "ebitda_margin": 22.78,
+            "return_on_equity": null,
+            "sales_by_net_fixed_assets": 0.52,
+            "inventory_holding_period": 1.87,
+            "debtor_days_outstanding": 15.94,
+            "trade_payable_days": 0.58,
+            "cash_conversion_cycle": 17.23,
+            "debt_by_equity": null,
+            "median_revenue": 2.7917199,
+            "median_revenue_growth": 101.61,
+            "median_net_margin": 9.004999999999999,
+            "median_ebitda_margin": 24.665,
+            "median_return_on_equity": 2.02,
+            "median_sales_by_net_fixed_assets": 0.52,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 35.285,
+            "median_trade_payable_days": 29.089999999999996,
+            "median_cash_conversion_cycle": 3.825000000000001,
+            "median_debt_by_equity": 1.375
+          },
+          {
+            "year": "2022",
+            "no_of_peers_in_sample": 27,
+            "revenue": 2.700272585,
+            "revenue_growth": 507.35,
+            "net_margin": -50.75,
+            "ebitda_margin": 11.15,
+            "return_on_equity": null,
+            "sales_by_net_fixed_assets": 0.17,
+            "inventory_holding_period": 3.93,
+            "debtor_days_outstanding": 23.47,
+            "trade_payable_days": 2.05,
+            "cash_conversion_cycle": 25.349999999999998,
+            "debt_by_equity": null,
+            "median_revenue": 1.2899074,
+            "median_revenue_growth": 194.10500000000002,
+            "median_net_margin": 8.79,
+            "median_ebitda_margin": 15.27,
+            "median_return_on_equity": 2.4450000000000003,
+            "median_sales_by_net_fixed_assets": 0.28,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 48.54,
+            "median_trade_payable_days": 34.9,
+            "median_cash_conversion_cycle": 9.610000000000003,
+            "median_debt_by_equity": 0.75
+          }
+        ]
+      }
+    ],
+    "gst_details": [
+      {
+        "gstin": "32AAFCV0901M1ZI",
+        "status": "Active",
+        "company_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+        "trade_name": "VISMAYAS MULTIPLEX PRIVATE LIMITED",
+        "state": "Kerala",
+        "state_jurisdiction": "Taxpayer Services  Circle Poojappura",
+        "centre_jurisdiction": "PAPPANAMCODE RANGE",
+        "date_of_registration": "2018-06-25",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Supplier of Services",
+        "filing_timeliness": "Filed After Due Date in last 12 Months,",
+        "filings": [
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": "2025-11-20",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-11-11",
+            "filing_due_date": "2025-11-11",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-10-23",
+            "filing_due_date": "2025-10-20",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-09-18",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-09-18",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-09-18",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-09-18",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-09-18",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-10",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-19",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-09",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-19",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-11",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-18",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-11",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-10",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-10",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2025-03-27",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-19",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-11",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-20",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-11",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-11",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2024-12-31",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-11",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-11-25",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-11-25",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-20",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-11",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-18",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-10",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-20",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-20",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-08-20",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-10",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-10",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-20",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-11",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-09",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-19",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-10",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-19",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-03-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-03-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2024-03-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-11",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-19",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-10",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-01-19",
+            "filing_due_date": "2024-01-20",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-01-11",
+            "filing_due_date": "2024-01-11",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2023-12-31",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2023-12-30",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2023-12-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-12-19",
+            "filing_due_date": "2023-12-20",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2023-12-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-12-09",
+            "filing_due_date": "2023-12-11",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      }
+    ],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": {
+      "overall_financial_score": 4,
+      "growth_score": 3,
+      "profitability_score": 5,
+      "liquidity_score": 4,
+      "solvency_score": 3,
+      "efficiency_score": 5
+    },
+    "key_indicators": {
+      "revenue": "Between 5 and 50 cr.",
+      "profit": "Between 1 and 5 cr.",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": true,
+      "epf_payment_delay": true
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2025-03-31",
+        "filing_date": "2025-11-24"
+      },
+      "mgt_7": {
+        "financial_year": "2024-03-31",
+        "filing_date": "2024-11-15"
+      }
+    }
+  }
+}

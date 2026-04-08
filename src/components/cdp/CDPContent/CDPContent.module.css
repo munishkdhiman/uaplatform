@@ -1,0 +1,90 @@
+.wrapper { width: 100%; display: flex; flex-direction: column; gap: var(--space-6); position: relative; }
+
+/* Sticky Main Nav */
+.mainNav {
+  background: var(--color-bg-primary);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-6);
+}
+
+.navContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-5);
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks li a {
+  display: block;
+  padding: 16px 24px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.navLinks li a:hover {
+  color: var(--color-primary);
+  background-color: var(--color-primary-subtle);
+  border-bottom-color: var(--color-primary);
+}
+
+.navLinks li a.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+/* Content Grid Layout */
+.gridContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-5);
+  width: 100%;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.mainColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  position: sticky;
+  top: 100px; /* Offset below sticky nav */
+}
+
+/* Mobile responsive */
+@media (max-width: 992px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  .sidebar {
+    position: static;
+  }
+}

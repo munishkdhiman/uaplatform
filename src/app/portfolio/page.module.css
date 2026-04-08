@@ -1,0 +1,27 @@
+.page { display: flex; flex-direction: column; gap: var(--space-6); }
+
+.summaryGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+.summaryCard {
+  padding: var(--space-5);
+  background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius-lg);
+  display: flex; flex-direction: column; gap: var(--space-1);
+}
+.summaryLabel { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); }
+.summaryValue { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+.positive { color: var(--color-success); }
+
+.tableWrap {
+  background: var(--color-bg-card); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden;
+}
+
+.companyCell { display: flex; align-items: center; gap: var(--space-3); }
+.avatar { width: 34px; height: 34px; border-radius: var(--radius-md); background: var(--color-accent-dim); color: var(--color-accent); display: flex; align-items: center; justify-content: center; font-size: 0.68rem; font-weight: 700; }
+.companyName { font-weight: 600; }
+
+.portfolioActions { display: flex; gap: var(--space-3); }
+.actionBtn { padding: var(--space-3) var(--space-5); background: var(--color-accent); color: white; border: none; border-radius: var(--radius-md); font-family: var(--font-sans); font-weight: 700; cursor: pointer; }
+.actionBtn:hover { background: var(--color-accent-dark); }
+.actionBtnSecondary { padding: var(--space-3) var(--space-5); background: none; border: 1px solid var(--color-border); border-radius: var(--radius-md); font-family: var(--font-sans); font-weight: 600; cursor: pointer; color: var(--color-text-primary); }
+.actionBtnSecondary:hover { border-color: var(--color-accent); }
+
+@media (max-width: 768px) { .summaryGrid { grid-template-columns: repeat(2, 1fr); } }

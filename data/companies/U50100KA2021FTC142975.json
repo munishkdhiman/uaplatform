@@ -1,0 +1,3481 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2026-01-18",
+    "identifier_changed": true
+  },
+  "data": {
+    "company": {
+      "cin": "U50100PN2021FTC244492",
+      "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2021-01-08",
+      "paid_up_capital": 1360000000,
+      "sum_of_charges": 0,
+      "authorized_capital": 1360000000,
+      "active_compliance": null,
+      "cirp_status": null,
+      "lei": {
+        "number": "254900VH16ZTDBB6KN58",
+        "status": "ISSUED",
+        "registration_date": "2021-01-22",
+        "last_updated_date": "2026-03-09",
+        "next_renewal_date": "2027-03-09"
+      },
+      "registered_address": {
+        "full_address": "Tower B- 101, 1st Floor, Panchshil Business Park, Lohegaon , Viman nagar, Pune, Pune, Maharashtra - 411014",
+        "address_line1": "Tower B- 101, 1st Floor",
+        "address_line2": "Panchshil Business Park, Lohegaon , Viman nagar",
+        "city": "Pune",
+        "pincode": "411014",
+        "state": "Maharashtra"
+      },
+      "business_address": {
+        "address_line1": "Tower B-101, 1st Floor, Panchshil Business Park,",
+        "address_line2": "Lohegaon, Viman Nagar",
+        "city": "Pune",
+        "pincode": 411014,
+        "state": "MAHARASHTRA"
+      },
+      "pan": "AAICT3460E",
+      "website": "https://www.tesla.com/",
+      "classification": "Private Limited Foreign Company Incorporated in India",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2025-09-29",
+      "last_filing_date": "2025-03-31",
+      "email": "internationalcorporate@tesla.com"
+    },
+    "description": {
+      "desc_thousand_char": "Tesla India Motors and Energy Private Limited (TIMEPL), as per its filings, is engaged in the business of the sale of electric vehicles and energy products, their parts, components, equipment, and accessories. The company was incorporated in 2021 and has its registered office located in Maharashtra."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": null,
+        "din": "09024103",
+        "name": "DAVID JON FEINSTEIN",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1978-01-20",
+        "age": 48,
+        "date_of_appointment": "2021-01-08",
+        "date_of_appointment_for_current_designation": "2021-01-08",
+        "date_of_cessation": null,
+        "nationality": "United States",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2021-01-08",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "10343659",
+        "name": "JOSEPH AARON GRUBER",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1966-09-08",
+        "age": 60,
+        "date_of_appointment": "2023-10-07",
+        "date_of_appointment_for_current_designation": "2024-09-30",
+        "date_of_cessation": null,
+        "nationality": "United States",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2024-09-30",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2023-10-07",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AUBPS7349K",
+        "din": "06845814",
+        "name": "VENKATRANGAM SREERAM",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1978-05-05",
+        "age": 48,
+        "date_of_appointment": "2021-01-08",
+        "date_of_appointment_for_current_designation": "2021-01-08",
+        "date_of_cessation": "2021-06-22",
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2021-01-08",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "11251812",
+        "name": "RAJAT",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1993-08-12",
+        "age": 33,
+        "date_of_appointment": "2025-08-29",
+        "date_of_appointment_for_current_designation": "2025-09-29",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2025-09-29",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2025-08-29",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "11061807",
+        "name": "ASHUTOSH KUMAR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1986-09-01",
+        "age": 40,
+        "date_of_appointment": "2025-04-22",
+        "date_of_appointment_for_current_designation": "2025-09-29",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2025-09-29",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2025-04-22",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "VENKATRANGAM SREERAM",
+        "pan": "AUBPS7349K",
+        "din": "06845814",
+        "network": {
+          "companies": [
+            {
+              "cin": "U74999TN2014PTC095787",
+              "legal_name": "XENON AUTOMOTIVE INDIA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2014-04-01",
+              "paid_up_capital": 4223750,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-04-01",
+              "date_of_appointment_for_current_designation": "2014-04-01",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U72900TN2020PTC137301",
+              "legal_name": "CLEARQUOTE TECHNOLOGIES INDIA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2020-08-22",
+              "paid_up_capital": 70000,
+              "sum_of_charges": 0,
+              "city": "Chennai",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2020-08-22",
+              "date_of_appointment_for_current_designation": "2020-08-22",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U50100PN2021FTC244492",
+              "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-01-08",
+              "paid_up_capital": 1360000000,
+              "sum_of_charges": 0,
+              "city": "Pune",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-01-08",
+              "date_of_appointment_for_current_designation": "2021-01-08",
+              "date_of_cessation": "2021-06-22"
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "DAVID JON FEINSTEIN",
+        "pan": null,
+        "din": "09024103",
+        "network": {
+          "companies": [
+            {
+              "cin": "U50100PN2021FTC244492",
+              "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-01-08",
+              "paid_up_capital": 1360000000,
+              "sum_of_charges": 0,
+              "city": "Pune",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-01-08",
+              "date_of_appointment_for_current_designation": "2021-01-08",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "JOSEPH AARON GRUBER",
+        "pan": null,
+        "din": "10343659",
+        "network": {
+          "companies": [
+            {
+              "cin": "U50100PN2021FTC244492",
+              "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-01-08",
+              "paid_up_capital": 1360000000,
+              "sum_of_charges": 0,
+              "city": "Pune",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-10-07",
+              "date_of_appointment_for_current_designation": "2024-09-30",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "ASHUTOSH KUMAR",
+        "pan": null,
+        "din": "11061807",
+        "network": {
+          "companies": [
+            {
+              "cin": "U50100PN2021FTC244492",
+              "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-01-08",
+              "paid_up_capital": 1360000000,
+              "sum_of_charges": 0,
+              "city": "Pune",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2025-04-22",
+              "date_of_appointment_for_current_designation": "2025-09-29",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "RAJAT",
+        "pan": null,
+        "din": "11251812",
+        "network": {
+          "companies": [
+            {
+              "cin": "U50100PN2021FTC244492",
+              "legal_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-01-08",
+              "paid_up_capital": 1360000000,
+              "sum_of_charges": 0,
+              "city": "Pune",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2025-08-29",
+              "date_of_appointment_for_current_designation": "2025-09-29",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "internationalcorporate@tesla.com",
+          "status": null
+        },
+        {
+          "emailId": "apacpress@tesla.com",
+          "status": null
+        },
+        {
+          "emailId": "eupress@tesla.com",
+          "status": null
+        },
+        {
+          "emailId": "resolutions@tesla.com",
+          "status": null
+        },
+        {
+          "emailId": "press@tesla.com",
+          "status": null
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "9567337555",
+          "status": null
+        }
+      ]
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [
+      {
+        "year": "2025-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 50.38,
+          "gross_profit_margin": null,
+          "net_margin": 2.66,
+          "ebitda_margin": 13.67,
+          "return_on_equity": 0.97,
+          "return_on_capital_employed": 0.97,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 5.99,
+          "current_ratio": 13.54,
+          "quick_ratio": 13.42,
+          "inventory_by_sales_days": 7.84,
+          "debtors_by_sales_days": 607.71,
+          "payables_by_sales_days": 23.54,
+          "cash_conversion_cycle": 592.01,
+          "sales_by_net_fixed_assets": 3.16
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 65838530,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": null,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": null,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 48005190,
+            "current_investments": 0,
+            "inventories": 4472610,
+            "trade_receivables": 346791500,
+            "cash_and_bank_balances": 102787730,
+            "short_term_loans_and_advances": 58217770,
+            "other_current_assets": 0,
+            "given_assets_total": 626113330
+          },
+          "liabilities": {
+            "share_capital": 500000000,
+            "reserves_and_surplus": 73522550,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 488730,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 14257170,
+            "short_term_borrowings": 0,
+            "trade_payables": 13433090,
+            "other_current_liabilities": 19668540,
+            "short_term_provisions": 4743250,
+            "given_liabilities_total": 626113330
+          },
+          "subTotals": {
+            "total_equity": 573522550,
+            "total_non_current_liabilities": 14745900,
+            "total_current_liabilities": 37844880,
+            "net_fixed_assets": 65838530,
+            "total_current_assets": 512269610,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 48005190
+          },
+          "metadata": {
+            "doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1.pdf",
+            "xml_to_pdf_converted_doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1_593207248-TESLA-INDIA-MOTORS-AND-ENERGY-PRIVATE-LIMITED-STANDALONE-29938-VI-2024-25-2-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 142898360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 208287300,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 134551050,
+            "total_other_expenses": 45256970,
+            "operating_profit": 28479280,
+            "other_income": 63640,
+            "depreciation": 22977440,
+            "profit_before_interest_and_tax": 5565480,
+            "interest": 928510,
+            "profit_before_tax_and_exceptional_items_before_tax": 4636970,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 4636970,
+            "income_tax": -911980,
+            "profit_for_period_from_continuing_operations": 5548950,
+            "profit_from_discontinuing_operation_after_tax": null,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 5548950
+          },
+          "subTotals": {
+            "total_operating_cost": 179808020
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": null,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": 0,
+            "revenue_from_sale_of_services": 208287300,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 22977440,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1.pdf",
+            "xml_to_pdf_converted_doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1_593207248-TESLA-INDIA-MOTORS-AND-ENERGY-PRIVATE-LIMITED-STANDALONE-29938-VI-2024-25-2-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 4636970,
+          "adjustment_for_finance_cost_and_depreciation": 23905950,
+          "adjustment_for_current_and_non_current_assets": -259362130,
+          "adjustment_for_current_and_non_current_liabilities": -5720790,
+          "other_adjustments_in_operating_activities": 79134030,
+          "cash_flows_from_used_in_operating_activities": -157405970,
+          "cash_outflow_from_purchase_of_assets": 11551850,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": null,
+          "other_adjustments_in_investing_activities": null,
+          "cash_flows_from_used_in_investing_activities": -11551850,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": null,
+          "interest_and_dividends_paid": -63640,
+          "other_adjustments_in_financing_activities": -741190,
+          "cash_flows_from_used_in_financing_activities": -677550,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": -169635370,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": -169635370,
+          "cash_flow_statement_at_end_of_period": 102787730
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 340000,
+          "insurance_expenses": 53740,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "Prince Lekhi",
+          "auditor_firm_name": "PRICE WATERHOUSE & CO CHARTERED AC",
+          "pan": "ACYPL6637J",
+          "membership_number": "515193",
+          "firm_registration_number": "304026E/E300009",
+          "address": "BUILDING NO. 8, 8 T H FLOOR,TOWER B, DLF CYBER CI TY, ,  GURUGRAM, HARYANA, INDIA"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": true,
+          "disclosures_auditor_report": [
+            {
+              "auditor": "We draw your attention to Note 31 in the financial statements regarding non-appointment of a whole-time Company Secretary by the Company as required by the Section 203 of the Act read with and Rule 8A of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014. The Consequential impact of this matter, if any, on the financial statements, is presently not ascertainable.",
+              "footnote": null
+            }
+          ],
+          "disclosures_director_report": [
+            {
+              "auditor": "We draw your attention to Note 31 in the financial statements regarding non-appointment of a whole-time Company Secretary by the Company as required by the Section 203 of the Act read with and Rule 8A of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014. The Consequential impact of this matter, if any, on the financial statements, is presently not ascertainable.",
+              "director": "The Board is taking all efforts to search for a suitable candidate and will appoint the same once suitable candidate has been selected.",
+              "footnote": null
+            }
+          ]
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2024-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 8.99,
+          "gross_profit_margin": null,
+          "net_margin": 2.88,
+          "ebitda_margin": 8.64,
+          "return_on_equity": 0.79,
+          "return_on_capital_employed": 0.89,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 143.28,
+          "current_ratio": 11.8,
+          "quick_ratio": 11.68,
+          "inventory_by_sales_days": 11.79,
+          "debtors_by_sales_days": 365,
+          "payables_by_sales_days": 32.15,
+          "cash_conversion_cycle": 344.64,
+          "sales_by_net_fixed_assets": 1.72
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 80443210,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": null,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": null,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 3495000,
+            "current_investments": 0,
+            "inventories": 4472610,
+            "trade_receivables": 138504210,
+            "cash_and_bank_balances": 272423100,
+            "short_term_loans_and_advances": 53294330,
+            "other_current_assets": 0,
+            "given_assets_total": 552632460
+          },
+          "liabilities": {
+            "share_capital": 500000000,
+            "reserves_and_surplus": 5744850,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 4215270,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 2942640,
+            "short_term_borrowings": 0,
+            "trade_payables": 12201340,
+            "other_current_liabilities": 24602710,
+            "short_term_provisions": 2925650,
+            "given_liabilities_total": 552632460
+          },
+          "subTotals": {
+            "total_equity": 505744850,
+            "total_non_current_liabilities": 7157910,
+            "total_current_liabilities": 39729700,
+            "net_fixed_assets": 80443210,
+            "total_current_assets": 468694250,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 3495000
+          },
+          "metadata": {
+            "doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1.pdf",
+            "xml_to_pdf_converted_doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1_593207248-TESLA-INDIA-MOTORS-AND-ENERGY-PRIVATE-LIMITED-STANDALONE-29938-VI-2024-25-2-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 134525600,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 138504210,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 12519770,
+            "total_employee_benefit_expense": 86790710,
+            "total_other_expenses": 27222120,
+            "operating_profit": 11971610,
+            "other_income": 19331610,
+            "depreciation": 26805770,
+            "profit_before_interest_and_tax": 4497450,
+            "interest": 31390,
+            "profit_before_tax_and_exceptional_items_before_tax": 4466060,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 4466060,
+            "income_tax": 475190,
+            "profit_for_period_from_continuing_operations": 3990870,
+            "profit_from_discontinuing_operation_after_tax": null,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 3990870
+          },
+          "subTotals": {
+            "total_operating_cost": 126532600
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": null,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": 0,
+            "revenue_from_sale_of_services": 138504210,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 26805770,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1.pdf",
+            "xml_to_pdf_converted_doc_id": "892/U50100PN2021FTC244492/mca/AnnualReturnsEform/7789c129866b55ef9e18a36ce9149330v1_593207248-TESLA-INDIA-MOTORS-AND-ENERGY-PRIVATE-LIMITED-STANDALONE-29938-VI-2024-25-2-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 4466060,
+          "adjustment_for_finance_cost_and_depreciation": 26837160,
+          "adjustment_for_current_and_non_current_assets": 49673000,
+          "adjustment_for_current_and_non_current_liabilities": -20829300,
+          "other_adjustments_in_operating_activities": 68874090,
+          "cash_flows_from_used_in_operating_activities": 129021010,
+          "cash_outflow_from_purchase_of_assets": 14309000,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": null,
+          "other_adjustments_in_investing_activities": null,
+          "cash_flows_from_used_in_investing_activities": -14309000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": null,
+          "interest_and_dividends_paid": 0,
+          "other_adjustments_in_financing_activities": -87416080,
+          "cash_flows_from_used_in_financing_activities": -87416080,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 27295930,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": 27295930,
+          "cash_flow_statement_at_end_of_period": 272423100
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 338100,
+          "insurance_expenses": 2342440,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "Prince Lekhi",
+          "auditor_firm_name": "PRICE WATERHOUSE & CO CHARTERED AC",
+          "pan": "ACYPL6637J",
+          "membership_number": "515193",
+          "firm_registration_number": "304026E/E300009",
+          "address": "BUILDING NO. 8, 8TH FLOOR,TOWER B, DLF CYBER CITY, , , GURUGRAM, HARYANA, INDIA"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2023-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2024-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -26.2,
+          "gross_profit_margin": null,
+          "net_margin": -2.29,
+          "ebitda_margin": 9.19,
+          "return_on_equity": -0.53,
+          "return_on_capital_employed": 0.61,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 23.25,
+          "current_ratio": 8.15,
+          "quick_ratio": 7.89,
+          "inventory_by_sales_days": 48.8,
+          "debtors_by_sales_days": 337.86,
+          "payables_by_sales_days": 105.45,
+          "cash_conversion_cycle": 281.21,
+          "sales_by_net_fixed_assets": 1.32
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 96106710,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": null,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": null,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 16992380,
+            "trade_receivables": 117635100,
+            "cash_and_bank_balances": 245127170,
+            "short_term_loans_and_advances": 143050500,
+            "other_current_assets": null,
+            "given_assets_total": 618911860
+          },
+          "liabilities": {
+            "share_capital": 500000000,
+            "reserves_and_surplus": 49269650,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 3740080,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 1769940,
+            "short_term_borrowings": 0,
+            "trade_payables": 36715540,
+            "other_current_liabilities": 24999650,
+            "short_term_provisions": 2417000,
+            "given_liabilities_total": 618911860
+          },
+          "subTotals": {
+            "total_equity": 549269650,
+            "total_non_current_liabilities": 5510020,
+            "total_current_liabilities": 64132190,
+            "net_fixed_assets": 96106710,
+            "total_current_assets": 522805150,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": "985/U50100KA2021FTC142975/mca/AnnualReturnsEform/f1a909f0b6215701c387f27ca198b10ev1.pdf",
+            "xml_to_pdf_converted_doc_id": "985/U50100KA2021FTC142975/mca/AnnualReturnsEform/f1a909f0b6215701c387f27ca198b10ev1_Instance-Tesla-India-Motors-2023-24-1.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 125032670,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 127083260,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 18596800,
+            "total_employee_benefit_expense": 84167520,
+            "total_other_expenses": 12636910,
+            "operating_profit": 11682030,
+            "other_income": 19687480,
+            "depreciation": 28039150,
+            "profit_before_interest_and_tax": 3330360,
+            "interest": 143240,
+            "profit_before_tax_and_exceptional_items_before_tax": 3187120,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 3187120,
+            "income_tax": 6102510,
+            "profit_for_period_from_continuing_operations": -2915390,
+            "profit_from_discontinuing_operation_after_tax": null,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -2915390
+          },
+          "subTotals": {
+            "total_operating_cost": 115401230
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": null,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": 9448160,
+            "revenue_from_sale_of_services": 117635100,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 28039150,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "985/U50100KA2021FTC142975/mca/AnnualReturnsEform/f1a909f0b6215701c387f27ca198b10ev1.pdf",
+            "xml_to_pdf_converted_doc_id": "985/U50100KA2021FTC142975/mca/AnnualReturnsEform/f1a909f0b6215701c387f27ca198b10ev1_Instance-Tesla-India-Motors-2023-24-1.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 3187120,
+          "adjustment_for_finance_cost_and_depreciation": 28182390,
+          "adjustment_for_current_and_non_current_assets": -3303690,
+          "adjustment_for_current_and_non_current_liabilities": -103605750,
+          "other_adjustments_in_operating_activities": 33451810,
+          "cash_flows_from_used_in_operating_activities": -42088120,
+          "cash_outflow_from_purchase_of_assets": 6421430,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": null,
+          "other_adjustments_in_investing_activities": null,
+          "cash_flows_from_used_in_investing_activities": -6421430,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": 149900000,
+          "interest_and_dividends_paid": null,
+          "other_adjustments_in_financing_activities": -143240,
+          "cash_flows_from_used_in_financing_activities": 149756760,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 101247210,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": 101247210,
+          "cash_flow_statement_at_end_of_period": 245127170
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 721260,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "KHANDELWAL ANURAG",
+          "auditor_firm_name": "PRICE WATERHOUSE & CO CHARTERED AC",
+          "pan": "AAHFP0187A",
+          "membership_number": "078571",
+          "firm_registration_number": "304026E/E300009",
+          "address": "M/S PRICE WATER HOUSE\n7TH AND 8TH FLOOR\nTOWER 8 B\nGURUGRAM - 122002, HARYANA, INDIA"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2022-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2023-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": 90.98,
+          "net_margin": 0.77,
+          "ebitda_margin": 1.91,
+          "return_on_equity": 0.36,
+          "return_on_capital_employed": 0.65,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 5.67,
+          "current_ratio": 2.49,
+          "quick_ratio": 2.28,
+          "inventory_by_sales_days": 75.43,
+          "debtors_by_sales_days": 335.05,
+          "payables_by_sales_days": 112.26,
+          "cash_conversion_cycle": 298.22,
+          "sales_by_net_fixed_assets": 9.58
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 17983660,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 99740770,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 559680,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": null,
+            "current_investments": 0,
+            "inventories": 35589180,
+            "trade_receivables": 158081020,
+            "cash_and_bank_balances": 143879960,
+            "short_term_loans_and_advances": 81681540,
+            "other_current_assets": null,
+            "given_assets_total": 537515810
+          },
+          "liabilities": {
+            "share_capital": 350100000,
+            "reserves_and_surplus": 16991370,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 1850500,
+            "short_term_borrowings": 0,
+            "trade_payables": 52963510,
+            "other_current_liabilities": 112951880,
+            "short_term_provisions": 2658550,
+            "given_liabilities_total": 537515810
+          },
+          "subTotals": {
+            "total_equity": 367091370,
+            "total_non_current_liabilities": 1850500,
+            "total_current_liabilities": 168573940,
+            "net_fixed_assets": 17983660,
+            "total_current_assets": 419231700,
+            "capital_wip": 99740770,
+            "total_debt": 0,
+            "total_other_non_current_assets": 559680
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 18870470,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 172210510,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 51117480,
+            "total_changes_in_inventories_or_finished_goods": -35589180,
+            "total_employee_benefit_expense": 93600130,
+            "total_other_expenses": 59797610,
+            "operating_profit": 3284470,
+            "other_income": 0,
+            "depreciation": 886810,
+            "profit_before_interest_and_tax": 2397660,
+            "interest": 422820,
+            "profit_before_tax_and_exceptional_items_before_tax": 1974840,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 1974840,
+            "income_tax": 654790,
+            "profit_for_period_from_continuing_operations": 1320050,
+            "profit_from_discontinuing_operation_after_tax": null,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 1320050
+          },
+          "subTotals": {
+            "total_operating_cost": 168926040
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": null,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": 14129490,
+            "revenue_from_sale_of_services": 158081020,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 886810,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 1974840,
+          "adjustment_for_finance_cost_and_depreciation": 1309630,
+          "adjustment_for_current_and_non_current_assets": -259053910,
+          "adjustment_for_current_and_non_current_liabilities": 170636110,
+          "other_adjustments_in_operating_activities": -2052650,
+          "cash_flows_from_used_in_operating_activities": -87185980,
+          "cash_outflow_from_purchase_of_assets": 118611240,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": null,
+          "other_adjustments_in_investing_activities": null,
+          "cash_flows_from_used_in_investing_activities": -118611240,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": 350100000,
+          "interest_and_dividends_paid": 422820,
+          "other_adjustments_in_financing_activities": null,
+          "cash_flows_from_used_in_financing_activities": 349677180,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 143879960,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": 143879960,
+          "cash_flow_statement_at_end_of_period": null
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 1500000,
+          "insurance_expenses": 1216530,
+          "power_and_fuel": 324200
+        },
+        "auditor": {
+          "auditor_name": "KHANDELWAL ANURAG",
+          "auditor_firm_name": "PRICE WATERHOUSE & CO CHARTERED AC",
+          "pan": "AAHFP0187A",
+          "membership_number": "078571",
+          "firm_registration_number": "304026E/E300009",
+          "address": "M/S PRICE WATER HOUSE\n7TH AND 8TH FLOOR\nTOWER 8 B\nGURUGRAM - 122002, HARYANA, INDIA"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2025",
+        "nature": "STANDALONE",
+        "earning_fc": 208287300,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 134551050,
+        "number_of_employees": 22,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 142898360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2024",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 86790710,
+        "number_of_employees": 0,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 134525600,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2023",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 84167520,
+        "number_of_employees": 0,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 125032670,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2022",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 93600130,
+        "number_of_employees": 13,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 18870470,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "Automobiles",
+        "segments": [
+          "Auto and Auto Components Dealers"
+        ]
+      }
+    ],
+    "principal_business_activities": [
+      {
+        "year": "2024",
+        "main_activity_group_code": "M",
+        "main_activity_group_description": "Professional, Scientific and Technical",
+        "business_activity_code": "M9",
+        "business_activity_description": "Other professional, scientific and technical activities",
+        "percentage_of_turnover": 100
+      }
+    ],
+    "related_party_transactions": [
+      {
+        "financial_year": "2025-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "Chithra Thomas",
+            "legal_name": "Chithra Thomas",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "09642280"
+          }
+        ],
+        "others": [
+          {
+            "name": "Tesla Inc.",
+            "legal_name": "Tesla Inc.",
+            "relationship": "Holding Company",
+            "type_of_transaction": "Expense",
+            "amount": 71096710
+          },
+          {
+            "name": "Tesla Motors Netherland B.V.",
+            "legal_name": "Tesla Motors Netherland B.V.",
+            "relationship": "Fellow Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 208287300
+          }
+        ]
+      },
+      {
+        "financial_year": "2024-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2023-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2022-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      }
+    ],
+    "establishments_registered_with_epfo": [
+      {
+        "establishment_id": "BGBNG2277186000",
+        "establishment_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+        "working_status": "LIVE ESTABLISHMENT",
+        "principal_business_activities": "OTHERS",
+        "date_of_setup": "2021-01-08",
+        "address": "14TH FLOOR, SKAV 909, LAVELLE ROAD, ,BENGALURU,KARNATAKA,560001,India",
+        "city": "BENGALURU",
+        "exemption_status_edli": "UNEXEMPTED",
+        "exemption_status_pension": "UNEXEMPTED",
+        "exemption_status_pf": "UNEXEMPTED",
+        "latest_wage_month": "AUG-25",
+        "latest_date_of_credit": null,
+        "no_of_employees": 74,
+        "amount": 2487071,
+        "payment_timeliness": "Paid on Time",
+        "filing_details": [
+          {
+            "wage_month": "AUG-25",
+            "trrn": "2402509012262",
+            "date_of_credit": "2025-09-15",
+            "payment_due_date": "2025-09-15",
+            "no_of_employees": 6,
+            "amount": 30619,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "AUG-25",
+            "trrn": "2402509012226",
+            "date_of_credit": "2025-09-15",
+            "payment_due_date": "2025-09-15",
+            "no_of_employees": 68,
+            "amount": 2456452,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-25",
+            "trrn": "2402508011196",
+            "date_of_credit": "2025-08-14",
+            "payment_due_date": "2025-08-15",
+            "no_of_employees": 3,
+            "amount": 17356,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-25",
+            "trrn": "2402508010629",
+            "date_of_credit": "2025-08-14",
+            "payment_due_date": "2025-08-15",
+            "no_of_employees": 52,
+            "amount": 2121168,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-25",
+            "trrn": "2402507004465",
+            "date_of_credit": "2025-07-07",
+            "payment_due_date": "2025-07-15",
+            "no_of_employees": 40,
+            "amount": 1706691,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-25",
+            "trrn": "2402506005209",
+            "date_of_credit": "2025-06-09",
+            "payment_due_date": "2025-06-15",
+            "no_of_employees": 32,
+            "amount": 1366956,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-25",
+            "trrn": "2402505005605",
+            "date_of_credit": "2025-05-12",
+            "payment_due_date": "2025-05-15",
+            "no_of_employees": 26,
+            "amount": 1216264,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "2402504005232",
+            "date_of_credit": "2025-04-10",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 2,
+            "amount": 9962,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "2402504005205",
+            "date_of_credit": "2025-04-10",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 22,
+            "amount": 1066514,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-25",
+            "trrn": "2402503003392",
+            "date_of_credit": "2025-03-11",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 1,
+            "amount": 9868,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-25",
+            "trrn": "2402503003351",
+            "date_of_credit": "2025-03-11",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 15,
+            "amount": 894172,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-25",
+            "trrn": "2402502000824",
+            "date_of_credit": "2025-02-06",
+            "payment_due_date": "2025-02-15",
+            "no_of_employees": 13,
+            "amount": 820473,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-24",
+            "trrn": "2402501002960",
+            "date_of_credit": "2025-01-10",
+            "payment_due_date": "2025-01-15",
+            "no_of_employees": 1,
+            "amount": 44590,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-24",
+            "trrn": "2402501002933",
+            "date_of_credit": "2025-01-10",
+            "payment_due_date": "2025-01-15",
+            "no_of_employees": 13,
+            "amount": 815923,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-24",
+            "trrn": "2402412001963",
+            "date_of_credit": "2024-12-04",
+            "payment_due_date": "2024-12-15",
+            "no_of_employees": 11,
+            "amount": 716448,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-24",
+            "trrn": "2402411002370",
+            "date_of_credit": "2024-11-11",
+            "payment_due_date": "2024-11-15",
+            "no_of_employees": 12,
+            "amount": 688793,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-24",
+            "trrn": "2402410005236",
+            "date_of_credit": "2024-10-10",
+            "payment_due_date": "2024-10-15",
+            "no_of_employees": 13,
+            "amount": 692961,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "AUG-24",
+            "trrn": "2402409002375",
+            "date_of_credit": "2024-09-12",
+            "payment_due_date": "2024-09-15",
+            "no_of_employees": 1,
+            "amount": 22774,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "AUG-24",
+            "trrn": "2402409002353",
+            "date_of_credit": "2024-09-12",
+            "payment_due_date": "2024-09-15",
+            "no_of_employees": 12,
+            "amount": 656299,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-24",
+            "trrn": "2402408000251",
+            "date_of_credit": "2024-08-09",
+            "payment_due_date": "2024-08-15",
+            "no_of_employees": 11,
+            "amount": 566503,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-24",
+            "trrn": "2402407000050",
+            "date_of_credit": "2024-07-09",
+            "payment_due_date": "2024-07-15",
+            "no_of_employees": 11,
+            "amount": 600948,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-24",
+            "trrn": "2402406004327",
+            "date_of_credit": "2024-06-12",
+            "payment_due_date": "2024-06-15",
+            "no_of_employees": 13,
+            "amount": 612074,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-24",
+            "trrn": "2402405000686",
+            "date_of_credit": "2024-05-14",
+            "payment_due_date": "2024-05-15",
+            "no_of_employees": 13,
+            "amount": 717351,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-24",
+            "trrn": "2402403020870",
+            "date_of_credit": "2024-03-28",
+            "payment_due_date": "2024-04-15",
+            "no_of_employees": 11,
+            "amount": 670051,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-24",
+            "trrn": "2402403000254",
+            "date_of_credit": "2024-03-12",
+            "payment_due_date": "2024-03-15",
+            "no_of_employees": 11,
+            "amount": 670051,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-24",
+            "trrn": "2402402000913",
+            "date_of_credit": "2024-02-12",
+            "payment_due_date": "2024-02-15",
+            "no_of_employees": 11,
+            "amount": 665547,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-23",
+            "trrn": "2402401001433",
+            "date_of_credit": "2024-01-10",
+            "payment_due_date": "2024-01-15",
+            "no_of_employees": 1,
+            "amount": 11588,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-23",
+            "trrn": "2402401001415",
+            "date_of_credit": "2024-01-10",
+            "payment_due_date": "2024-01-15",
+            "no_of_employees": 10,
+            "amount": 660666,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-23",
+            "trrn": "2402312002491",
+            "date_of_credit": "2023-12-12",
+            "payment_due_date": "2023-12-15",
+            "no_of_employees": 9,
+            "amount": 588501,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-23",
+            "trrn": "2402312002513",
+            "date_of_credit": "2023-12-12",
+            "payment_due_date": "2023-11-15",
+            "no_of_employees": 1,
+            "amount": 1286,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "OCT-23",
+            "trrn": "2402311000081",
+            "date_of_credit": "2023-11-10",
+            "payment_due_date": "2023-11-15",
+            "no_of_employees": 8,
+            "amount": 468536,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-23",
+            "trrn": "2402310002903",
+            "date_of_credit": "2023-10-09",
+            "payment_due_date": "2023-10-15",
+            "no_of_employees": 8,
+            "amount": 468536,
+            "payment_timeliness": "Paid on Time"
+          }
+        ]
+      }
+    ],
+    "shareholdings": [
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 50000000,
+        "body_corporate_held_percentage_of_shares": 100,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 50000000,
+        "total_percentage_of_shares": 100
+      },
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      }
+    ],
+    "shareholdings_more_than_five_percent": [
+      {
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": [
+          {
+            "name": "Tesla International B.V.",
+            "shareholding_percentage": 99,
+            "no_of_shares": null
+          }
+        ],
+        "financial_year": "2024-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": [
+          {
+            "name": "TESLA INTERNATIONAL B.V.",
+            "shareholding_percentage": 99.9,
+            "no_of_shares": null
+          }
+        ],
+        "financial_year": "2023-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": [
+          {
+            "name": "TESLA INTERNATIONAL B.V.",
+            "shareholding_percentage": 99.9,
+            "no_of_shares": 34974990
+          }
+        ],
+        "financial_year": "2022-03-31"
+      }
+    ],
+    "shareholdings_summary": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "total_equity_shares": 50000000,
+        "total_preference_shares": 0,
+        "promoter": 2,
+        "public": null,
+        "total": 2,
+        "metadata": {
+          "doc_id": "985/U50100KA2021FTC142975/mca/AnnualReturnsEform/e3f5f6b5540ee1a9353d4277fe167ae4v1.pdf",
+          "xml_to_pdf_converted_doc_id": null
+        }
+      }
+    ],
+    "director_shareholdings": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "09024103",
+        "full_name": "DAVID JON FEINSTEIN",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      },
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "09205561",
+        "full_name": "PRASHANTH RAMANATHAN MENON",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      },
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "10343659",
+        "full_name": "JOSEPH AARON GRUBER",
+        "designation": "Additional Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      }
+    ],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2025-05-29",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 345000000,
+        "number_of_securities_allotted": 34500000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2025-05-29",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 515000000,
+        "number_of_securities_allotted": 51500000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2022-10-19",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 149900000,
+        "number_of_securities_allotted": 14990000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2022-03-11",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 200000000,
+        "number_of_securities_allotted": 20000000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      },
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2021-03-18",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 150000000,
+        "number_of_securities_allotted": 15000000,
+        "nominal_amount_per_security": 10,
+        "premium_amount_per_security": 0
+      }
+    ],
+    "peer_comparison": [
+      {
+        "bizIndustry": "Automobiles",
+        "bizSegment": "Auto and Auto Components Dealers",
+        "refYear": "2025",
+        "peers": [
+          {
+            "cin": "U50102BR2015PTC024467",
+            "legalName": "PREMA MOTORS PRIVATE LIMITED",
+            "revenue": 209261294,
+            "city": "PATNA"
+          },
+          {
+            "cin": "U34100DL2022PTC403014",
+            "legalName": "BAGGA LINK ELECTRIC AUTOS PRIVATE LIMITED",
+            "revenue": 208547300,
+            "city": "NEW DELHI"
+          },
+          {
+            "cin": "U50100PN2021FTC244492",
+            "legalName": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+            "revenue": 208287300,
+            "city": "Pune"
+          },
+          {
+            "cin": "U35999MP2022PTC062044",
+            "legalName": "IMU AUTO PARTS PRIVATE LIMITED",
+            "revenue": 208051030,
+            "city": "INDORE"
+          },
+          {
+            "cin": "U74999RJ2019PTC065863",
+            "legalName": "FARMJUNCTION MARKETING PRIVATE LIMITED",
+            "revenue": 207415844,
+            "city": "ALWAR"
+          }
+        ],
+        "benchMarks": [
+          {
+            "year": "2025",
+            "no_of_peers_in_sample": 30,
+            "revenue": 20.82873,
+            "revenue_growth": 50.38,
+            "net_margin": 2.66,
+            "ebitda_margin": 13.67,
+            "return_on_equity": 0.97,
+            "sales_by_net_fixed_assets": 3.16,
+            "inventory_holding_period": 7.84,
+            "debtor_days_outstanding": 607.71,
+            "trade_payable_days": 23.54,
+            "cash_conversion_cycle": 592.0100000000001,
+            "debt_by_equity": 0,
+            "median_revenue": 20.8169165,
+            "median_revenue_growth": 0.685,
+            "median_net_margin": 0.9400000000000001,
+            "median_ebitda_margin": 2.31,
+            "median_return_on_equity": 11.64,
+            "median_sales_by_net_fixed_assets": 14.71,
+            "median_inventory_holding_period": 52,
+            "median_debtor_days_outstanding": 24.32,
+            "median_trade_payable_days": 15.81,
+            "median_cash_conversion_cycle": 69.89500000000001,
+            "median_debt_by_equity": 2.13
+          },
+          {
+            "year": "2024",
+            "no_of_peers_in_sample": 26,
+            "revenue": 13.850421,
+            "revenue_growth": 8.99,
+            "net_margin": 2.88,
+            "ebitda_margin": 8.64,
+            "return_on_equity": 0.79,
+            "sales_by_net_fixed_assets": 1.72,
+            "inventory_holding_period": 11.79,
+            "debtor_days_outstanding": 365,
+            "trade_payable_days": 32.15,
+            "cash_conversion_cycle": 344.64000000000004,
+            "debt_by_equity": 0,
+            "median_revenue": 20.5860895195,
+            "median_revenue_growth": 12.07,
+            "median_net_margin": 0.96,
+            "median_ebitda_margin": 1.6749999999999998,
+            "median_return_on_equity": 13.215,
+            "median_sales_by_net_fixed_assets": 14.57,
+            "median_inventory_holding_period": 47.150000000000006,
+            "median_debtor_days_outstanding": 20.565,
+            "median_trade_payable_days": 17.365000000000002,
+            "median_cash_conversion_cycle": 56.22,
+            "median_debt_by_equity": 1.745
+          },
+          {
+            "year": "2023",
+            "no_of_peers_in_sample": 23,
+            "revenue": 12.708326,
+            "revenue_growth": -26.2,
+            "net_margin": -2.29,
+            "ebitda_margin": 9.19,
+            "return_on_equity": -0.53,
+            "sales_by_net_fixed_assets": 1.32,
+            "inventory_holding_period": 48.8,
+            "debtor_days_outstanding": 337.86,
+            "trade_payable_days": 105.45,
+            "cash_conversion_cycle": 281.21000000000004,
+            "debt_by_equity": 0,
+            "median_revenue": 18.549101613,
+            "median_revenue_growth": 8.74,
+            "median_net_margin": 0.71,
+            "median_ebitda_margin": 2.21,
+            "median_return_on_equity": 14.370000000000001,
+            "median_sales_by_net_fixed_assets": 15.219999999999999,
+            "median_inventory_holding_period": 41.11,
+            "median_debtor_days_outstanding": 30.29,
+            "median_trade_payable_days": 17.94,
+            "median_cash_conversion_cycle": 58.92999999999999,
+            "median_debt_by_equity": 2.5
+          },
+          {
+            "year": "2022",
+            "no_of_peers_in_sample": 19,
+            "revenue": 17.221051,
+            "revenue_growth": null,
+            "net_margin": 0.77,
+            "ebitda_margin": 1.91,
+            "return_on_equity": 0.36,
+            "sales_by_net_fixed_assets": 9.58,
+            "inventory_holding_period": 75.43,
+            "debtor_days_outstanding": 335.05,
+            "trade_payable_days": 112.26,
+            "cash_conversion_cycle": 298.22,
+            "debt_by_equity": 0,
+            "median_revenue": 17.221051,
+            "median_revenue_growth": 34.92,
+            "median_net_margin": 1.83,
+            "median_ebitda_margin": 2.89,
+            "median_return_on_equity": 17.04,
+            "median_sales_by_net_fixed_assets": 11.95,
+            "median_inventory_holding_period": 41.11,
+            "median_debtor_days_outstanding": 15.8,
+            "median_trade_payable_days": 37.99,
+            "median_cash_conversion_cycle": 40.37,
+            "median_debt_by_equity": 0.39
+          }
+        ]
+      }
+    ],
+    "gst_details": [
+      {
+        "gstin": "07AAICT3460E1ZF",
+        "status": "Active",
+        "company_name": "Tesla India Motors And Energy Private Limited",
+        "trade_name": "Tesla India Motors and Energy Private Limited",
+        "state": "Delhi",
+        "state_jurisdiction": "Ward 101",
+        "centre_jurisdiction": "RANGE - 68",
+        "date_of_registration": "2025-07-08",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Office / Sale Office | Recipient of Goods or Services | Retail Business | Supplier of Services | Warehouse / Depot",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-01-10",
+            "filing_due_date": "2026-01-11",
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-12-19",
+            "filing_due_date": "2025-12-20",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-12-11",
+            "filing_due_date": "2025-12-11",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": "2025-11-20",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-11-11",
+            "filing_due_date": "2025-11-11",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1A",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": "2025-10-25",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-11",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-11",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      },
+      {
+        "gstin": "06AAICT3460E1ZH",
+        "status": "Active",
+        "company_name": "Tesla India Motors And Energy Private Limited",
+        "trade_name": "Tesla India Motors and Energy Private Limited",
+        "state": "Haryana",
+        "state_jurisdiction": "Gurgaon (South) Ward 8",
+        "centre_jurisdiction": "R-25",
+        "date_of_registration": "2025-08-21",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Export | Office / Sale Office | Recipient of Goods or Services | Retail Business | Supplier of Services | Warehouse / Depot",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-01-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-12-19",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-12-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-11-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          }
+        ]
+      },
+      {
+        "gstin": "29AAICT3460E1Z9",
+        "status": "Active",
+        "company_name": "Tesla India Motors and Energy Private Limited",
+        "trade_name": "Tesla India Motors and Energy Private Limited",
+        "state": "Karnataka",
+        "state_jurisdiction": "LGSTO 020 - Bengaluru",
+        "centre_jurisdiction": "RANGE-DND2",
+        "date_of_registration": "2021-02-01",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Office / Sale Office",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-01-10",
+            "filing_due_date": "2026-01-11",
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2025-12-23",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2025-12-23",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-12-19",
+            "filing_due_date": "2025-12-20",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-12-11",
+            "filing_due_date": "2025-12-11",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": "2025-11-20",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-11-11",
+            "filing_due_date": "2025-11-11",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": "2025-10-25",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-11",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-11",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-18",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-11",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-17",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-11",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-17",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-11",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-17",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-08",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-19",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-07",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-20",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-11",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2024-12-17",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-10",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-19",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-11",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-17",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-07",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-19",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-09",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-10",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-19",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-10",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-10",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-19",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-10",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-18",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-08",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-20",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-09",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      },
+      {
+        "gstin": "27AAICT3460E2ZC",
+        "status": "Active",
+        "company_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+        "trade_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+        "state": "Maharashtra",
+        "state_jurisdiction": "VADGAON-SHERI_706",
+        "centre_jurisdiction": "RANGE-V",
+        "date_of_registration": "2023-08-31",
+        "taxpayer_type": "Input Service Distributor (ISD)",
+        "nature_of_business_activities": "Recipient of Goods or Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2026-01-13",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-12-12",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-11-13",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-09-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-08-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-07-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-06-11",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-04-11",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-03-08",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-02-07",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-01-11",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-12-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-11-11",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-10-07",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-08-09",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-07-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-06-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-05-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-04-11",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-03-08",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2024-02-09",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          }
+        ]
+      },
+      {
+        "gstin": "27AAICT3460E1ZD",
+        "status": "Active",
+        "company_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+        "trade_name": "TESLA INDIA MOTORS AND ENERGY PRIVATE LIMITED",
+        "state": "Maharashtra",
+        "state_jurisdiction": "VADGAON-SHERI_701",
+        "centre_jurisdiction": "RANGE-V",
+        "date_of_registration": "2023-08-31",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Export | Import | Office / Sale Office | Recipient of Goods or Services | Retail Business | Supplier of Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-01-10",
+            "filing_due_date": "2026-01-11",
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2025-12-23",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2025-12-23",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-12-19",
+            "filing_due_date": "2025-12-20",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-12-11",
+            "filing_due_date": "2025-12-11",
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": "2025-11-20",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1A",
+            "date_of_filing": "2025-11-20",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-11-11",
+            "filing_due_date": "2025-11-11",
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": "2025-10-25",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1A",
+            "date_of_filing": "2025-10-17",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-10",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-11",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-11",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-18",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-11",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-17",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-11",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-17",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-11",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-17",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-08",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-19",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-07",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-20",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-11",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2024-12-17",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-10",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-19",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-11",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-17",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-07",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-19",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-09",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-19",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-10",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-19",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-10",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-10",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-19",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-11",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-18",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-08",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-20",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-09",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      }
+    ],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": {
+      "trend": [
+        {
+          "period": "April 2021 to September 2021",
+          "amount": 1275771
+        },
+        {
+          "period": "October 2021 to March 2022",
+          "amount": 1364580
+        },
+        {
+          "period": "October 2022 to March 2023",
+          "amount": 360828
+        }
+      ],
+      "delays_for_period": {
+        "latest_period": "October 2022 to March 2023",
+        "total_amount_due_for_period": 360828,
+        "delays": [
+          {
+            "supplier_name": "BSR &Co LLP",
+            "supplier_pan": "AAAFB9852F",
+            "amount_due": 360828,
+            "amount_due_from_date": null
+          }
+        ]
+      }
+    },
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": {
+      "overall_financial_score": 4,
+      "growth_score": 4,
+      "profitability_score": 3,
+      "liquidity_score": 5,
+      "solvency_score": 5,
+      "efficiency_score": 2
+    },
+    "key_indicators": {
+      "revenue": "Between 5 and 50 cr.",
+      "profit": "Between 0.1 and 1 cr.",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": false,
+      "epf_payment_delay": false
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2025-03-31",
+        "filing_date": "2025-12-01"
+      },
+      "mgt_7": {
+        "financial_year": "2024-03-31",
+        "filing_date": "2024-12-02"
+      }
+    }
+  }
+}

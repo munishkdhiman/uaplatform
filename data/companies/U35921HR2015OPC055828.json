@@ -1,0 +1,3121 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2024-04-29",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U35921HR2015OPC055828",
+      "legal_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2015-06-22",
+      "paid_up_capital": 100000,
+      "sum_of_charges": 0,
+      "authorized_capital": 100000,
+      "active_compliance": "ACTIVE compliant",
+      "cirp_status": null,
+      "lei": {
+        "number": "254900RPZ1K6YOW2NQ71",
+        "status": "LAPSED",
+        "registration_date": "2019-07-10",
+        "last_updated_date": "2022-03-16",
+        "next_renewal_date": "2020-07-10"
+      },
+      "registered_address": {
+        "full_address": "PLOT NO. 35, INDUSTRIAL AREA   NEAR - RAO TULARAM STADIUM, REWARI, Haryana - 123401",
+        "address_line1": "PLOT NO. 35, INDUSTRIAL AREA   NEAR - RAO TULARAM STADIUM",
+        "address_line2": null,
+        "city": "REWARI",
+        "pincode": "123401",
+        "state": "Haryana"
+      },
+      "business_address": {
+        "address_line1": "35, Industrial Area,",
+        "address_line2": "Near Rao Tularam Stadium",
+        "city": "Rewari",
+        "pincode": 123401,
+        "state": "Haryana"
+      },
+      "pan": "AANCA5471H",
+      "website": "https://www.hamshutyre.com/",
+      "classification": "One Person Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": null,
+      "last_filing_date": "2023-03-31",
+      "email": "saurabh.dhamija@aeolustyre.net"
+    },
+    "description": {
+      "desc_thousand_char": "Aeolus Tyre India OPC Private Limited (ATIOPL), as per the annual filings, is engaged in the trading of car tyres and other accessories. ATIOPL offers products such as TBR tyre and OTR tyre. The company was incorporated in the year 2015 and is based in Rewari, Haryana."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "AAZPY8879J",
+        "din": "03586285",
+        "name": "DEEPAK KUMAR YADAV",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1979-06-25",
+        "age": 47,
+        "date_of_appointment": "2015-06-22",
+        "date_of_appointment_for_current_designation": "2015-06-22",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": []
+      }
+    ],
+    "director_network": [
+      {
+        "name": "DEEPAK KUMAR YADAV",
+        "pan": "AAZPY8879J",
+        "din": "03586285",
+        "network": {
+          "companies": [
+            {
+              "cin": "U74999HR2013PTC050138",
+              "legal_name": "MAESTRO TRADEX PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-08-22",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 40000000,
+              "city": "REWARI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-08-22",
+              "date_of_appointment_for_current_designation": "2013-08-22",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U35921HR2015OPC055828",
+              "legal_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-06-22",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "REWARI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-06-22",
+              "date_of_appointment_for_current_designation": "2015-06-22",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U22119HR2026PTC141514",
+              "legal_name": "CORPORATE TYRES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2026-02-06",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Rewari",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2026-02-06",
+              "date_of_appointment_for_current_designation": "2026-02-06",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "saurabh.dhamija@aeolustyre.net",
+          "status": null
+        },
+        {
+          "emailId": "info@aeolustyre.in",
+          "status": null
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "9813330300",
+          "status": null
+        },
+        {
+          "phoneNumber": "09015555500",
+          "status": null
+        }
+      ]
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [
+      {
+        "year": "2023-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2023-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -69.39,
+          "gross_profit_margin": 4.4,
+          "net_margin": 1.51,
+          "ebitda_margin": -0.94,
+          "return_on_equity": 4.12,
+          "return_on_capital_employed": 6.26,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": null,
+          "current_ratio": 25.56,
+          "quick_ratio": 18.36,
+          "inventory_by_sales_days": 38.39,
+          "debtors_by_sales_days": 9.96,
+          "payables_by_sales_days": 0.24,
+          "cash_conversion_cycle": 48.11,
+          "sales_by_net_fixed_assets": 149.35
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 60804.29,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 7454,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 955238.81,
+            "trade_receivables": 247800,
+            "cash_and_bank_balances": 1763244.11,
+            "short_term_loans_and_advances": 428245.3,
+            "other_current_assets": 0,
+            "given_assets_total": 3462786.51
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 3229956.25,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 5870,
+            "other_current_liabilities": 71053.09,
+            "short_term_provisions": 55907.17,
+            "given_liabilities_total": 3462786.51
+          },
+          "subTotals": {
+            "total_equity": 3329956.25,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 132830.26,
+            "net_fixed_assets": 60804.29,
+            "total_current_assets": 3394528.22,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 7454
+          },
+          "metadata": {
+            "doc_id": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/f2771c6654530b20296dea804723deaav1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 301186,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 9081318,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 6177837.14,
+            "total_changes_in_inventories_or_finished_goods": 2503808.27,
+            "total_employee_benefit_expense": 81502,
+            "total_other_expenses": 403817.35,
+            "operating_profit": -85646.76,
+            "other_income": 327200.44,
+            "depreciation": 33231.43,
+            "profit_before_interest_and_tax": 208322.25,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 208322.25,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 208322.25,
+            "income_tax": 71053.09,
+            "profit_for_period_from_continuing_operations": 137269.16,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 137269.16
+          },
+          "subTotals": {
+            "total_operating_cost": 9166964.76
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 9081318,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 33231.43
+          },
+          "metadata": {
+            "docId": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/f2771c6654530b20296dea804723deaav1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 16000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "ROBIN",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "540661",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2022-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2023-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 35.99,
+          "gross_profit_margin": 1.85,
+          "net_margin": 1.21,
+          "ebitda_margin": -0.35,
+          "return_on_equity": 11.26,
+          "return_on_capital_employed": 13.28,
+          "debt_ratio": 0.09,
+          "debt_by_equity": 0.16,
+          "interest_coverage_ratio": null,
+          "current_ratio": 2.15,
+          "quick_ratio": 0.86,
+          "inventory_by_sales_days": 42.56,
+          "debtors_by_sales_days": 8.13,
+          "payables_by_sales_days": 23.16,
+          "cash_conversion_cycle": 27.53,
+          "sales_by_net_fixed_assets": 315.36
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 94061,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 7454,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 3459081,
+            "trade_receivables": 660786,
+            "cash_and_bank_balances": 502033,
+            "short_term_loans_and_advances": 1149285,
+            "other_current_assets": 0,
+            "given_assets_total": 5872700
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 3092909,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 500000,
+            "trade_payables": 1882265,
+            "other_current_liabilities": 166727,
+            "short_term_provisions": 130799,
+            "given_liabilities_total": 5872700
+          },
+          "subTotals": {
+            "total_equity": 3192909,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 2679791,
+            "net_fixed_assets": 94061,
+            "total_current_assets": 5771185,
+            "capital_wip": 0,
+            "total_debt": 500000,
+            "total_other_non_current_assets": 7454
+          },
+          "metadata": {
+            "doc_id": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/f2771c6654530b20296dea804723deaav1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 301212,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 29663304,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 31343251,
+            "total_changes_in_inventories_or_finished_goods": -2228968,
+            "total_employee_benefit_expense": 374300,
+            "total_other_expenses": 277161,
+            "operating_profit": -102440,
+            "other_income": 639924,
+            "depreciation": 47095,
+            "profit_before_interest_and_tax": 490389,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 490389,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 490389,
+            "income_tax": 130712,
+            "profit_for_period_from_continuing_operations": 359677,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 359677
+          },
+          "subTotals": {
+            "total_operating_cost": 29765744
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 29663304,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 47095
+          },
+          "metadata": {
+            "docId": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/f2771c6654530b20296dea804723deaav1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 11000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "ROBIN",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "540661",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2021-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2022-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -58.1,
+          "gross_profit_margin": -18.83,
+          "net_margin": 1.36,
+          "ebitda_margin": -24.35,
+          "return_on_equity": 10.45,
+          "return_on_capital_employed": 11.64,
+          "debt_ratio": 0.17,
+          "debt_by_equity": 0.28,
+          "interest_coverage_ratio": null,
+          "current_ratio": 2.51,
+          "quick_ratio": 1.83,
+          "inventory_by_sales_days": 20.58,
+          "debtors_by_sales_days": 3.71,
+          "payables_by_sales_days": 11.39,
+          "cash_conversion_cycle": 12.9,
+          "sales_by_net_fixed_assets": 243.8
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 89469,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 7454,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 1230114,
+            "trade_receivables": 221490,
+            "cash_and_bank_balances": 1207861,
+            "short_term_loans_and_advances": 1890602,
+            "other_current_assets": 0,
+            "given_assets_total": 4646990
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 2733233,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 800000,
+            "trade_payables": 680596,
+            "other_current_liabilities": 205683,
+            "short_term_provisions": 127478,
+            "given_liabilities_total": 4646990
+          },
+          "subTotals": {
+            "total_equity": 2833233,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 1813757,
+            "net_fixed_assets": 89469,
+            "total_current_assets": 4550067,
+            "capital_wip": 0,
+            "total_debt": 800000,
+            "total_other_non_current_assets": 7454
+          },
+          "metadata": {
+            "doc_id": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/b8a878e52ef2b4eabf37e6250a8f9f67v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 249525,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 21812639,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 19809763,
+            "total_changes_in_inventories_or_finished_goods": 6109638,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 1204564,
+            "operating_profit": -5311326,
+            "other_income": 5806143,
+            "depreciation": 71906,
+            "profit_before_interest_and_tax": 422911,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 422911,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 422911,
+            "income_tax": 126907,
+            "profit_for_period_from_continuing_operations": 296004,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 296004
+          },
+          "subTotals": {
+            "total_operating_cost": 27123965
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 21812639,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 71906
+          },
+          "metadata": {
+            "docId": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/b8a878e52ef2b4eabf37e6250a8f9f67v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 30000,
+          "insurance_expenses": 31392,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "ROBIN",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "540661",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2020-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2021-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -57.95,
+          "gross_profit_margin": 2.11,
+          "net_margin": 1.03,
+          "ebitda_margin": -6.68,
+          "return_on_equity": 21.09,
+          "return_on_capital_employed": 14.18,
+          "debt_ratio": 0.2,
+          "debt_by_equity": 1.06,
+          "interest_coverage_ratio": null,
+          "current_ratio": 1.22,
+          "quick_ratio": 0.55,
+          "inventory_by_sales_days": 51.46,
+          "debtors_by_sales_days": 11.63,
+          "payables_by_sales_days": 53.84,
+          "cash_conversion_cycle": 9.25,
+          "sales_by_net_fixed_assets": 470.98
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 110536,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 7454,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 7339752,
+            "trade_receivables": 1659127,
+            "cash_and_bank_balances": 3701641,
+            "short_term_loans_and_advances": 658097,
+            "other_current_assets": 0,
+            "given_assets_total": 13476607
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 2437230,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 2695000,
+            "trade_payables": 7678993,
+            "other_current_liabilities": 358581,
+            "short_term_provisions": 206803,
+            "given_liabilities_total": 13476607
+          },
+          "subTotals": {
+            "total_equity": 2537230,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 10939377,
+            "net_fixed_assets": 110536,
+            "total_current_assets": 13358617,
+            "capital_wip": 0,
+            "total_debt": 2695000,
+            "total_other_non_current_assets": 7454
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 198686,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 52059829,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 25144645,
+            "total_changes_in_inventories_or_finished_goods": 25818129,
+            "total_employee_benefit_expense": 575617,
+            "total_other_expenses": 4001266,
+            "operating_profit": -3479828,
+            "other_income": 4255032,
+            "depreciation": 33219,
+            "profit_before_interest_and_tax": 741985,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 741985,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 741985,
+            "income_tax": 206802,
+            "profit_for_period_from_continuing_operations": 535183,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 535183
+          },
+          "subTotals": {
+            "total_operating_cost": 55539657
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 52059829,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 33219
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 30000,
+          "insurance_expenses": 23394,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "ROBIN",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "540661",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2019-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2020-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": -27.81,
+          "gross_profit_margin": 10.95,
+          "net_margin": 0.92,
+          "ebitda_margin": -0.6,
+          "return_on_equity": 57.08,
+          "return_on_capital_employed": 11.14,
+          "debt_ratio": 0.22,
+          "debt_by_equity": 5.49,
+          "interest_coverage_ratio": null,
+          "current_ratio": 1.04,
+          "quick_ratio": 0.36,
+          "inventory_by_sales_days": 97.77,
+          "debtors_by_sales_days": 22.87,
+          "payables_by_sales_days": 106.81,
+          "cash_conversion_cycle": 13.83,
+          "sales_by_net_fixed_assets": 1849.2
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 66944,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 7454,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 33157881,
+            "trade_receivables": 7755331,
+            "cash_and_bank_balances": 2456915,
+            "short_term_loans_and_advances": 7249993,
+            "other_current_assets": 0,
+            "given_assets_total": 50694518
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 1902046,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 10983750,
+            "trade_payables": 36225561,
+            "other_current_liabilities": 1091497,
+            "short_term_provisions": 391664,
+            "given_liabilities_total": 50694518
+          },
+          "subTotals": {
+            "total_equity": 2002046,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 48692472,
+            "net_fixed_assets": 66944,
+            "total_current_assets": 50620120,
+            "capital_wip": 0,
+            "total_debt": 10983750,
+            "total_other_non_current_assets": 7454
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 121875,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 123792942,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 100743585,
+            "total_changes_in_inventories_or_finished_goods": 9494484,
+            "total_employee_benefit_expense": 3001626,
+            "total_other_expenses": 11301003,
+            "operating_profit": -747756,
+            "other_income": 2218037,
+            "depreciation": 23382,
+            "profit_before_interest_and_tax": 1446899,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 1446899,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 1446899,
+            "income_tax": 304043,
+            "profit_for_period_from_continuing_operations": 1142856,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 1142856
+          },
+          "subTotals": {
+            "total_operating_cost": 124540698
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 123792942,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 23382
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 40000,
+          "insurance_expenses": 34220,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "ROBIN",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "540661",
+          "firm_registration_number": "024907N",
+          "address": "MANISH CHANDNA &ASSOCIATES 1313,SECTOR-4 REWARI HR IN 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2018-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2019-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 263250.13,
+          "gross_profit_margin": 5.28,
+          "net_margin": 0.56,
+          "ebitda_margin": 0.74,
+          "return_on_equity": 100.77,
+          "return_on_capital_employed": 128.78,
+          "debt_ratio": 0,
+          "debt_by_equity": 0.1,
+          "interest_coverage_ratio": 16.14,
+          "current_ratio": 1.02,
+          "quick_ratio": 0.05,
+          "inventory_by_sales_days": 90.79,
+          "debtors_by_sales_days": -22.23,
+          "payables_by_sales_days": 90.51,
+          "cash_conversion_cycle": -21.95,
+          "sales_by_net_fixed_assets": 1898.4
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 90326,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 5771,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 42652365,
+            "trade_receivables": -10445830,
+            "cash_and_bank_balances": 647507,
+            "short_term_loans_and_advances": 12143698,
+            "other_current_assets": 0,
+            "given_assets_total": 45093837
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": 845129,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 95000,
+            "trade_payables": 42519617,
+            "other_current_liabilities": 1232706,
+            "short_term_provisions": 301385,
+            "given_liabilities_total": 45093837
+          },
+          "subTotals": {
+            "total_equity": 945129,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 44148708,
+            "net_fixed_assets": 90326,
+            "total_current_assets": 44997740,
+            "capital_wip": 0,
+            "total_debt": 95000,
+            "total_other_non_current_assets": 5771
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 121874.99,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 171475171,
+            "total_cost_of_materials_consumed": 205064725,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": -42645320,
+            "total_employee_benefit_expense": 2311952,
+            "total_other_expenses": 5467971,
+            "operating_profit": 1275843,
+            "other_income": 95157,
+            "depreciation": 31549,
+            "profit_before_interest_and_tax": 1339451,
+            "interest": 82968,
+            "profit_before_tax_and_exceptional_items_before_tax": 1256483,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 1256483,
+            "income_tax": 304043,
+            "profit_for_period_from_continuing_operations": 952440,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 952440
+          },
+          "subTotals": {
+            "total_operating_cost": 170199328
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 171475171,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 31549
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 100000,
+          "insurance_expenses": 36936,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "MANISH CHANDNA",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "ABHFM5910D",
+          "membership_number": "523214",
+          "firm_registration_number": "024907N",
+          "address": "1313 Sector-4 Rewari HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2017-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2018-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": 5.86,
+          "net_margin": -114.89,
+          "ebitda_margin": -114.89,
+          "return_on_equity": null,
+          "return_on_capital_employed": -33.75,
+          "debt_ratio": 0.71,
+          "debt_by_equity": null,
+          "interest_coverage_ratio": null,
+          "current_ratio": 3.18,
+          "quick_ratio": 3.11,
+          "inventory_by_sales_days": 39.5,
+          "debtors_by_sales_days": 122.27,
+          "payables_by_sales_days": 363.61,
+          "cash_conversion_cycle": -201.84,
+          "sales_by_net_fixed_assets": null
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 0,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 7046,
+            "trade_receivables": 21812,
+            "cash_and_bank_balances": 294493.7,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 203,
+            "given_assets_total": 323554.7
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": -107311,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 229000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 64865.7,
+            "other_current_liabilities": 37000,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 323554.7
+          },
+          "subTotals": {
+            "total_equity": -7311,
+            "total_non_current_liabilities": 229000,
+            "total_current_liabilities": 101865.7,
+            "net_fixed_assets": 0,
+            "total_current_assets": 323554.7,
+            "capital_wip": 0,
+            "total_debt": 229000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 0,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 65113,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 68346,
+            "total_changes_in_inventories_or_finished_goods": -7046,
+            "total_employee_benefit_expense": 49000,
+            "total_other_expenses": 29624,
+            "operating_profit": -74811,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -74811,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -74811,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -74811,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -74811,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -74811
+          },
+          "subTotals": {
+            "total_operating_cost": 139924
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 65113,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 20000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "MANISH CHANDNA",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "AJKPC8316N",
+          "membership_number": "523214",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2016-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2017-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -48.15,
+          "return_on_capital_employed": -48.15,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": null,
+          "current_ratio": 4.38,
+          "quick_ratio": 4.38,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": null
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 0,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 87500,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 87500
+          },
+          "liabilities": {
+            "share_capital": 100000,
+            "reserves_and_surplus": -32500,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 20000,
+            "short_term_provisions": 0,
+            "given_liabilities_total": 87500
+          },
+          "subTotals": {
+            "total_equity": 67500,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 20000,
+            "net_fixed_assets": 0,
+            "total_current_assets": 87500,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 0,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 32500,
+            "operating_profit": -32500,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -32500,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -32500,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -32500,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -32500,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -32500
+          },
+          "subTotals": {
+            "total_operating_cost": 32500
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 20000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "MANISH CHANDNA",
+          "auditor_firm_name": "MANISH CHANDNA & ASSOCIATES",
+          "pan": "AJKPC8316N",
+          "membership_number": "523214",
+          "firm_registration_number": "024907N",
+          "address": "1313 SECTOR-4 REWARI HR INDIA 123401"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2023",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 32570,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 81502,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 301186,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2022",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 14310800,
+        "employee_benefit_expense": 374300,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 301212,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2021",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 19092122,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 249525,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2020",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 575617,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 198686,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2019",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 3001626,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 121875,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2018",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 2304374,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 121874.99,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2017",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 49000,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 0,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2016",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 0,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "Automobiles",
+        "segments": [
+          "Auto and Auto Components Dealers"
+        ]
+      }
+    ],
+    "principal_business_activities": [
+      {
+        "year": "2023",
+        "main_activity_group_code": "G",
+        "main_activity_group_description": "Trade",
+        "business_activity_code": "G1",
+        "business_activity_description": "Wholesale Trading",
+        "percentage_of_turnover": 100
+      }
+    ],
+    "related_party_transactions": [
+      {
+        "financial_year": "2023-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2022-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2021-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2020-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2019-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2018-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2017-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2016-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      }
+    ],
+    "establishments_registered_with_epfo": [],
+    "shareholdings": [
+      {
+        "shareholders": "promoter",
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 10000,
+        "indian_held_percentage_of_shares": 100,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 10000,
+        "total_percentage_of_shares": 100
+      },
+      {
+        "shareholders": "promoter",
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": null
+      },
+      {
+        "shareholders": "public",
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": null
+      }
+    ],
+    "shareholdings_more_than_five_percent": [
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "DEEPAK KUMAR YADAV",
+            "shareholding_percentage": 100,
+            "no_of_shares": 10000
+          }
+        ],
+        "others": [],
+        "financial_year": "2023-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "DEEPAK KUMAR YADAV",
+            "shareholding_percentage": 100,
+            "no_of_shares": 10000
+          }
+        ],
+        "others": [],
+        "financial_year": "2022-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "DEEPAK KUMAR YADAV",
+            "shareholding_percentage": 100,
+            "no_of_shares": 10000
+          }
+        ],
+        "others": [],
+        "financial_year": "2021-03-31"
+      }
+    ],
+    "shareholdings_summary": [
+      {
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "total_equity_shares": 10000,
+        "total_preference_shares": 0,
+        "promoter": null,
+        "public": null,
+        "total": null,
+        "metadata": {
+          "doc_id": "157/U35921HR2015OPC055828/mca/AnnualReturnsEform/6bb7a0d0ff9b564ac5b276d5ae214e47v1.pdf",
+          "xml_to_pdf_converted_doc_id": null
+        }
+      }
+    ],
+    "director_shareholdings": [
+      {
+        "year": "2023",
+        "financial_year": "2023-03-31",
+        "din_pan": "03586285",
+        "full_name": "DEEPAK KUMAR YADAV",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 10000,
+        "percentage_holding": 100
+      }
+    ],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [],
+    "peer_comparison": [
+      {
+        "bizIndustry": "Automobiles",
+        "bizSegment": "Auto and Auto Components Dealers",
+        "refYear": "2023",
+        "peers": [
+          {
+            "cin": "U29300PN2020PTC195515",
+            "legalName": "SINNOVA TECH ENGINEERING PRIVATE LIMITED",
+            "revenue": 9124800,
+            "city": "PUNE"
+          },
+          {
+            "cin": "U50100BR2005PTC011501",
+            "legalName": "PANDEY MOTORS PRIVATE LIMITED",
+            "revenue": 9081594.61,
+            "city": "PATNA"
+          },
+          {
+            "cin": "U35921HR2015OPC055828",
+            "legalName": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+            "revenue": 9081318,
+            "city": "Rewari"
+          },
+          {
+            "cin": "U50400DL2022PTC393361",
+            "legalName": "VPK AUTOMOBILES PRIVATE LIMITED",
+            "revenue": 9081185,
+            "city": "NEW DELHI"
+          },
+          {
+            "cin": "U74900KA2015PTC080530",
+            "legalName": "BIKEONE SERVICES PRIVATE LIMITED",
+            "revenue": 9070231,
+            "city": "BENGALURU"
+          }
+        ],
+        "benchMarks": [
+          {
+            "year": "2023",
+            "no_of_peers_in_sample": 30,
+            "revenue": 0.9081318,
+            "revenue_growth": -69.39,
+            "net_margin": 1.51,
+            "ebitda_margin": -0.94,
+            "return_on_equity": 4.12,
+            "sales_by_net_fixed_assets": 149.35,
+            "inventory_holding_period": 38.39,
+            "debtor_days_outstanding": 9.96,
+            "trade_payable_days": 0.24,
+            "cash_conversion_cycle": 48.11,
+            "debt_by_equity": 0,
+            "median_revenue": 0.9052018870000001,
+            "median_revenue_growth": 26.755,
+            "median_net_margin": 1.045,
+            "median_ebitda_margin": 1.8450000000000002,
+            "median_return_on_equity": 12.559999999999999,
+            "median_sales_by_net_fixed_assets": 10.23,
+            "median_inventory_holding_period": 34.515,
+            "median_debtor_days_outstanding": 18.15,
+            "median_trade_payable_days": 13.565,
+            "median_cash_conversion_cycle": 45.845,
+            "median_debt_by_equity": 1.33
+          },
+          {
+            "year": "2022",
+            "no_of_peers_in_sample": 20,
+            "revenue": 2.9663304,
+            "revenue_growth": 35.99,
+            "net_margin": 1.21,
+            "ebitda_margin": -0.35,
+            "return_on_equity": 11.26,
+            "sales_by_net_fixed_assets": 315.36,
+            "inventory_holding_period": 42.56,
+            "debtor_days_outstanding": 8.13,
+            "trade_payable_days": 23.16,
+            "cash_conversion_cycle": 27.530000000000005,
+            "debt_by_equity": 0.16,
+            "median_revenue": 0.7064858509999999,
+            "median_revenue_growth": -0.86,
+            "median_net_margin": 0.69,
+            "median_ebitda_margin": -0.004999999999999977,
+            "median_return_on_equity": 19.37,
+            "median_sales_by_net_fixed_assets": 7.45,
+            "median_inventory_holding_period": 42.295,
+            "median_debtor_days_outstanding": 9.620000000000001,
+            "median_trade_payable_days": 49.28,
+            "median_cash_conversion_cycle": 7.590000000000002,
+            "median_debt_by_equity": 0.16
+          },
+          {
+            "year": "2021",
+            "no_of_peers_in_sample": 15,
+            "revenue": 2.1812639,
+            "revenue_growth": -58.1,
+            "net_margin": 1.36,
+            "ebitda_margin": -24.35,
+            "return_on_equity": 10.45,
+            "sales_by_net_fixed_assets": 243.8,
+            "inventory_holding_period": 20.58,
+            "debtor_days_outstanding": 3.71,
+            "trade_payable_days": 11.39,
+            "cash_conversion_cycle": 12.899999999999999,
+            "debt_by_equity": 0.28,
+            "median_revenue": 0.903362,
+            "median_revenue_growth": 9.225,
+            "median_net_margin": -0.04,
+            "median_ebitda_margin": 0.08,
+            "median_return_on_equity": 5.98,
+            "median_sales_by_net_fixed_assets": 6.609999999999999,
+            "median_inventory_holding_period": 57.61,
+            "median_debtor_days_outstanding": 4.51,
+            "median_trade_payable_days": 4.92,
+            "median_cash_conversion_cycle": 52.309999999999995,
+            "median_debt_by_equity": 1.21
+          },
+          {
+            "year": "2020",
+            "no_of_peers_in_sample": 14,
+            "revenue": 5.2059829,
+            "revenue_growth": -57.95,
+            "net_margin": 1.03,
+            "ebitda_margin": -6.68,
+            "return_on_equity": 21.09,
+            "sales_by_net_fixed_assets": 470.98,
+            "inventory_holding_period": 51.46,
+            "debtor_days_outstanding": 11.63,
+            "trade_payable_days": 53.84,
+            "cash_conversion_cycle": 9.25,
+            "debt_by_equity": 1.06,
+            "median_revenue": 0.7335152525,
+            "median_revenue_growth": -21.295,
+            "median_net_margin": -4.26,
+            "median_ebitda_margin": -5.49,
+            "median_return_on_equity": -8.05,
+            "median_sales_by_net_fixed_assets": 3.95,
+            "median_inventory_holding_period": 63.92,
+            "median_debtor_days_outstanding": 41.489999999999995,
+            "median_trade_payable_days": 0.55,
+            "median_cash_conversion_cycle": 87.835,
+            "median_debt_by_equity": 1.06
+          }
+        ]
+      }
+    ],
+    "gst_details": [
+      {
+        "gstin": "07AANCA5471H1ZG",
+        "status": "Cancelled",
+        "company_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "trade_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "state": "Delhi",
+        "state_jurisdiction": "Ward 43",
+        "centre_jurisdiction": "RANGE - 98",
+        "date_of_registration": "2017-07-21",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Factory / Manufacturing | Office / Sale Office | Supplier of Services",
+        "filing_timeliness": null,
+        "filings": [
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2021-12-24",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2021-03-31",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2021-03-31",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR10",
+            "date_of_filing": "2021-02-17",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2021-02-16",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2021-02-08",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2021-01-18",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2021-01-06",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-12-11",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-12-07",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-11-16",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-11-10",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-10-09",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-10-09",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2020-09-30",
+            "filing_due_date": null,
+            "financial_year": "2018-2019",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2020-09-29",
+            "filing_due_date": null,
+            "financial_year": "2018-2019",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-09-11",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-09-11",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-08-10",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-08-10",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-07-10",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-07-10",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2020-2021",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-06-20",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-03-17",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-03-09",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-02-21",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-02-10",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2020-01-10",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2020-01-10",
+            "filing_due_date": null,
+            "financial_year": "2019-2020",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          }
+        ]
+      },
+      {
+        "gstin": "06AANCA5471H1ZI",
+        "status": "Active",
+        "company_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "trade_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "state": "Haryana",
+        "state_jurisdiction": "Rewari Ward 5",
+        "centre_jurisdiction": "RANGE -33",
+        "date_of_registration": "2017-07-01",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Factory / Manufacturing",
+        "filing_timeliness": "Filed After Due Date in last 12 Months,",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-08",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-19",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-06",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-18",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-06",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-20",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-11",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-19",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-09",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-19",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-09",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-16",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-08",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-18",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-09",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-19",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-10",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-11",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-22",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-11",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-19",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-06",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-16",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-08",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-01-15",
+            "filing_due_date": "2024-01-20",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-01-06",
+            "filing_due_date": "2024-01-11",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-12-16",
+            "filing_due_date": "2023-12-20",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-12-06",
+            "filing_due_date": "2023-12-11",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-11-18",
+            "filing_due_date": "2023-11-20",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-11-06",
+            "filing_due_date": "2023-11-11",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-10-18",
+            "filing_due_date": "2023-10-20",
+            "financial_year": "2023-2024",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-10-11",
+            "filing_due_date": "2023-10-11",
+            "financial_year": "2023-2024",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-09-20",
+            "filing_due_date": "2023-09-20",
+            "financial_year": "2023-2024",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-09-11",
+            "filing_due_date": "2023-09-11",
+            "financial_year": "2023-2024",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-08-18",
+            "filing_due_date": "2023-08-20",
+            "financial_year": "2023-2024",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-08-11",
+            "filing_due_date": "2023-08-11",
+            "financial_year": "2023-2024",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-07-20",
+            "filing_due_date": "2023-07-20",
+            "financial_year": "2023-2024",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-07-11",
+            "filing_due_date": "2023-07-11",
+            "financial_year": "2023-2024",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-06-20",
+            "filing_due_date": "2023-06-20",
+            "financial_year": "2023-2024",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-06-07",
+            "filing_due_date": "2023-06-11",
+            "financial_year": "2023-2024",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-05-18",
+            "filing_due_date": "2023-05-20",
+            "financial_year": "2023-2024",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-05-09",
+            "filing_due_date": "2023-05-11",
+            "financial_year": "2023-2024",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-04-20",
+            "filing_due_date": "2023-04-20",
+            "financial_year": "2022-2023",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-04-11",
+            "filing_due_date": "2023-04-11",
+            "financial_year": "2022-2023",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      },
+      {
+        "gstin": "27AANCA5471H1ZE",
+        "status": "Active",
+        "company_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "trade_name": "AEOLUS TYRE INDIA OPC PRIVATE LIMITED",
+        "state": "Maharashtra",
+        "state_jurisdiction": "BHIWANDI_501",
+        "centre_jurisdiction": "RANGE-I",
+        "date_of_registration": "2017-07-15",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Office / Sale Office | Supplier of Services",
+        "filing_timeliness": "Filed After Due Date in last 12 Months,",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-08",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-19",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-06",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-17",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-06",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-20",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-11",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-18",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-09",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-18",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-09",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-19",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-10",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-16",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-08",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-17",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-09",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-19",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-10",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-01-20",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-01-11",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-12-20",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-11-20",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-11-11",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-10-20",
+            "financial_year": "2023-2024",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-10-11",
+            "financial_year": "2023-2024",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-09-20",
+            "financial_year": "2023-2024",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-09-11",
+            "financial_year": "2023-2024",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-01",
+            "filing_due_date": "2023-12-11",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed After Due Date"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-08-18",
+            "filing_due_date": "2023-08-20",
+            "financial_year": "2023-2024",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-08-11",
+            "filing_due_date": "2023-08-11",
+            "financial_year": "2023-2024",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-07-20",
+            "filing_due_date": "2023-07-20",
+            "financial_year": "2023-2024",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-07-11",
+            "filing_due_date": "2023-07-11",
+            "financial_year": "2023-2024",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-06-19",
+            "filing_due_date": "2023-06-20",
+            "financial_year": "2023-2024",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-06-07",
+            "filing_due_date": "2023-06-11",
+            "financial_year": "2023-2024",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-05-18",
+            "filing_due_date": "2023-05-20",
+            "financial_year": "2023-2024",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-05-09",
+            "filing_due_date": "2023-05-11",
+            "financial_year": "2023-2024",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-04-20",
+            "filing_due_date": "2023-04-20",
+            "financial_year": "2022-2023",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-04-11",
+            "filing_due_date": "2023-04-11",
+            "financial_year": "2022-2023",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      }
+    ],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": {
+      "overall_financial_score": 2,
+      "growth_score": 1,
+      "profitability_score": 1,
+      "liquidity_score": 3,
+      "solvency_score": 3,
+      "efficiency_score": 3
+    },
+    "key_indicators": {
+      "revenue": "Less than 5 cr.",
+      "profit": "Upto 0.1 cr.",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": false,
+      "epf_payment_delay": null
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2023-03-31",
+        "filing_date": "2023-10-06"
+      },
+      "mgt_7": {
+        "financial_year": "2023-03-31",
+        "filing_date": "2023-10-20"
+      }
+    }
+  }
+}

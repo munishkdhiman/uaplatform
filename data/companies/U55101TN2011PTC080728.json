@@ -1,0 +1,2538 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2025-03-03",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U55101TN2011PTC080728",
+      "legal_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+      "efiling_status": "Under Liquidation",
+      "incorporation_date": "2011-05-20",
+      "paid_up_capital": 35000000,
+      "sum_of_charges": 225000000,
+      "authorized_capital": 35000000,
+      "active_compliance": "ACTIVE Non-Compliant",
+      "cirp_status": null,
+      "lei": {
+        "number": null,
+        "status": null,
+        "registration_date": null,
+        "last_updated_date": null,
+        "next_renewal_date": null
+      },
+      "registered_address": {
+        "full_address": "# 8/42, MAHARAJA SURYA ROAD   ALWARPET, CHENNAI, Chennai, Tamil Nadu - 600018",
+        "address_line1": "# 8/42, MAHARAJA SURYA ROAD   ALWARPET",
+        "address_line2": null,
+        "city": "CHENNAI",
+        "pincode": "600018",
+        "state": "Tamil Nadu"
+      },
+      "business_address": {
+        "address_line1": "8/42, Maharaja Surya Road,",
+        "address_line2": "Alwarpet",
+        "city": "Chennai",
+        "pincode": 600018,
+        "state": "Tamil Nadu"
+      },
+      "pan": "AAQCS0093N",
+      "website": null,
+      "classification": "Private Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2014-09-30",
+      "last_filing_date": "2014-03-31",
+      "email": "cmd@grinco.net"
+    },
+    "description": {
+      "desc_thousand_char": "Sri Ramani Resorts and Hotels Private Limited (SRRHPL), as per its annual filings, is engaged in the business of operating hotels and restaurants. It is also engaged in the business of renting commercial properties. The company was incorporated in 2011 and has its registered office located in Chennai, Tamil Nadu."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "ALEPB4557E",
+        "din": "06971800",
+        "name": "KRISHNASAMY BASKAR",
+        "designation": "Whole-time director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Male",
+        "date_of_birth": "1960-03-10",
+        "age": 66,
+        "date_of_appointment": "2014-11-24",
+        "date_of_appointment_for_current_designation": "2014-11-24",
+        "date_of_cessation": "2015-02-27",
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Whole-time director",
+            "event_date": "2014-11-24",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "ARXPK0227D",
+        "din": "02164485",
+        "name": "KOLAPPAN AMBUJAM KALAVATHY",
+        "designation": "Director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Female",
+        "date_of_birth": "1963-06-13",
+        "age": 63,
+        "date_of_appointment": "2011-05-20",
+        "date_of_appointment_for_current_designation": "2011-05-20",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2011-05-20",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "BCHPS4157C",
+        "din": "02164197",
+        "name": "PALANI RAMANI SHANMUGAM",
+        "designation": "Director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Male",
+        "date_of_birth": "1963-06-21",
+        "age": 63,
+        "date_of_appointment": "2011-05-20",
+        "date_of_appointment_for_current_designation": "2011-05-20",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2011-05-20",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "PALANI RAMANI SHANMUGAM",
+        "pan": "BCHPS4157C",
+        "din": "02164197",
+        "network": {
+          "companies": [
+            {
+              "cin": "U74300TN2009PTC070688",
+              "legal_name": "BRAINSMART MEDIA AND ADVERTISING PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-02-06",
+              "paid_up_capital": 47000000,
+              "sum_of_charges": 88000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-09-16",
+              "date_of_appointment_for_current_designation": "2011-09-16",
+              "date_of_cessation": "2014-09-16"
+            },
+            {
+              "cin": "U50300KL2008PTC022972",
+              "legal_name": "CUVV AUTOMOTIVES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-08-13",
+              "paid_up_capital": 35000000,
+              "sum_of_charges": 61500000,
+              "city": "PALAKKAD",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-02-03",
+              "date_of_appointment_for_current_designation": "2014-02-03",
+              "date_of_cessation": "2014-09-30"
+            },
+            {
+              "cin": "U40102TN2009PLC074072",
+              "legal_name": "GEMAC ENERGY LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2009-12-30",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2009-12-30",
+              "date_of_appointment_for_current_designation": "2009-12-30",
+              "date_of_cessation": "2011-04-28"
+            },
+            {
+              "cin": "U45208TN2008PTC070321",
+              "legal_name": "GEMAC INFRA AND EPC PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2008-12-31",
+              "paid_up_capital": 0,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2008-12-31",
+              "date_of_appointment_for_current_designation": "2008-12-31",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U65100TN2010PLC076876",
+              "legal_name": "GEMAC CAPITAL ADVISORS LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2010-08-05",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-08-05",
+              "date_of_appointment_for_current_designation": "2010-08-05",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74900TN2009PTC073732",
+              "legal_name": "GEMAC ENGINEERING SERVICES PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2009-12-01",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2009-12-01",
+              "date_of_appointment_for_current_designation": "2009-12-01",
+              "date_of_cessation": "2010-12-10"
+            },
+            {
+              "cin": "U45201TN2009PTC073842",
+              "legal_name": "GREAT INDUSTRIAL CONSTRUCTIONS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-12-09",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 88000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2009-12-09",
+              "date_of_appointment_for_current_designation": "2009-12-09",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U85100TN2011PTC080660",
+              "legal_name": "RAMANI HOSPITALS PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2011-05-18",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-05-18",
+              "date_of_appointment_for_current_designation": "2011-05-18",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U22219TN2013PTC091811",
+              "legal_name": "BMA PUBLISHERS AND PRINTERS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-06-24",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 25000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-06-24",
+              "date_of_appointment_for_current_designation": "2013-06-24",
+              "date_of_cessation": "2014-12-02"
+            },
+            {
+              "cin": "U92190TN2013PTC092694",
+              "legal_name": "TOUCHPOINT MEDIA AND ENTERTAINMENT PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-08-26",
+              "paid_up_capital": 15100000,
+              "sum_of_charges": 25000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-05-08",
+              "date_of_appointment_for_current_designation": "2014-05-08",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U67120TN2013PLC094270",
+              "legal_name": "KALSAN HOLDINGS LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2013-12-23",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-12-23",
+              "date_of_appointment_for_current_designation": "2013-12-23",
+              "date_of_cessation": "2015-10-22"
+            },
+            {
+              "cin": "U85100TN2014PTC095797",
+              "legal_name": "KALSAN HEALTH CARE PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2014-04-01",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "chennai",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-04-01",
+              "date_of_appointment_for_current_designation": "2014-04-01",
+              "date_of_cessation": "2015-02-15"
+            },
+            {
+              "cin": "U55101TN2011PTC080728",
+              "legal_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+              "company_status": "UNDER LIQUIDATION",
+              "incorporation_date": "2011-05-20",
+              "paid_up_capital": 35000000,
+              "sum_of_charges": 225000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-05-20",
+              "date_of_appointment_for_current_designation": "2011-05-20",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "KOLAPPAN AMBUJAM KALAVATHY",
+        "pan": "ARXPK0227D",
+        "din": "02164485",
+        "network": {
+          "companies": [
+            {
+              "cin": "U74300TN2009PTC070688",
+              "legal_name": "BRAINSMART MEDIA AND ADVERTISING PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-02-06",
+              "paid_up_capital": 47000000,
+              "sum_of_charges": 88000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-09-16",
+              "date_of_appointment_for_current_designation": "2011-09-16",
+              "date_of_cessation": "2014-11-04"
+            },
+            {
+              "cin": "U50300KL2008PTC022972",
+              "legal_name": "CUVV AUTOMOTIVES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2008-08-13",
+              "paid_up_capital": 35000000,
+              "sum_of_charges": 61500000,
+              "city": "PALAKKAD",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-02-03",
+              "date_of_appointment_for_current_designation": "2014-02-03",
+              "date_of_cessation": "2014-09-30"
+            },
+            {
+              "cin": "U40102TN2009PLC074072",
+              "legal_name": "GEMAC ENERGY LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2009-12-30",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2009-12-30",
+              "date_of_appointment_for_current_designation": "2009-12-30",
+              "date_of_cessation": "2011-04-28"
+            },
+            {
+              "cin": "U45208TN2008PTC070321",
+              "legal_name": "GEMAC INFRA AND EPC PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2008-12-31",
+              "paid_up_capital": 0,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2008-12-31",
+              "date_of_appointment_for_current_designation": "2008-12-31",
+              "date_of_cessation": "2009-10-21"
+            },
+            {
+              "cin": "U65100TN2010PLC076876",
+              "legal_name": "GEMAC CAPITAL ADVISORS LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2010-08-05",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-08-05",
+              "date_of_appointment_for_current_designation": "2010-08-05",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U85100TN2011PTC080660",
+              "legal_name": "RAMANI HOSPITALS PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2011-05-18",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-05-18",
+              "date_of_appointment_for_current_designation": "2011-05-18",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U22219TN2013PTC091811",
+              "legal_name": "BMA PUBLISHERS AND PRINTERS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-06-24",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 25000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-06-24",
+              "date_of_appointment_for_current_designation": "2013-06-24",
+              "date_of_cessation": "2014-12-02"
+            },
+            {
+              "cin": "U92190TN2013PTC092694",
+              "legal_name": "TOUCHPOINT MEDIA AND ENTERTAINMENT PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-08-26",
+              "paid_up_capital": 15100000,
+              "sum_of_charges": 25000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-05-08",
+              "date_of_appointment_for_current_designation": "2014-05-08",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U67120TN2013PLC094270",
+              "legal_name": "KALSAN HOLDINGS LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2013-12-23",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-12-23",
+              "date_of_appointment_for_current_designation": "2013-12-23",
+              "date_of_cessation": "2015-10-22"
+            },
+            {
+              "cin": "U85190TN2015PTC099697",
+              "legal_name": "PREMIER FITNESS EQUIPMENTS PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2015-03-17",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-03-20",
+              "date_of_appointment_for_current_designation": "2015-03-20",
+              "date_of_cessation": "2015-05-05"
+            },
+            {
+              "cin": "U85100TN2014PTC095797",
+              "legal_name": "KALSAN HEALTH CARE PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2014-04-01",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "chennai",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-04-01",
+              "date_of_appointment_for_current_designation": "2014-04-01",
+              "date_of_cessation": "2015-02-15"
+            },
+            {
+              "cin": "U55101TN2011PTC080728",
+              "legal_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+              "company_status": "UNDER LIQUIDATION",
+              "incorporation_date": "2011-05-20",
+              "paid_up_capital": 35000000,
+              "sum_of_charges": 225000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-05-20",
+              "date_of_appointment_for_current_designation": "2011-05-20",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "KRISHNASAMY BASKAR",
+        "pan": "ALEPB4557E",
+        "din": "06971800",
+        "network": {
+          "companies": [
+            {
+              "cin": "U55101TN2011PTC080728",
+              "legal_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+              "company_status": "UNDER LIQUIDATION",
+              "incorporation_date": "2011-05-20",
+              "paid_up_capital": 35000000,
+              "sum_of_charges": 225000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Whole-time director",
+              "date_of_appointment": "2014-11-24",
+              "date_of_appointment_for_current_designation": "2014-11-24",
+              "date_of_cessation": "2015-02-27"
+            },
+            {
+              "cin": "U40102TN2009PLC074072",
+              "legal_name": "GEMAC ENERGY LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2009-12-30",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2014-10-10",
+              "date_of_appointment_for_current_designation": "2014-10-10",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74900TN2009PTC073732",
+              "legal_name": "GEMAC ENGINEERING SERVICES PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2009-12-01",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2014-10-10",
+              "date_of_appointment_for_current_designation": "2014-10-10",
+              "date_of_cessation": "2017-01-07"
+            },
+            {
+              "cin": "U45201TN2009PTC073842",
+              "legal_name": "GREAT INDUSTRIAL CONSTRUCTIONS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-12-09",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 88000000,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2015-07-05",
+              "date_of_appointment_for_current_designation": "2015-07-05",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74900TN2014PTC097529",
+              "legal_name": "KAYAL FILMS PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2014-09-26",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-09-26",
+              "date_of_appointment_for_current_designation": "2014-09-26",
+              "date_of_cessation": "2017-01-07"
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "cmd@grinco.net",
+          "status": "Our attempt to reach this email was not successful"
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "04443144557",
+          "status": null
+        }
+      ]
+    },
+    "open_charges": [
+      {
+        "id": 10530280,
+        "date": "2015-05-18",
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "amount": 75000000,
+        "type": "Modification"
+      },
+      {
+        "id": 10506796,
+        "date": "2014-06-17",
+        "holder_name": "STATE BANK OF TRAVANCORE",
+        "amount": 150000000,
+        "type": "Creation"
+      }
+    ],
+    "open_charges_latest_event": [
+      {
+        "id": 10530280,
+        "date": "2015-05-18",
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "amount": 75000000,
+        "type": "Modification",
+        "property_type": "Immovable property or any interest there in",
+        "number_of_chargeholder": 1,
+        "instrument_description": "Memorandum of Deposit of title deeds dated on 18.05.2015",
+        "filing_date": "2015-12-18",
+        "rate_of_interest": "All terms and conditions are as per the Agreement and as determined by the banker from time to time.",
+        "terms_of_payment": "Repayable Together with all interest, cost, charges, expenses which may accrue or debited to the respective\raccounts from time to time. All other terms and conditions are as per the Agreement and as determined by the\rbanker time to time.",
+        "property_particulars": "Over and above the securities already offer, Extension of equitable mortgage property situated at Agasteewaram Village, Agasteewaram Taulk in Kanyakumari(More briefly described in the attachments)",
+        "extent_and_operation": "Operates as First Charge in Favour of the Bank. Charge on the Mortgaged/hypothecated assets shall be held by the\rBank as security till the complete closure of the Credit Limit sanctioned to the company and M/s. BMA Entertainment Private Limited\r\rAll other terms and conditions as per the existing charge and the above agreements (copy enclosed).",
+        "other_terms": "",
+        "modification_particulars": "By way of this modification Extension of equitable mortgage property situated at Agasteewaram Village, Agasteewaram Taulk in Kanyakumari ( More briefly described in the attachments)",
+        "joint_holding": "NO",
+        "consortium_holding": "NO"
+      },
+      {
+        "id": 10506796,
+        "date": "2014-06-17",
+        "holder_name": "STATE BANK OF TRAVANCORE",
+        "amount": 150000000,
+        "type": "Creation",
+        "property_type": "Immovable property or any interest there in Others (Mortgage of leasehold rights asper sanction letter)",
+        "number_of_chargeholder": 1,
+        "instrument_description": "As per the the memorandum of agreements relating to Deposit of Title Deeds  and lease Deed dated 17.06.2014",
+        "filing_date": "2014-07-09",
+        "rate_of_interest": "3.75% above SBT Base Rate,present effective rate being 14.00 % p.a.",
+        "terms_of_payment": "As per the repayment schedule mentioned under para 11 of Annexture -I under the heading \" Major terms & Conditions \"",
+        "property_particulars": "Primary-Equitable Mortgage of leasehold rights of the company over 29.64 cents of the land at Sucheendrum(on which hotel project being/proposed to be constructed) standing in the name of P.R.Shanmugama) First charge over the entire Fixed Assets/Current Assets of the company. b)First Charge by way of assignment or creation of securities in all the right, title,interest,benefits, claims etcRegd.Mortgage of 12 ares or29.64 cents of land in Survey No. 202/2&202/5A at Suchindrum town Agastheeswaram Taluk,Kanyakumari Dist,in the name of P.R.Shanmugam leased out to SRRHPL & Building thereon.",
+        "extent_and_operation": "As per the sanction letter  of term loan dated 07.04.2014 & 17.04.2014 and terms and conditions thereto vide Annexture -I & Annexture -II",
+        "other_terms": "",
+        "modification_particulars": null,
+        "joint_holding": "NO",
+        "consortium_holding": "NO"
+      }
+    ],
+    "charge_sequence": [
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2015-05-16",
+        "amount": 12500000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Movable property (not being pledge),Floating charge",
+        "filing_date": "2015-07-09",
+        "property_particulars": "Over and above the securities already offer, Hypothecation of furniture, fixuturs, electrical items and other consumable of the company at various location of Resorts, hotels, gym, etc.,,(More briefly described in the attachments)"
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2015-05-14",
+        "amount": 7500000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Movable property (not being pledge),Floating charge",
+        "filing_date": "2015-07-09",
+        "property_particulars": "Over and above the securities already offer, Hypothecation of furniture, fixuturs, electrical items and other consumable of the company at various location of Resorts, hotels, gym, etc.,,(More briefly described in the attachments)"
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2015-04-28",
+        "amount": 7500000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Movable property (not being pledge),Floating charge",
+        "filing_date": "2015-07-09",
+        "property_particulars": "Over and above the securities already offer, Hypothecation of Fitness Equipments , Interior works and Electrical fittings situated at Company premises or any other Premises,(More briefly described in the attachments)"
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2014-11-12",
+        "amount": 80000000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in",
+        "filing_date": "2015-02-07",
+        "property_particulars": "over and above the existing securities already offered, Extension of equitable mortgage of property situated at Survey No.525/10A, 524/7B1, Konalam Village,Agasthiswaram,Taulk, Kanyakumari District to secure the credit facilities enjoyed by the company and its sister concern M/s. BMA Entertainment Private Limited and M/s. BMA Publishers and Printers Private Limited."
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2014-11-11",
+        "amount": 80000000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Book debts,Movable property (not being pledge),Floating charge",
+        "filing_date": "2015-02-07",
+        "property_particulars": "Over and above the existing securities already offered, Hypothecation of all movable and current assets including Fitting equipment,,interior works, electrical fittings  and stock-in-trade belonging to the company situated anywhere to Secure the credit facilities enjoyed by the Company."
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Modification",
+        "date": "2014-10-22",
+        "amount": 50000000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in",
+        "filing_date": "2015-02-07",
+        "property_particulars": "Extension of Equitable Mortgage of property situated at survey no.525/10A, 524/7B1, Konalam Village, Agasthiswaram Taulk, Kanyakumari District to secure credit facilities enjoyed by the,M/s. BMA Publishers and Printers Private limited and M/s.BMA Entertainment Private limited ."
+      },
+      {
+        "charge_id": 10530280,
+        "status": "Creation",
+        "date": "2014-08-11",
+        "amount": 25000000,
+        "holder_name": "PUNJAB NATIONAL BANK",
+        "number_of_holder": 1,
+        "property_type": "Immovable property or any interest there in",
+        "filing_date": "2014-11-17",
+        "property_particulars": "EM of Immovable Properties Belonging to the Company M/s.Sri Ramani Resorts and Hotels Private Limited  to secure credit facilities( More fully described in the Attachments),Further Corporate Guarantee of the Company to Secure the Credit facilities to M/s. BMA Entertainment Private Limited"
+      }
+    ],
+    "financials": [
+      {
+        "year": "2014-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2014-03-31",
+        "filing_type": "PROBE",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 16.07,
+          "gross_profit_margin": null,
+          "net_margin": 6.49,
+          "ebitda_margin": 17.31,
+          "return_on_equity": 2.58,
+          "return_on_capital_employed": 2.2,
+          "debt_ratio": 0.61,
+          "debt_by_equity": 1.93,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.83,
+          "quick_ratio": 0.83,
+          "inventory_by_sales_days": 0,
+          "debtors_by_sales_days": 15.12,
+          "payables_by_sales_days": 79.58,
+          "cash_conversion_cycle": -64.46,
+          "sales_by_net_fixed_assets": 0.3
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 50984789,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 10637,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 1500000,
+            "other_noncurrent_assets": 75715,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 631624,
+            "cash_and_bank_balances": 160467.45,
+            "short_term_loans_and_advances": 68425209.11,
+            "other_current_assets": 0,
+            "given_assets_total": 121788441.56
+          },
+          "liabilities": {
+            "share_capital": 35000000,
+            "reserves_and_surplus": 3368511.22,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 74222824,
+            "trade_payables": 3323859.34,
+            "other_current_liabilities": 0,
+            "short_term_provisions": 5873247,
+            "given_liabilities_total": 121788441.56
+          },
+          "subTotals": {
+            "total_equity": 38368511.22,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 83419930.34,
+            "net_fixed_assets": 50984789,
+            "total_current_assets": 69217300.56,
+            "capital_wip": 0,
+            "total_debt": 74222824,
+            "total_other_non_current_assets": 1586352
+          },
+          "metadata": {
+            "doc_id": "497/U55101TN2011PTC080728/mca/AnnualReturnsEform/8ca15849942f7b0b8498b69d5f4c4a40v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": null,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 15244773.5,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 1772951,
+            "total_other_expenses": 10833519.54,
+            "operating_profit": 2638302.96,
+            "other_income": 2002,
+            "depreciation": 158746,
+            "profit_before_interest_and_tax": 2481558.96,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 2481558.96,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 2481558.96,
+            "income_tax": 1491952,
+            "profit_for_period_from_continuing_operations": 989606.96,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 989606.96
+          },
+          "subTotals": {
+            "total_operating_cost": 12606470.54
+          },
+          "depreciation_breakup": {
+            "depreciation": 158746
+          },
+          "metadata": {
+            "docId": "497/U55101TN2011PTC080728/mca/AnnualReturnsEform/8ca15849942f7b0b8498b69d5f4c4a40v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "auditor": null,
+        "auditor_comments": null,
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2014",
+        "nature": "STANDALONE",
+        "earning_fc": null,
+        "expenditure_fc": null,
+        "transaction_related_parties_as_18": null,
+        "employee_benefit_expense": null,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": null,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "BFSI",
+        "segments": [
+          "Leasing of Real Estate"
+        ]
+      },
+      {
+        "industry": "Consumer Services",
+        "segments": [
+          "Hotels"
+        ]
+      }
+    ],
+    "principal_business_activities": [],
+    "related_party_transactions": [],
+    "establishments_registered_with_epfo": [],
+    "shareholdings": [],
+    "shareholdings_more_than_five_percent": [],
+    "shareholdings_summary": [],
+    "director_shareholdings": [],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [
+      {
+        "date": "2016-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2017-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2017-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2017-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2017-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2018-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2019-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102300000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102300000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102924000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102300000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2020-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102300000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2021-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-04-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-05-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-07-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-08-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-10-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-10-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-10-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-11-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-11-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-11-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2022-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-01-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-01-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-01-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-02-28",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-02-28",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-02-28",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-04-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-05-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-07-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-08-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-10-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-10-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-11-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-11-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2023-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-01-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-01-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-01-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-02-29",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-02-29",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-02-29",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-04-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-05-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-06-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-06-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-07-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-07-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-08-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-08-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Wilful Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-09-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-09-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-10-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-10-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-11-30",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-11-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-12-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2024-12-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-01-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-01-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-02-28",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-02-28",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 41277000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-03-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-03-31",
+        "agency": "cibil",
+        "bank": "PUNJAB NATIONAL BANK",
+        "amount": 40388000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-04-30",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      },
+      {
+        "date": "2025-05-31",
+        "agency": "cibil",
+        "bank": "STATE BANK OF INDIA",
+        "amount": 102925000,
+        "defaulter_type": "Defaulter - Suit Filed"
+      }
+    ],
+    "legal_history": [
+      {
+        "petitioner": "1 THE AUTHORISED OFFICER STATE BANK OF TRAVANCORE (NOW STATE BANK OF INDIA)THE AUTHORISED OFFICER ALWARPET BRANCH NO. 4/1, ELDAMSRAOS, BALA VINAYAKAR BUILDING, TEYNAMPET  ,CHENNAI          , TAMIL NADU",
+        "respondent": "1 SRI RAMANI RESORTS AND HOTELS PVT. LTD.MANAGING DIRECTOR SRI RAMANI RESIDENCY NO. 8/42, MAHARAJA SURYA ROAD, ALWARPET  ,CHENNAI          , TAMIL NADU",
+        "court": "Supreme Court of India",
+        "date": "2020-08-18",
+        "case_status": "Pending",
+        "case_number": "SLP(C) No. 002820 -  / 2020",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "SREE BHADRA PARKS AND RESORTS LTD.",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "High Court of Kerala",
+        "date": "2021-04-07",
+        "case_status": "Pending",
+        "case_number": "OP(C)/868/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "M/s Sree Bhadra Parks and Resorts Pvt. Ltd.",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Appellate Tribunal",
+        "date": null,
+        "case_status": "Pending",
+        "case_number": "IA - 166/CN/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Company Appeals",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "M/s Sree Bhadra Parks and Resorts Pvt. Ltd. ",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Appellate Tribunal",
+        "date": null,
+        "case_status": "Pending",
+        "case_number": "IA - 166/2021IN Company Appeal(AT)(Ins)/95/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF INDIA",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Tribunal",
+        "date": "2024-05-10",
+        "case_status": "Pending",
+        "case_number": "C.P. (IB) - 22/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "State Bank of Travancore",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED and Others.",
+        "court": "Debts Recovery Tribunal",
+        "date": "2019-04-01",
+        "case_status": "Pending",
+        "case_number": "2/242/2017",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF INDIA",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED and Others.",
+        "court": "Debts Recovery Appellate Tribunal",
+        "date": "2024-04-12",
+        "case_status": "Pending",
+        "case_number": "MISC APPEAL/50/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery Appeals",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF INDIA",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED and Others.",
+        "court": "Debts Recovery Appellate Tribunal",
+        "date": "2024-04-12",
+        "case_status": "Pending",
+        "case_number": "MISC APPEAL/51/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery Appeals",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF INDIA",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED and Others.",
+        "court": "Debts Recovery Appellate Tribunal",
+        "date": "2024-04-12",
+        "case_status": "Pending",
+        "case_number": "MISC APPEAL/49/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery Appeals",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF TRAVANCORE",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "Debts Recovery Tribunal",
+        "date": null,
+        "case_status": "Disposed",
+        "case_number": "MA/44/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Applications",
+        "severity": "low"
+      },
+      {
+        "petitioner": "1 SREE BHADRA PARKS AND RESORTS LTD.REPRESENTED BY ITS MANAGING DIRECTOR K.N. NAMBOOTHIRIPAD 27/480 (1), MUSEUM ROAD, CHEMBUKKAVU  ,THRISSUR            , KERALA",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "Supreme Court of India",
+        "date": "2023-03-13",
+        "case_status": "Disposed",
+        "case_number": "C.A. No. 000370 -  / 2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "Padmaja Venugopal",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "II. Additional District and Sessions Court, Poonamallee",
+        "date": "2019-03-15",
+        "case_status": "Disposed",
+        "case_number": "EP/69/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "K Parameswaran Nair",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Tribunal",
+        "date": "2022-04-21",
+        "case_status": "Disposed",
+        "case_number": "IA(I.B.C) - 187/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "M/s Sree Bhadra Parks and Resorts Pvt. Ltd. ",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Appellate Tribunal",
+        "date": "2021-09-06",
+        "case_status": "Disposed",
+        "case_number": "Company Appeal(AT)(Ins) - 95/2021 IA/166/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "M/s Sree Bhadra Parks and Resorts Pvt. Ltd.",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Appellate Tribunal",
+        "date": "2021-09-06",
+        "case_status": "Disposed",
+        "case_number": "Company Appeal(AT)(Ins) - 95/CN/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SREE BHADRA PARKS & RESORTS LTD",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Tribunal",
+        "date": "2024-06-26",
+        "case_status": "Disposed",
+        "case_number": "253(KOB)2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SREE BHADRA PARKS & RESORTS LTD",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "court": "National Company Law Tribunal",
+        "date": "2024-06-26",
+        "case_status": "Disposed",
+        "case_number": "253(KOB)2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "STATE BANK OF TRAVANCORE",
+        "respondent": "SRI RAMANI RESORTS & HOTELS PVT. LTD",
+        "court": "Debts Recovery Tribunal",
+        "date": "2019-04-01",
+        "case_status": "Disposed",
+        "case_number": "OA/242/2017",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery",
+        "severity": "high"
+      },
+      {
+        "petitioner": "Punjab National Bank",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED and Others.",
+        "court": "Debts Recovery Tribunal",
+        "date": "2018-04-20",
+        "case_status": "Disposed",
+        "case_number": "2/439/2016",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Loan Recovery",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "SREE BHADRA PARKS & RESORTS LTD",
+        "court": "National Company Law Tribunal",
+        "date": "2022-05-18",
+        "case_status": "Pending",
+        "case_number": "C.P. (IB) - 13/2020",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "SRI RAMANI RESORTS AND HOTELS PVT. LTD",
+        "court": "Debts Recovery Tribunal",
+        "date": null,
+        "case_status": "Pending",
+        "case_number": "Case Not Registered",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Loan Recovery Appeals",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "STATE BANK OF INDIA",
+        "court": "Debts Recovery Tribunal",
+        "date": "2024-05-30",
+        "case_status": "Pending",
+        "case_number": "Transfer Appeal/2/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Loan Recovery Appeals",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "Father S. Leo Hensen",
+        "court": "The Metropolitan Magistrates Courts, Saidapet, Chennai",
+        "date": "2025-02-10",
+        "case_status": "Pending",
+        "case_number": "CC/4787/2016",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "The Authorized Officer",
+        "court": "High Court of Madras",
+        "date": "2017-01-10",
+        "case_status": "Pending",
+        "case_number": "WMP/34762/2016",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "G.Narayanaswamy,",
+        "court": "City Civil Court, Chennai",
+        "date": "2015-07-10",
+        "case_status": "Disposed",
+        "case_number": "OS/3634/2015",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "SREE BHADRA PARKS & RESORTS LTD",
+        "court": "National Company Law Tribunal",
+        "date": "2021-04-09",
+        "case_status": "Disposed",
+        "case_number": "IA(I.B.C) - 72/2021",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "GURUCHANDRIKA BUILDERS AND PROPERTY PRIVATE LIMITED",
+        "court": "National Company Law Tribunal",
+        "date": "2021-03-30",
+        "case_status": "Disposed",
+        "case_number": "Cont.A. - 1/2021",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "Sree Bhadra Parks and Resorts Ltd",
+        "court": "National Company Law Tribunal",
+        "date": "2021-01-28",
+        "case_status": "Disposed",
+        "case_number": "IA(I.B.C) - 2/2021",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Insolvency",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "STATE BANK OF INDIA",
+        "court": "Debts Recovery Tribunal",
+        "date": "2019-05-20",
+        "case_status": "Disposed",
+        "case_number": "SA/160/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Sarfaesi",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "STATE BANK OF INDIA",
+        "court": "Debts Recovery Tribunal",
+        "date": "2022-03-25",
+        "case_status": "Disposed",
+        "case_number": "SA/175/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Sarfaesi",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS P LTD",
+        "respondent": "STATE BANK OF INDIA",
+        "court": "Debts Recovery Tribunal",
+        "date": "2019-07-30",
+        "case_status": "Disposed",
+        "case_number": "SA/163/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Sarfaesi",
+        "severity": "high"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "STATE BANK OF TRAVANCORE",
+        "court": "Debts Recovery Tribunal",
+        "date": "2017-09-13",
+        "case_status": "Disposed",
+        "case_number": "SA/131/2016",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Sarfaesi",
+        "severity": "high"
+      },
+      {
+        "petitioner": "Sri Ramani Resorts and Hotels Pvt. Ltd.,",
+        "respondent": "State Bank Of India,",
+        "court": "High Court of Madras",
+        "date": "2019-12-19",
+        "case_status": "Disposed",
+        "case_number": "WMP/35776/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Sri Ramani Resorts and Hotels Private Limited",
+        "respondent": "State Bank of India",
+        "court": "High Court of Madras",
+        "date": "2023-09-14",
+        "case_status": "Disposed",
+        "case_number": "WP/35064/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Sri Ramani Resorts and Hotels Private Limited",
+        "respondent": "State Bank of India",
+        "court": "High Court of Madras",
+        "date": "2023-09-14",
+        "case_status": "Disposed",
+        "case_number": "WMP/34508/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Sri Ramani Resorts and Hotels Private Limited",
+        "respondent": "State Bank of India",
+        "court": "High Court of Madras",
+        "date": "2023-09-14",
+        "case_status": "Disposed",
+        "case_number": "WMP/34503/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "State Bank of India",
+        "court": "High Court of Madras",
+        "date": "2023-09-14",
+        "case_status": "Disposed",
+        "case_number": "WMP/34504/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "State Bank Of India,",
+        "court": "High Court of Madras",
+        "date": "2019-12-19",
+        "case_status": "Disposed",
+        "case_number": "WP/34980/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "respondent": "The Authorized Officer",
+        "court": "High Court of Madras",
+        "date": "2019-09-05",
+        "case_status": "Disposed",
+        "case_number": "WP/40794/2016",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Writs and Regulatory Matters",
+        "severity": "low"
+      }
+    ],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [
+      {
+        "allotment_type": "Cash",
+        "allotment_date": "2014-03-27",
+        "instrument": "Equity Shares Without Differential Rights",
+        "total_amount_raised": 25000000,
+        "number_of_securities_allotted": 250000,
+        "nominal_amount_per_security": 100,
+        "premium_amount_per_security": 0
+      }
+    ],
+    "peer_comparison": [],
+    "gst_details": [
+      {
+        "gstin": "33AAQCS0093N1ZV",
+        "status": "Cancelled",
+        "company_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "trade_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "state": "Tamil Nadu",
+        "state_jurisdiction": null,
+        "centre_jurisdiction": null,
+        "date_of_registration": "2017-07-01",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": null,
+        "filing_timeliness": null,
+        "filings": []
+      },
+      {
+        "gstin": "33AAQCS0093N2ZU",
+        "status": "Cancelled",
+        "company_name": "SRI RAMANI RESORTS AND HOTELS PVT LTD",
+        "trade_name": "SRI RAMANI RESORTS AND HOTELS PVT LTD",
+        "state": "Tamil Nadu",
+        "state_jurisdiction": null,
+        "centre_jurisdiction": null,
+        "date_of_registration": "2017-07-01",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": null,
+        "filing_timeliness": null,
+        "filings": []
+      },
+      {
+        "gstin": "33AAQCS0093N3ZT",
+        "status": "Cancelled",
+        "company_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "trade_name": "SRI RAMANI RESORTS AND HOTELS PRIVATE LIMITED",
+        "state": "Tamil Nadu",
+        "state_jurisdiction": "ALWARPET",
+        "centre_jurisdiction": "RANGE III",
+        "date_of_registration": "2017-09-08",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Recipient of Goods or Services | Supplier of Services",
+        "filing_timeliness": null,
+        "filings": []
+      }
+    ],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": [],
+    "key_indicators": {
+      "revenue": "Less than 5 cr.",
+      "profit": "Upto 0.1 cr.",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": true,
+      "bureau_defaults": true,
+      "gst_filing_delay": null,
+      "epf_payment_delay": null
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2014-03-31",
+        "filing_date": "2015-05-05"
+      },
+      "mgt_7": null
+    }
+  }
+}

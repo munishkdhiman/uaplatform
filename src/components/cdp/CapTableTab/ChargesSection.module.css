@@ -1,0 +1,163 @@
+.section {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+/* ── Toggle row (always visible) ── */
+.toggleRow {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--color-bg-primary);
+  border: none;
+  cursor: pointer;
+  gap: 12px;
+  transition: background var(--transition-fast);
+  text-align: left;
+}
+
+.toggleRow:hover {
+  background: var(--color-bg-secondary);
+}
+
+.toggleLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Status dot */
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dotDanger {
+  background: var(--color-danger);
+  box-shadow: 0 0 0 3px var(--color-danger-dim);
+}
+
+.dotSuccess {
+  background: var(--color-success);
+  box-shadow: 0 0 0 3px var(--color-success-dim);
+}
+
+.toggleTitle {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-graphite);
+}
+
+/* Exposure summary pill */
+.exposurePill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-danger);
+  background: var(--color-danger-dim);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.clearPill {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-success);
+  background: var(--color-success-dim);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+/* Chevron */
+.chevron {
+  font-size: 14px;
+  color: var(--color-slate);
+  transition: transform var(--transition-base);
+  flex-shrink: 0;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+/* ── Expanded body ── */
+.body {
+  padding: 16px;
+  border-top: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-card);
+}
+
+.chargesContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.tableScroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.table thead tr {
+  background: var(--color-bg-secondary);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.table thead th {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-slate);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.table tbody tr:hover {
+  background: var(--color-bg-glass-hover);
+}
+
+.table tbody td {
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--color-graphite);
+}
+
+.statusBadge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.open {
+  background: var(--color-danger-dim);
+  color: var(--color-danger);
+}
+
+.satisfied {
+  background: var(--color-success-dim);
+  color: var(--color-success);
+}

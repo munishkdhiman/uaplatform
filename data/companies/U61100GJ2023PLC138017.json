@@ -1,0 +1,3486 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2025-10-09",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U61100GJ2023PLC138017",
+      "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2023-01-03",
+      "paid_up_capital": 10000000,
+      "sum_of_charges": 0,
+      "authorized_capital": 10000000,
+      "active_compliance": null,
+      "cirp_status": null,
+      "lei": {
+        "number": "335800XM9GPHNXVUQE30",
+        "status": "ISSUED",
+        "registration_date": "2023-08-11",
+        "last_updated_date": "2025-07-03",
+        "next_renewal_date": "2026-08-11"
+      },
+      "registered_address": {
+        "full_address": "Adani Corporate House, Shantigram, Near   Vaishnodevi Circle, SG Highway, Khodiyar, Ahmedabad, Ahmedabad, Gujarat - 382421",
+        "address_line1": "Adani Corporate House, Shantigram, Near   Vaishnodevi Circle, SG Highway, Khodiyar",
+        "address_line2": null,
+        "city": "Ahmedabad",
+        "pincode": "382421",
+        "state": "Gujarat"
+      },
+      "business_address": {
+        "address_line1": "Adani Corporate House, Shantigram, Near",
+        "address_line2": "Vaishnodevi Circle, SG Highway, Khodiyar",
+        "city": "Ahmedabad",
+        "pincode": 382421,
+        "state": "Gujarat"
+      },
+      "pan": "AAYCA1665N",
+      "website": null,
+      "classification": "Public Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2025-06-21",
+      "last_filing_date": "2025-03-31",
+      "email": "investors.relation@adani.com"
+    },
+    "description": {
+      "desc_thousand_char": "Ambuja Shipping Services Limited (ASSL), as per its annual filings, is engaged in the business of providing water transport services (shipping services) for the transportation of all kinds of goods and materials within and outside India. The company was incorporated in 2023 and has its registered office located in Ahmedabad, Gujarat. "
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "AFNPS7285M",
+        "din": "08846591",
+        "name": "SUKURU RAMARAO",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1964-02-22",
+        "age": 62,
+        "date_of_appointment": "2023-01-03",
+        "date_of_appointment_for_current_designation": "2023-01-03",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2023-01-03",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "ADYPK9189P",
+        "din": "03096416",
+        "name": "AJAY KAPUR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1965-11-11",
+        "age": 61,
+        "date_of_appointment": "2023-01-03",
+        "date_of_appointment_for_current_designation": "2023-01-03",
+        "date_of_cessation": "2024-10-05",
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2023-01-03",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "ACUPN7197F",
+        "din": "10183000",
+        "name": "KIRAN DHEERAJ NIMBALKAR",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Female",
+        "date_of_birth": "1977-12-23",
+        "age": 49,
+        "date_of_appointment": "2024-05-15",
+        "date_of_appointment_for_current_designation": "2024-06-25",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2024-06-25",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2024-05-15",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AFDPK7975A",
+        "din": "09201360",
+        "name": "SANJAY KUMAR KHAJANCHI",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1971-01-09",
+        "age": 55,
+        "date_of_appointment": "2023-01-03",
+        "date_of_appointment_for_current_designation": "2023-01-03",
+        "date_of_cessation": "2024-05-15",
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2023-01-03",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "ACSPC4624L",
+        "din": "09782555",
+        "name": "SANSARCHANDRA HARIKESH CHAUBE",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1972-10-31",
+        "age": 54,
+        "date_of_appointment": "2024-09-21",
+        "date_of_appointment_for_current_designation": "2025-06-21",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2025-06-21",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2024-09-21",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "AJAY KAPUR",
+        "pan": "ADYPK9189P",
+        "din": "03096416",
+        "network": {
+          "companies": [
+            {
+              "cin": "U70200GA1996PTC002240",
+              "legal_name": "COUNTO MICROFINE PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1996-12-20",
+              "paid_up_capital": 152880900,
+              "sum_of_charges": 55000000,
+              "city": "Panaji",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-05-19",
+              "date_of_appointment_for_current_designation": "2010-09-20",
+              "date_of_cessation": "2013-08-01"
+            },
+            {
+              "cin": "U25209MH1994PLC083816",
+              "legal_name": "CREATIVE PROPACK LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1994-12-16",
+              "paid_up_capital": 184356000,
+              "sum_of_charges": 0,
+              "city": "MUMBAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-02-25",
+              "date_of_appointment_for_current_designation": "2015-09-29",
+              "date_of_cessation": "2018-12-26"
+            },
+            {
+              "cin": "U40102MH2000PTC126812",
+              "legal_name": "DIRK INDIA PRIVATE LIMITED",
+              "company_status": "AMALGAMATED",
+              "incorporation_date": "2000-05-29",
+              "paid_up_capital": 20753830,
+              "sum_of_charges": 0,
+              "city": "NASHIK",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2011-09-21",
+              "date_of_appointment_for_current_designation": "2011-09-21",
+              "date_of_cessation": "2013-08-12"
+            },
+            {
+              "cin": "U74900KA2015PTC082264",
+              "legal_name": "ONEINDIA BSC PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-08-13",
+              "paid_up_capital": 50020000,
+              "sum_of_charges": 0,
+              "city": "Bangalore North",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2015-08-13",
+              "date_of_appointment_for_current_designation": "2023-09-30",
+              "date_of_cessation": "2024-12-21"
+            },
+            {
+              "cin": "U74999GJ2016PLC094589",
+              "legal_name": "ADANI CEMENTATION LIMITED",
+              "company_status": "AMALGAMATED",
+              "incorporation_date": "2016-12-06",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-20",
+              "date_of_appointment_for_current_designation": "2023-07-10",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U91990MH1993NPL264710",
+              "legal_name": "AMBUJA FOUNDATION",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1993-06-03",
+              "paid_up_capital": 0,
+              "sum_of_charges": 0,
+              "city": "MUMBAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2022-12-07",
+              "date_of_appointment_for_current_designation": "2023-08-29",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26990GJ2023PLC138087",
+              "legal_name": "FOXWORTH RESOURCES AND MINERALS LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-05",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Dascroi",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-05",
+              "date_of_appointment_for_current_designation": "2023-01-05",
+              "date_of_cessation": "2024-10-05"
+            },
+            {
+              "cin": "U61100GJ2023PLC138017",
+              "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-03",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-03",
+              "date_of_appointment_for_current_designation": "2023-01-03",
+              "date_of_cessation": "2024-10-05"
+            },
+            {
+              "cin": "U40101MH2007PLC433557",
+              "legal_name": "TALWANDI SABO POWER LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-04-05",
+              "paid_up_capital": 32066096920,
+              "sum_of_charges": 88000000000,
+              "city": "Mumbai",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Whole-time director",
+              "date_of_appointment": "2019-04-27",
+              "date_of_appointment_for_current_designation": "2019-04-27",
+              "date_of_cessation": "2019-10-23"
+            },
+            {
+              "cin": "L26940GJ1936PLC149771",
+              "legal_name": "ACC LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1936-08-01",
+              "paid_up_capital": 1877872630,
+              "sum_of_charges": 0,
+              "city": "Gandhinagar",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Whole-time director",
+              "date_of_appointment": "2022-12-03",
+              "date_of_appointment_for_current_designation": "2023-02-21",
+              "date_of_cessation": "2025-03-31"
+            },
+            {
+              "cin": "L18209GJ1985PLC157787",
+              "legal_name": "SANGHI INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1985-06-14",
+              "paid_up_capital": 24583260000,
+              "sum_of_charges": 0,
+              "city": "Daskroi",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-12-07",
+              "date_of_appointment_for_current_designation": "2024-02-08",
+              "date_of_cessation": "2026-01-31"
+            },
+            {
+              "cin": "L26942GJ1981PLC004717",
+              "legal_name": "AMBUJA CEMENTS LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1981-10-20",
+              "paid_up_capital": 4943646956,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2013-07-25",
+              "date_of_appointment_for_current_designation": "2025-04-01",
+              "date_of_cessation": "2026-01-31"
+            },
+            {
+              "cin": "U72200MH2006PTC161092",
+              "legal_name": "HOLCIM SERVICES (SOUTH ASIA) PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2006-04-12",
+              "paid_up_capital": 10000050,
+              "sum_of_charges": 0,
+              "city": "Navi Mumbai",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-05-02",
+              "date_of_appointment_for_current_designation": "2013-06-28",
+              "date_of_cessation": "2019-03-01"
+            },
+            {
+              "cin": "U26999GJ2021PLC123226",
+              "legal_name": "ADANI CEMENT INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-06-11",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "AHMEDABAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2023-02-21",
+              "date_of_appointment_for_current_designation": "2023-02-21",
+              "date_of_cessation": "2023-07-09"
+            }
+          ],
+          "llps": [
+            {
+              "llpin": "AAH-2434",
+              "legal_name": "SAKAMBARI HOLDINGS LLP",
+              "status": "ACTIVE",
+              "incorporation_date": "2016-08-29",
+              "total_obligation_of_contribution": 2400000,
+              "sum_of_charges": 0,
+              "city": "Mumbai",
+              "cirp_status": null,
+              "designation": "Designated Partner",
+              "date_of_appointment": null,
+              "date_of_appointment_for_current_designation": "2016-08-29",
+              "date_of_cessation": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "SUKURU RAMARAO",
+        "pan": "AFNPS7285M",
+        "din": "08846591",
+        "network": {
+          "companies": [
+            {
+              "cin": "U14109MP1992PTC007264",
+              "legal_name": "SINGHANIA MINERALS PVT LTD",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-08-10",
+              "paid_up_capital": 5200000,
+              "sum_of_charges": 0,
+              "city": "BHOPAL",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-20",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2025-08-25"
+            },
+            {
+              "cin": "U26940CH2009PTC031641",
+              "legal_name": "ASIAN CONCRETES AND CEMENTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-06-02",
+              "paid_up_capital": 180000000,
+              "sum_of_charges": 0,
+              "city": "Chandigarh",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-10",
+              "date_of_appointment_for_current_designation": "2023-09-30",
+              "date_of_cessation": "2024-09-02"
+            },
+            {
+              "cin": "U14219RJ1976PLC001697",
+              "legal_name": "LUCKY MINMAT LTD",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1976-09-08",
+              "paid_up_capital": 3250000,
+              "sum_of_charges": 0,
+              "city": "Jaipur",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-20",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2024-09-13"
+            },
+            {
+              "cin": "U10100MH1930PLC001612",
+              "legal_name": "ACC MINERAL RESOURCES LIMTED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1930-07-26",
+              "paid_up_capital": 1219500000,
+              "sum_of_charges": 0,
+              "city": "MUMBAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-30",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2025-10-31"
+            },
+            {
+              "cin": "U26942GA1992PTC001281",
+              "legal_name": "ALCON CEMENT COMPANY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-09-29",
+              "paid_up_capital": 10200030,
+              "sum_of_charges": 35000000,
+              "city": "Panaji",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-01",
+              "date_of_appointment_for_current_designation": "2023-06-22",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U99999MH1992PLC066679",
+              "legal_name": "BULK CEMENT CORPORATION (INDIA) LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-05-07",
+              "paid_up_capital": 336420700,
+              "sum_of_charges": 0,
+              "city": "MAHARASHTRA",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-27",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14107GJ2007PTC061529",
+              "legal_name": "CHEMICAL LIMES MUNDWA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-02-27",
+              "paid_up_capital": 51400000,
+              "sum_of_charges": 0,
+              "city": "Gandhinagar",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2020-09-01",
+              "date_of_appointment_for_current_designation": "2021-04-09",
+              "date_of_cessation": "2024-09-13"
+            },
+            {
+              "cin": "U70200GA1996PTC002240",
+              "legal_name": "COUNTO MICROFINE PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1996-12-20",
+              "paid_up_capital": 152880900,
+              "sum_of_charges": 55000000,
+              "city": "Panaji",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-04-01",
+              "date_of_appointment_for_current_designation": "2021-08-16",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26943GJ1990PTC061530",
+              "legal_name": "M G T CEMENTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1990-11-12",
+              "paid_up_capital": 7500000,
+              "sum_of_charges": 0,
+              "city": "Gandhinagar",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2020-09-01",
+              "date_of_appointment_for_current_designation": "2021-04-09",
+              "date_of_cessation": "2024-09-13"
+            },
+            {
+              "cin": "U26999GJ2021PLC123226",
+              "legal_name": "ADANI CEMENT INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-06-11",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "AHMEDABAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-09-22",
+              "date_of_appointment_for_current_designation": "2024-06-24",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26990GJ2023PLC138087",
+              "legal_name": "FOXWORTH RESOURCES AND MINERALS LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-05",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Dascroi",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-05",
+              "date_of_appointment_for_current_designation": "2023-01-05",
+              "date_of_cessation": "2024-09-02"
+            },
+            {
+              "cin": "U61100GJ2023PLC138017",
+              "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-03",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-03",
+              "date_of_appointment_for_current_designation": "2023-01-03",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "L18209GJ1985PLC157787",
+              "legal_name": "SANGHI INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1985-06-14",
+              "paid_up_capital": 24583260000,
+              "sum_of_charges": 0,
+              "city": "Daskroi",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Whole-time director",
+              "date_of_appointment": "2023-12-07",
+              "date_of_appointment_for_current_designation": "2023-12-07",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26941TG2010PLC070651",
+              "legal_name": "PIONEER CEMENT INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2010-09-30",
+              "paid_up_capital": 4513488710,
+              "sum_of_charges": 0,
+              "city": "Khairatabad",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-09-14",
+              "date_of_appointment_for_current_designation": "2024-09-30",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26942GJ1991PLC168781",
+              "legal_name": "PENNA CEMENT INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1991-10-24",
+              "paid_up_capital": 1338000000,
+              "sum_of_charges": 0,
+              "city": "Daskroi",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-09-02",
+              "date_of_appointment_for_current_designation": "2024-09-30",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "SANJAY KUMAR KHAJANCHI",
+        "pan": "AFDPK7975A",
+        "din": "09201360",
+        "network": {
+          "companies": [
+            {
+              "cin": "U14109MP1992PTC007264",
+              "legal_name": "SINGHANIA MINERALS PVT LTD",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-08-10",
+              "paid_up_capital": 5200000,
+              "sum_of_charges": 0,
+              "city": "BHOPAL",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2023-01-20",
+              "date_of_appointment_for_current_designation": "2023-01-20",
+              "date_of_cessation": "2023-07-24"
+            },
+            {
+              "cin": "U26940CH2009PTC031641",
+              "legal_name": "ASIAN CONCRETES AND CEMENTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2009-06-02",
+              "paid_up_capital": 180000000,
+              "sum_of_charges": 0,
+              "city": "Chandigarh",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2023-02-10",
+              "date_of_appointment_for_current_designation": "2023-02-10",
+              "date_of_cessation": "2023-08-26"
+            },
+            {
+              "cin": "U14219RJ1976PLC001697",
+              "legal_name": "LUCKY MINMAT LTD",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1976-09-08",
+              "paid_up_capital": 3250000,
+              "sum_of_charges": 0,
+              "city": "Jaipur",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-20",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2023-07-24"
+            },
+            {
+              "cin": "U26942GA1992PTC001281",
+              "legal_name": "ALCON CEMENT COMPANY PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-09-29",
+              "paid_up_capital": 10200030,
+              "sum_of_charges": 35000000,
+              "city": "Panaji",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-01",
+              "date_of_appointment_for_current_designation": "2023-06-22",
+              "date_of_cessation": "2023-06-26"
+            },
+            {
+              "cin": "U99999MH1992PLC066679",
+              "legal_name": "BULK CEMENT CORPORATION (INDIA) LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1992-05-07",
+              "paid_up_capital": 336420700,
+              "sum_of_charges": 0,
+              "city": "MAHARASHTRA",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-27",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U14107GJ2007PTC061529",
+              "legal_name": "CHEMICAL LIMES MUNDWA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-02-27",
+              "paid_up_capital": 51400000,
+              "sum_of_charges": 0,
+              "city": "Gandhinagar",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-06-14",
+              "date_of_appointment_for_current_designation": "2022-04-29",
+              "date_of_cessation": "2023-08-12"
+            },
+            {
+              "cin": "U70200GA1996PTC002240",
+              "legal_name": "COUNTO MICROFINE PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1996-12-20",
+              "paid_up_capital": 152880900,
+              "sum_of_charges": 55000000,
+              "city": "Panaji",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-10",
+              "date_of_appointment_for_current_designation": "2023-06-22",
+              "date_of_cessation": "2023-06-30"
+            },
+            {
+              "cin": "U40102MH2000PTC126812",
+              "legal_name": "DIRK INDIA PRIVATE LIMITED",
+              "company_status": "AMALGAMATED",
+              "incorporation_date": "2000-05-29",
+              "paid_up_capital": 20753830,
+              "sum_of_charges": 0,
+              "city": "NASHIK",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-06-14",
+              "date_of_appointment_for_current_designation": "2021-09-30",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26943GJ1990PTC061530",
+              "legal_name": "M G T CEMENTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1990-11-12",
+              "paid_up_capital": 7500000,
+              "sum_of_charges": 0,
+              "city": "Gandhinagar",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2021-06-14",
+              "date_of_appointment_for_current_designation": "2022-04-29",
+              "date_of_cessation": "2023-08-12"
+            },
+            {
+              "cin": "U74900KA2015PTC082264",
+              "legal_name": "ONEINDIA BSC PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-08-13",
+              "paid_up_capital": 50020000,
+              "sum_of_charges": 0,
+              "city": "Bangalore North",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2022-12-28",
+              "date_of_appointment_for_current_designation": "2023-09-30",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U74999GJ2016PLC094589",
+              "legal_name": "ADANI CEMENTATION LIMITED",
+              "company_status": "AMALGAMATED",
+              "incorporation_date": "2016-12-06",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-20",
+              "date_of_appointment_for_current_designation": "2023-07-10",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U26999GJ2021PLC123226",
+              "legal_name": "ADANI CEMENT INDUSTRIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2021-06-11",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 0,
+              "city": "AHMEDABAD",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-02-21",
+              "date_of_appointment_for_current_designation": "2023-07-10",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U26990GJ2023PLC138087",
+              "legal_name": "FOXWORTH RESOURCES AND MINERALS LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-05",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Dascroi",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-05",
+              "date_of_appointment_for_current_designation": "2023-01-05",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U61100GJ2023PLC138017",
+              "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-03",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-01-03",
+              "date_of_appointment_for_current_designation": "2023-01-03",
+              "date_of_cessation": "2024-05-15"
+            },
+            {
+              "cin": "U10100RJ2012PLC038382",
+              "legal_name": "RAJASTHAN COLLIERIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2012-03-27",
+              "paid_up_capital": 5000000,
+              "sum_of_charges": 0,
+              "city": "Jaipur",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-07-31",
+              "date_of_appointment_for_current_designation": "2025-06-19",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14299GJ2022PLC134875",
+              "legal_name": "ADANI MINING LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2022-08-23",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-06-15",
+              "date_of_appointment_for_current_designation": "2025-06-16",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U10200RJ2007PLC025173",
+              "legal_name": "PARSA KENTE COLLIERIES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-10-16",
+              "paid_up_capital": 5000000,
+              "sum_of_charges": 2000000000,
+              "city": "Jaipur",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-07-31",
+              "date_of_appointment_for_current_designation": "2025-06-19",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U74999GJ2022PLC132785",
+              "legal_name": "MINING TECH CONSULTANCY SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2022-06-13",
+              "paid_up_capital": 500000,
+              "sum_of_charges": 100000000,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2026-01-20",
+              "date_of_appointment_for_current_designation": "2026-01-20",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "SANSARCHANDRA HARIKESH CHAUBE",
+        "pan": "ACSPC4624L",
+        "din": "09782555",
+        "network": {
+          "companies": [
+            {
+              "cin": "U01403GJ2015PLC083090",
+              "legal_name": "SHANTI SAGAR INTERNATIONAL DREDGING LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-05-05",
+              "paid_up_capital": 1350500010,
+              "sum_of_charges": 7336299076,
+              "city": "Ahmedabad",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2022-11-04",
+              "date_of_appointment_for_current_designation": "2023-07-25",
+              "date_of_cessation": "2024-04-24"
+            },
+            {
+              "cin": "U61100GJ2023PLC138017",
+              "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-03",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-09-21",
+              "date_of_appointment_for_current_designation": "2025-06-21",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "KIRAN DHEERAJ NIMBALKAR",
+        "pan": "ACUPN7197F",
+        "din": "10183000",
+        "network": {
+          "companies": [
+            {
+              "cin": "U10100MH1930PLC001612",
+              "legal_name": "ACC MINERAL RESOURCES LIMTED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1930-07-26",
+              "paid_up_capital": 1219500000,
+              "sum_of_charges": 0,
+              "city": "MUMBAI",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2023-06-12",
+              "date_of_appointment_for_current_designation": "2023-07-15",
+              "date_of_cessation": "2025-10-31"
+            },
+            {
+              "cin": "U61100GJ2023PLC138017",
+              "legal_name": "AMBUJA SHIPPING SERVICES LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2023-01-03",
+              "paid_up_capital": 10000000,
+              "sum_of_charges": 0,
+              "city": "Ahmedabad",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-05-15",
+              "date_of_appointment_for_current_designation": "2024-06-25",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U68200PN2024PTC234789",
+              "legal_name": "CHASEPOINT PROJECTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2024-10-07",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Pune City",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2025-12-02",
+              "date_of_appointment_for_current_designation": "2025-12-02",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "investors.relation@adani.com",
+          "status": null
+        }
+      ],
+      "phone": []
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [
+      {
+        "year": "2025-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 0.47,
+          "gross_profit_margin": null,
+          "net_margin": 60.65,
+          "ebitda_margin": 65.79,
+          "return_on_equity": 67.35,
+          "return_on_capital_employed": 68.06,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 102.98,
+          "current_ratio": 14.18,
+          "quick_ratio": 12.39,
+          "inventory_by_sales_days": 22.73,
+          "debtors_by_sales_days": 126.76,
+          "payables_by_sales_days": 5.17,
+          "cash_conversion_cycle": 144.32,
+          "sales_by_net_fixed_assets": 2.26
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 1596793000,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 18058000,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": null,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 1486000,
+            "other_noncurrent_assets": 5062000,
+            "current_investments": 160716000,
+            "inventories": 224270000,
+            "trade_receivables": 1250654000,
+            "cash_and_bank_balances": 49201000,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 87925000,
+            "given_assets_total": 3394165000
+          },
+          "liabilities": {
+            "share_capital": 10000000,
+            "reserves_and_surplus": 3232600000,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": null,
+            "deferred_government_grants": null,
+            "minority_interest": 0,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": null,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": null,
+            "long_term_provisions": 26544000,
+            "short_term_borrowings": 0,
+            "trade_payables": 50970000,
+            "other_current_liabilities": 58032000,
+            "short_term_provisions": 16019000,
+            "given_liabilities_total": 3394165000
+          },
+          "subTotals": {
+            "total_equity": 3242600000,
+            "total_non_current_liabilities": 26544000,
+            "total_current_liabilities": 125021000,
+            "net_fixed_assets": 1596793000,
+            "total_current_assets": 1772766000,
+            "capital_wip": 18058000,
+            "total_debt": 0,
+            "total_other_non_current_assets": 6548000
+          },
+          "metadata": {
+            "doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1.pdf",
+            "xml_to_pdf_converted_doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1_557247666-XBRL138017Standalone-ASSL-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 1865092000,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 3601063000,
+            "total_cost_of_materials_consumed": 1019195000,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 125626000,
+            "total_other_expenses": 86948000,
+            "operating_profit": 2369294000,
+            "other_income": 6280000,
+            "depreciation": 168504000,
+            "profit_before_interest_and_tax": 2207070000,
+            "interest": 21431000,
+            "profit_before_tax_and_exceptional_items_before_tax": 2185639000,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 2185639000,
+            "income_tax": 1594000,
+            "profit_for_period_from_continuing_operations": 2184045000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 2184045000
+          },
+          "subTotals": {
+            "total_operating_cost": 1231769000
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": 3601063000,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": null,
+            "revenue_from_sale_of_services": null,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 168504000,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1.pdf",
+            "xml_to_pdf_converted_doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1_557247666-XBRL138017Standalone-ASSL-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 2185639000,
+          "adjustment_for_finance_cost_and_depreciation": 168504000,
+          "adjustment_for_current_and_non_current_assets": -425023000,
+          "adjustment_for_current_and_non_current_liabilities": -179553000,
+          "other_adjustments_in_operating_activities": 13073000,
+          "cash_flows_from_used_in_operating_activities": 1762640000,
+          "cash_outflow_from_purchase_of_assets": 140040000,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": 47000,
+          "other_adjustments_in_investing_activities": -1576641000,
+          "cash_flows_from_used_in_investing_activities": -1716634000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": 0,
+          "interest_and_dividends_paid": null,
+          "other_adjustments_in_financing_activities": -234000,
+          "cash_flows_from_used_in_financing_activities": -234000,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 45772000,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": 45772000,
+          "cash_flow_statement_at_end_of_period": 49201000
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 155000,
+          "insurance_expenses": 15694000,
+          "power_and_fuel": 470773000
+        },
+        "auditor": {
+          "auditor_name": "ANUJ RATANLAL JAIN",
+          "auditor_firm_name": "DHARMESH PARIKH & CO LLP",
+          "pan": "AAGFD1279G",
+          "membership_number": "119140",
+          "firm_registration_number": "112054W/W100725",
+          "address": "Ahmedabad"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2024-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": 56.23,
+          "ebitda_margin": 62.77,
+          "return_on_equity": 188.45,
+          "return_on_capital_employed": 201.54,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 15.61,
+          "current_ratio": 1.14,
+          "quick_ratio": 0.94,
+          "inventory_by_sales_days": 20.55,
+          "debtors_by_sales_days": 76.34,
+          "payables_by_sales_days": 26.82,
+          "cash_conversion_cycle": 70.07,
+          "sales_by_net_fixed_assets": 3.83
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 936361000,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 6953000,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": null,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 4094000,
+            "current_investments": 20676000,
+            "inventories": 201791000,
+            "trade_receivables": 749618000,
+            "cash_and_bank_balances": 3429000,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 187903000,
+            "given_assets_total": 2110825000
+          },
+          "liabilities": {
+            "share_capital": 10000000,
+            "reserves_and_surplus": 1059480000,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": null,
+            "deferred_government_grants": null,
+            "minority_interest": 0,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": null,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": null,
+            "long_term_provisions": 20783000,
+            "short_term_borrowings": 0,
+            "trade_payables": 263421000,
+            "other_current_liabilities": 743629000,
+            "short_term_provisions": 13512000,
+            "given_liabilities_total": 2110825000
+          },
+          "subTotals": {
+            "total_equity": 1069480000,
+            "total_non_current_liabilities": 20783000,
+            "total_current_liabilities": 1020562000,
+            "net_fixed_assets": 936361000,
+            "total_current_assets": 1163417000,
+            "capital_wip": 6953000,
+            "total_debt": 0,
+            "total_other_non_current_assets": 4094000
+          },
+          "metadata": {
+            "doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1.pdf",
+            "xml_to_pdf_converted_doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1_557247666-XBRL138017Standalone-ASSL-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 1036156000,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 3584315000,
+            "total_cost_of_materials_consumed": 1107790000,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 183771000,
+            "total_other_expenses": 42717000,
+            "operating_profit": 2250037000,
+            "other_income": 5235000,
+            "depreciation": 99795000,
+            "profit_before_interest_and_tax": 2155477000,
+            "interest": 138096000,
+            "profit_before_tax_and_exceptional_items_before_tax": 2017381000,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 2017381000,
+            "income_tax": 1894000,
+            "profit_for_period_from_continuing_operations": 2015487000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 2015487000
+          },
+          "subTotals": {
+            "total_operating_cost": 1334278000
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": 3584315000,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": null,
+            "revenue_from_sale_of_services": null,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 99795000,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1.pdf",
+            "xml_to_pdf_converted_doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/b9c43b20339868707114d36fa1c2c44av1_557247666-XBRL138017Standalone-ASSL-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 2017381000,
+          "adjustment_for_finance_cost_and_depreciation": 99795000,
+          "adjustment_for_current_and_non_current_assets": -1139312000,
+          "adjustment_for_current_and_non_current_liabilities": 312888000,
+          "other_adjustments_in_operating_activities": 126872000,
+          "cash_flows_from_used_in_operating_activities": 1417624000,
+          "cash_outflow_from_purchase_of_assets": 20676000,
+          "cash_inflow_from_sale_of_assets": null,
+          "income_from_assets": 410000,
+          "other_adjustments_in_investing_activities": -1403929000,
+          "cash_flows_from_used_in_investing_activities": -1424195000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": null,
+          "cash_inflow_from_raisng_capital_and_borrowings": 10000000,
+          "interest_and_dividends_paid": null,
+          "other_adjustments_in_financing_activities": 0,
+          "cash_flows_from_used_in_financing_activities": 10000000,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 3429000,
+          "adjustments_to_cash_and_cash_equivalents": null,
+          "incr_decr_in_cash_cash_equv": 3429000,
+          "cash_flow_statement_at_end_of_period": 3429000
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 180000,
+          "insurance_expenses": 13053000,
+          "power_and_fuel": 580421000
+        },
+        "auditor": {
+          "auditor_name": "ANUJ RATANLAL JAIN",
+          "auditor_firm_name": "DHARMESH PARIKH & CO",
+          "pan": "AAGFD1279G",
+          "membership_number": "119140",
+          "firm_registration_number": "112054W",
+          "address": "Ahmedabad"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2025",
+        "nature": "STANDALONE",
+        "earning_fc": null,
+        "expenditure_fc": null,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 125626000,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 1865092000,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2024",
+        "nature": "STANDALONE",
+        "earning_fc": null,
+        "expenditure_fc": null,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 183771000,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": 1036156000,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "Shipping",
+        "segments": [
+          "Shipping Services"
+        ]
+      }
+    ],
+    "principal_business_activities": [
+      {
+        "year": "2025",
+        "main_activity_group_code": "H",
+        "main_activity_group_description": "Transportation and storage",
+        "business_activity_code": "50",
+        "business_activity_description": "Water transport",
+        "percentage_of_turnover": 100
+      }
+    ],
+    "related_party_transactions": [
+      {
+        "financial_year": "2025-03-31",
+        "company": [
+          {
+            "name": "ADANI HARBOUR SERVICES LIMITED",
+            "legal_name": "ADANI HARBOUR SERVICES LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Revenue",
+            "amount": 1357000,
+            "cin": "U61100GJ2009FLC095953"
+          },
+          {
+            "name": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+            "legal_name": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Revenue",
+            "amount": 3376000,
+            "cin": "L63090GJ1998PLC034182"
+          },
+          {
+            "name": "Ambuja Cements Limited ",
+            "legal_name": "Ambuja Cements Limited ",
+            "relationship": "Holding Company",
+            "type_of_transaction": "Expense",
+            "amount": 1531000,
+            "cin": "L26942GJ1981PLC004717"
+          },
+          {
+            "name": "Ambuja Cements Limited ",
+            "legal_name": "Ambuja Cements Limited ",
+            "relationship": "Holding Company",
+            "type_of_transaction": "Revenue",
+            "amount": 3387568000,
+            "cin": "L26942GJ1981PLC004717"
+          },
+          {
+            "name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "legal_name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Expense",
+            "amount": 12286000,
+            "cin": "U26942GJ1991PLC168781"
+          },
+          {
+            "name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "legal_name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Others",
+            "amount": 650000000,
+            "cin": "U26942GJ1991PLC168781"
+          },
+          {
+            "name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "legal_name": "PENNA CEMENT INDUSTRIES LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Revenue",
+            "amount": 213695000,
+            "cin": "U26942GJ1991PLC168781"
+          }
+        ],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2024-03-31",
+        "company": [
+          {
+            "name": "Ambuja Cements Limited ",
+            "legal_name": "Ambuja Cements Limited ",
+            "relationship": "Holding Company",
+            "type_of_transaction": "Expense",
+            "amount": 2202577000,
+            "cin": "L26942GJ1981PLC004717"
+          },
+          {
+            "name": "Ambuja Cements Limited ",
+            "legal_name": "Ambuja Cements Limited ",
+            "relationship": "Holding Company",
+            "type_of_transaction": "Revenue",
+            "amount": 3601215000,
+            "cin": "L26942GJ1981PLC004717"
+          }
+        ],
+        "llp": [],
+        "individual": [],
+        "others": []
+      }
+    ],
+    "establishments_registered_with_epfo": [
+      {
+        "establishment_id": "GJAHD2834566000",
+        "establishment_name": "AMBUJA SHIPPING SERVICES LIMITED",
+        "working_status": "LIVE ESTABLISHMENT",
+        "principal_business_activities": "OTHERS",
+        "date_of_setup": "2023-01-03",
+        "address": "Adani Corporate House, Shantigram, Vaishnodevi Circle, SG Highway, Kho,Ahmedabad,GUJARAT,382421,India",
+        "city": "Ahmedabad",
+        "exemption_status_edli": "UNEXEMPTED",
+        "exemption_status_pension": "UNEXEMPTED",
+        "exemption_status_pf": "UNEXEMPTED",
+        "latest_wage_month": "AUG-25",
+        "latest_date_of_credit": null,
+        "no_of_employees": 54,
+        "amount": 963654,
+        "payment_timeliness": "Paid on Time",
+        "filing_details": [
+          {
+            "wage_month": "AUG-25",
+            "trrn": "1802509005165",
+            "date_of_credit": "2025-09-10",
+            "payment_due_date": "2025-09-15",
+            "no_of_employees": 54,
+            "amount": 963654,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-25",
+            "trrn": "1802508004644",
+            "date_of_credit": "2025-08-07",
+            "payment_due_date": "2025-08-15",
+            "no_of_employees": 56,
+            "amount": 977043,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-25",
+            "trrn": "1802507009873",
+            "date_of_credit": "2025-07-15",
+            "payment_due_date": "2025-07-15",
+            "no_of_employees": 58,
+            "amount": 1037337,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-25",
+            "trrn": "1802506009390",
+            "date_of_credit": "2025-06-11",
+            "payment_due_date": "2025-06-15",
+            "no_of_employees": 61,
+            "amount": 1043384,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-25",
+            "trrn": "1802505006122",
+            "date_of_credit": "2025-05-13",
+            "payment_due_date": "2025-05-15",
+            "no_of_employees": 62,
+            "amount": 987117,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "1802504000157",
+            "date_of_credit": "2025-04-08",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 63,
+            "amount": 970344,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-25",
+            "trrn": "1802503002785",
+            "date_of_credit": "2025-03-06",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 63,
+            "amount": 976395,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-25",
+            "trrn": "1802501024851",
+            "date_of_credit": "2025-02-12",
+            "payment_due_date": "2025-02-15",
+            "no_of_employees": 61,
+            "amount": 934180,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-24",
+            "trrn": "1802501000861",
+            "date_of_credit": "2025-01-07",
+            "payment_due_date": "2025-01-15",
+            "no_of_employees": 59,
+            "amount": 927017,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-24",
+            "trrn": "1802412001127",
+            "date_of_credit": "2024-12-06",
+            "payment_due_date": "2024-12-15",
+            "no_of_employees": 60,
+            "amount": 946435,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-24",
+            "trrn": "1802411001528",
+            "date_of_credit": "2024-11-15",
+            "payment_due_date": "2024-11-15",
+            "no_of_employees": 61,
+            "amount": 995300,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-24",
+            "trrn": "1802410003902",
+            "date_of_credit": "2024-10-04",
+            "payment_due_date": "2024-10-15",
+            "no_of_employees": 60,
+            "amount": 897307,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "AUG-24",
+            "trrn": "1802409004735",
+            "date_of_credit": "2024-09-10",
+            "payment_due_date": "2024-09-15",
+            "no_of_employees": 61,
+            "amount": 898610,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-24",
+            "trrn": "1802408005256",
+            "date_of_credit": "2024-08-07",
+            "payment_due_date": "2024-08-15",
+            "no_of_employees": 61,
+            "amount": 906215,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-24",
+            "trrn": "1802407002049",
+            "date_of_credit": "2024-07-04",
+            "payment_due_date": "2024-07-15",
+            "no_of_employees": 61,
+            "amount": 899858,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-24",
+            "trrn": "1802406004695",
+            "date_of_credit": "2024-06-10",
+            "payment_due_date": "2024-06-15",
+            "no_of_employees": 61,
+            "amount": 941307,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-24",
+            "trrn": "1802405005856",
+            "date_of_credit": "2024-05-08",
+            "payment_due_date": "2024-05-15",
+            "no_of_employees": 61,
+            "amount": 899949,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-24",
+            "trrn": "1802404005831",
+            "date_of_credit": "2024-04-08",
+            "payment_due_date": "2024-04-15",
+            "no_of_employees": 61,
+            "amount": 851999,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-24",
+            "trrn": "1802403004451",
+            "date_of_credit": "2024-03-14",
+            "payment_due_date": "2024-03-15",
+            "no_of_employees": 60,
+            "amount": 802988,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-24",
+            "trrn": "1802402002052",
+            "date_of_credit": "2024-02-14",
+            "payment_due_date": "2024-02-15",
+            "no_of_employees": 60,
+            "amount": 788300,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-23",
+            "trrn": "1802401008341",
+            "date_of_credit": "2024-01-13",
+            "payment_due_date": "2024-01-15",
+            "no_of_employees": 26,
+            "amount": 475147,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-23",
+            "trrn": "1802312002821",
+            "date_of_credit": "2023-12-15",
+            "payment_due_date": "2023-12-15",
+            "no_of_employees": 24,
+            "amount": 455691,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-23",
+            "trrn": "1802311001757",
+            "date_of_credit": "2023-11-15",
+            "payment_due_date": "2023-11-15",
+            "no_of_employees": 25,
+            "amount": 461091,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-23",
+            "trrn": "1802310008457",
+            "date_of_credit": "2023-10-14",
+            "payment_due_date": "2023-10-15",
+            "no_of_employees": 24,
+            "amount": 465691,
+            "payment_timeliness": "Paid on Time"
+          }
+        ]
+      }
+    ],
+    "shareholdings": [
+      {
+        "shareholders": "promoter",
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 999994,
+        "body_corporate_held_percentage_of_shares": 100,
+        "others_held_no_of_shares": 6,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 1000000,
+        "total_percentage_of_shares": 100
+      },
+      {
+        "shareholders": "promoter",
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      }
+    ],
+    "shareholdings_more_than_five_percent": [
+      {
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": [
+          {
+            "name": "AMBUJA CEMENTS LIMITED",
+            "shareholding_percentage": 100,
+            "no_of_shares": null
+          }
+        ],
+        "financial_year": "2025-03-31"
+      }
+    ],
+    "shareholdings_summary": [
+      {
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "total_equity_shares": 1000000,
+        "total_preference_shares": 0,
+        "promoter": 7,
+        "public": null,
+        "total": 7,
+        "metadata": {
+          "doc_id": "940/U61100GJ2023PLC138017/mca/AnnualReturnsEform/ba4c7e8480e7e675577b1c63dd6fb180v1.pdf",
+          "xml_to_pdf_converted_doc_id": null
+        }
+      }
+    ],
+    "director_shareholdings": [
+      {
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "din_pan": "09782555",
+        "full_name": "SANSARCHANDRA HARIKESH CHAUBE",
+        "designation": "Additional Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      },
+      {
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "din_pan": "10183000",
+        "full_name": "KIRAN DHEERAJ NIMBALKAR",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      },
+      {
+        "year": "2025",
+        "financial_year": "2025-03-31",
+        "din_pan": "08846591",
+        "full_name": "SUKURU RAMARAO",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 0,
+        "percentage_holding": 0
+      }
+    ],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": {
+      "financial_year": "2025",
+      "company": [
+        {
+          "cin": "L26942GJ1981PLC004717",
+          "legal_name": "AMBUJA CEMENTS LIMITED",
+          "paid_up_capital": 4943646956,
+          "sum_of_charges": 0,
+          "incorporation_date": "1981-10-20",
+          "share_holding_percentage": 100,
+          "city": "Ahmedabad",
+          "status": "ACTIVE",
+          "active_compliance": "ACTIVE compliant",
+          "cirp_status": null,
+          "next_cin": null
+        }
+      ],
+      "llp": [],
+      "others": []
+    },
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [],
+    "peer_comparison": [
+      {
+        "bizIndustry": "Shipping",
+        "bizSegment": "Shipping services",
+        "refYear": "2025",
+        "peers": [
+          {
+            "cin": "L99999MH1992PLC269813",
+            "legalName": "HAZOOR MULTI PROJECTS LIMITED",
+            "revenue": 3947568000,
+            "city": "MUMBAI"
+          },
+          {
+            "cin": "L74990MH2011PLC214448",
+            "legalName": "LANCER CONTAINER LINES LIMITED",
+            "revenue": 3898545000,
+            "city": "MUMBAI"
+          },
+          {
+            "cin": "U61100GJ2023PLC138017",
+            "legalName": "AMBUJA SHIPPING SERVICES LIMITED",
+            "revenue": 3601063000,
+            "city": "Ahmedabad"
+          },
+          {
+            "cin": "U28120MH2000PTC128675",
+            "legalName": "CHENNAI CONTAINER TERMINAL PRIVATE LIMITED",
+            "revenue": 3296061553.46,
+            "city": "MUMBAI"
+          },
+          {
+            "cin": "U63090MH1985PTC035451",
+            "legalName": "ATLANTIC GLOBAL SHIPPING PRIVATE LIMITED",
+            "revenue": 3141590000,
+            "city": "MUMBAI"
+          }
+        ],
+        "benchMarks": [
+          {
+            "year": "2025",
+            "no_of_peers_in_sample": 30,
+            "revenue": 360.1063,
+            "revenue_growth": 0.47,
+            "net_margin": 60.65,
+            "ebitda_margin": 65.79,
+            "return_on_equity": 67.35,
+            "sales_by_net_fixed_assets": 2.26,
+            "inventory_holding_period": 22.73,
+            "debtor_days_outstanding": 126.76,
+            "trade_payable_days": 5.17,
+            "cash_conversion_cycle": 144.32000000000002,
+            "debt_by_equity": 0,
+            "median_revenue": 149.55535,
+            "median_revenue_growth": 4.76,
+            "median_net_margin": 6.78,
+            "median_ebitda_margin": 13.18,
+            "median_return_on_equity": 12.875,
+            "median_sales_by_net_fixed_assets": 2.54,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 39.730000000000004,
+            "median_trade_payable_days": 30.715,
+            "median_cash_conversion_cycle": 8.235,
+            "median_debt_by_equity": 0.4
+          },
+          {
+            "year": "2024",
+            "no_of_peers_in_sample": 29,
+            "revenue": 358.4315,
+            "revenue_growth": null,
+            "net_margin": 56.23,
+            "ebitda_margin": 62.77,
+            "return_on_equity": 188.45,
+            "sales_by_net_fixed_assets": 3.83,
+            "inventory_holding_period": 20.55,
+            "debtor_days_outstanding": 76.34,
+            "trade_payable_days": 26.82,
+            "cash_conversion_cycle": 70.07,
+            "debt_by_equity": 0,
+            "median_revenue": 141.5874,
+            "median_revenue_growth": -5.15,
+            "median_net_margin": 5.63,
+            "median_ebitda_margin": 13.8,
+            "median_return_on_equity": 15.68,
+            "median_sales_by_net_fixed_assets": 4.17,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 46.08,
+            "median_trade_payable_days": 34.53,
+            "median_cash_conversion_cycle": 25.540000000000006,
+            "median_debt_by_equity": 0.15
+          }
+        ]
+      }
+    ],
+    "gst_details": [
+      {
+        "gstin": "37AAYCA1665N1ZT",
+        "status": "Active",
+        "company_name": "AMBUJA SHIPPING SERVICES LIMITED",
+        "trade_name": "AMBUJA SHIPPING SERVICES LIMITED",
+        "state": "Andhra Pradesh",
+        "state_jurisdiction": "NELLORE-I",
+        "centre_jurisdiction": "NELLORE - 3 RANGE",
+        "date_of_registration": "2024-08-14",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Recipient of Goods or Services | Supplier of Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-08",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-06",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-07",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-18",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-08",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-20",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-06",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-08",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-19",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-05",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-20",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-06",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-07",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-06",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-20",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-06",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-19",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-09",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-20",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-09",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      },
+      {
+        "gstin": "24AAYCA1665N1Z0",
+        "status": "Active",
+        "company_name": "Ambuja Shipping Services Limited",
+        "trade_name": null,
+        "state": "Gujarat",
+        "state_jurisdiction": "Ghatak 11 (Ahmedabad)",
+        "centre_jurisdiction": "RANGE II",
+        "date_of_registration": "2023-01-10",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Import | Office / Sale Office | Recipient of Goods or Services | Service Provision | Supplier of Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-08",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-06",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-07",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-19",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-08",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-20",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-06",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-08",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-20",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-05",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-20",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-06",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-07",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2024-12-24",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2024-12-24",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-05",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-20",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-06",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-19",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-09",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-20",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-09",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-20",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-06",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-18",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-06",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-20",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-06",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-07",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-20",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-08",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-20",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-08",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-19",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-05",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-01-20",
+            "filing_due_date": "2024-01-20",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-01-04",
+            "filing_due_date": "2024-01-11",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-12-20",
+            "filing_due_date": "2023-12-20",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2023-12-15",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2023-12-07",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-12-06",
+            "filing_due_date": "2023-12-11",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-11-20",
+            "filing_due_date": "2023-11-20",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-11-03",
+            "filing_due_date": "2023-11-11",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      },
+      {
+        "gstin": "24AAYCA1665N2ZZ",
+        "status": "Active",
+        "company_name": "AMBUJA SHIPPING SERVICES LIMITED",
+        "trade_name": null,
+        "state": "Gujarat",
+        "state_jurisdiction": "Ghatak 11 (Ahmedabad)",
+        "centre_jurisdiction": "RANGE II",
+        "date_of_registration": "2025-03-01",
+        "taxpayer_type": "Input Service Distributor (ISD)",
+        "nature_of_business_activities": "Recipient of Goods or Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-10-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-09-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-08-01",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-07-02",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-06-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR6",
+            "date_of_filing": "2025-04-11",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          }
+        ]
+      },
+      {
+        "gstin": "27AAYCA1665N1ZU",
+        "status": "Active",
+        "company_name": "Ambuja Shipping Services Limited",
+        "trade_name": "Ambuja Shipping Services Limited",
+        "state": "Maharashtra",
+        "state_jurisdiction": "SANPADA_602",
+        "centre_jurisdiction": "RANGE-I",
+        "date_of_registration": "2023-02-02",
+        "taxpayer_type": "Regular",
+        "nature_of_business_activities": "Recipient of Goods or Services | Supplier of Services",
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-10-08",
+            "filing_due_date": "2025-10-11",
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-09-19",
+            "filing_due_date": "2025-09-20",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-09-06",
+            "filing_due_date": "2025-09-11",
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-08-20",
+            "filing_due_date": "2025-08-20",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-08-07",
+            "filing_due_date": "2025-08-11",
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-07-19",
+            "filing_due_date": "2025-07-20",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-07-08",
+            "filing_due_date": "2025-07-11",
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-06-20",
+            "filing_due_date": "2025-06-20",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-06-06",
+            "filing_due_date": "2025-06-11",
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-05-20",
+            "filing_due_date": "2025-05-20",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-05-08",
+            "filing_due_date": "2025-05-11",
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-04-19",
+            "filing_due_date": "2025-04-20",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-04-08",
+            "filing_due_date": "2025-04-11",
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-03-20",
+            "filing_due_date": "2025-03-20",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-03-05",
+            "filing_due_date": "2025-03-11",
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-02-20",
+            "filing_due_date": "2025-02-20",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-02-06",
+            "filing_due_date": "2025-02-11",
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2025-01-07",
+            "filing_due_date": "2025-01-13",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2024-12-24",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2024-12-24",
+            "filing_due_date": null,
+            "financial_year": "2023-2024",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-12-19",
+            "filing_due_date": "2024-12-20",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-12-05",
+            "filing_due_date": "2024-12-11",
+            "financial_year": "2024-2025",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-11-20",
+            "filing_due_date": "2024-11-20",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-11-06",
+            "filing_due_date": "2024-11-11",
+            "financial_year": "2024-2025",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-10-19",
+            "filing_due_date": "2024-10-20",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-10-09",
+            "filing_due_date": "2024-10-11",
+            "financial_year": "2024-2025",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-09-20",
+            "filing_due_date": "2024-09-20",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-09",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-08-20",
+            "filing_due_date": "2024-08-20",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-08-09",
+            "filing_due_date": "2024-08-11",
+            "financial_year": "2024-2025",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-07-18",
+            "filing_due_date": "2024-07-20",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-07-06",
+            "filing_due_date": "2024-07-11",
+            "financial_year": "2024-2025",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-06-20",
+            "filing_due_date": "2024-06-20",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-06-06",
+            "filing_due_date": "2024-06-11",
+            "financial_year": "2024-2025",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-05-20",
+            "filing_due_date": "2024-05-20",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-05-07",
+            "filing_due_date": "2024-05-11",
+            "financial_year": "2024-2025",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-04-20",
+            "filing_due_date": "2024-04-20",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-04-08",
+            "filing_due_date": "2024-04-11",
+            "financial_year": "2023-2024",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-03-20",
+            "filing_due_date": "2024-03-20",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-03-08",
+            "filing_due_date": "2024-03-11",
+            "financial_year": "2023-2024",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-02-19",
+            "filing_due_date": "2024-02-20",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-02-05",
+            "filing_due_date": "2024-02-11",
+            "financial_year": "2023-2024",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2024-01-20",
+            "filing_due_date": "2024-01-20",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-01-05",
+            "filing_due_date": "2024-01-11",
+            "financial_year": "2023-2024",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-12-20",
+            "filing_due_date": "2023-12-20",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9C",
+            "date_of_filing": "2023-12-15",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-12-07",
+            "filing_due_date": "2023-12-11",
+            "financial_year": "2023-2024",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR9",
+            "date_of_filing": "2023-12-07",
+            "filing_due_date": null,
+            "financial_year": "2022-2023",
+            "tax_period": "Annual",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2023-11-20",
+            "filing_due_date": "2023-11-20",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2023-11-03",
+            "filing_due_date": "2023-11-11",
+            "financial_year": "2023-2024",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          }
+        ]
+      }
+    ],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": {
+      "trend": [
+        {
+          "period": "October 2023 to March 2024",
+          "amount": 9151132.84
+        },
+        {
+          "period": "April 2024 to September 2024",
+          "amount": 1008
+        }
+      ],
+      "delays_for_period": {
+        "latest_period": "April 2024 to September 2024",
+        "total_amount_due_for_period": 1008,
+        "delays": [
+          {
+            "supplier_name": "CHEM TECH LABORAT ORIES PVT LTD",
+            "supplier_pan": "AAECC3473E",
+            "amount_due": 1008,
+            "amount_due_from_date": null
+          }
+        ]
+      }
+    },
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": {
+      "overall_financial_score": 3,
+      "growth_score": 1,
+      "profitability_score": 4,
+      "liquidity_score": 4,
+      "solvency_score": 4,
+      "efficiency_score": 3
+    },
+    "key_indicators": {
+      "revenue": "Between 250 and 1000 cr.",
+      "profit": "More than 5 cr.",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": false,
+      "epf_payment_delay": false
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2025-03-31",
+        "filing_date": "2025-08-14"
+      },
+      "mgt_7": {
+        "financial_year": "2025-03-31",
+        "filing_date": "2025-08-20"
+      }
+    }
+  }
+}

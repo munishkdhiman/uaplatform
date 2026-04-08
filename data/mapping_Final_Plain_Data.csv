@@ -1,0 +1,291 @@
+Section,Field,Status,Probe API Field(s),Probe API Section,Fallback / Secondary Source,Pipeline Method,Logic / Formula,
+1A: Identity Bar,CIN,Done,cin,company,In-house DB,Direct API call,Primary lookup key for all subsequent API calls,
+1A: Identity Bar,CMP (Current Market Price),Only Field Added,N/A,N/A,Unlistedzone / Planify scraper,In-house DB → Scraper fallback → PAS-3 proxy,"Priority 1: Latest in-house trade price
+Priority 2: Unlistedzone/Planify scrape
+Priority 3: Last securities_allotment premium as proxy",
+1A: Identity Bar,Company Logo,Only Field Added,N/A,N/A,"Clearbit Logo API, Google, Manual upload",API fallback → manual,"Display 40×40px logo in hero zone. Priority: (1) Manual upload, (2) Clearbit API by domain, (3) Gradient circle with initials fallback.",
+1A: Identity Bar,LEI Number (Legal Entity Identifier),Data Ready No Field,"lei.number, lei.status, lei.registration_date, lei.next_renewal_date",company [lei],GLEIF database,Direct API call,Display in Company Details expandable. Globally unique identifier. Show if available (not all companies have it). Format: 20-char alphanumeric.,
+1A: Identity Bar,Official Website,Done,website,company,Google Search API fallback,API call → fallback to Google Custom Search,If Probe website is null → Google search '{company_name} official site',
+1B: Business Summary,AI Audio Brief (1-min Podcast),Not Started,N/A,N/A,Claude API (script) + ElevenLabs (voice),AI pipeline,Generate 1-min company summary script from Probe data (description + key_indicators + ratios + financials). Convert to audio via ElevenLabs. Embed player in company summary card.,
+1B: Business Summary,Astro Insight Card (entertainment feature),Not Started,N/A,N/A,Claude API + astrology logic,AI pipeline,Generate astrological prediction based on incorporation_date (zodiac sign of company). Use Saturn/Jupiter transits for 2026. Purple-themed card in sidebar. FUN badge. Disclaimer: 'Entertainment only — not financial advice.' Link to AI chatbot for discussion.,
+1B: Business Summary,Business Description,Done,desc_thousand_char,description,Company website + AI summariser,API call → AI enrichment,Primary: desc_thousand_char; enrich with industry_segments for sector context; AI-generated summary from MCA filings as fallback,
+1B: Business Summary,Categorization (Sector > Sub-sector),Done,"classification, industry, segments, , main_activity_group_code, business_activity_code, percentage_of_turnover","company, industry_segments,,  principal_business_activities","Company website, Company website","Direct API call, Direct API call","3-level hierarchy: classification → industry → segments; NIC code mapping via principal_business_activities, 3-level hierarchy: classification → industry → segments; NIC code mapping via principal_business_activities",
+1B: Business Summary,Key Highlights (Pros/Cons),Done,"revenue, profit, employee_count, pending_cases, bureau_defaults, gst_filing_delay, epf_payment_delay,, overall_financial_score, growth_score, profitability_score, liquidity_score, solvency_score, efficiency_score","key_indicators, , probe_financial_score, ","MCA docs, Company website, MCA docs, Company website","API call → rule engine, API call → rule engine","Pros: positive probe_financial_score, growing revenue/profit, no bureau_defaults
+Cons: legal cases, gst/epf delays, bureau_defaults
+Auto-generate bullet highlights from flags, Pros: positive probe_financial_score, growing revenue/profit, no bureau_defaults
+Cons: legal cases, gst/epf delays, bureau_defaults
+Auto-generate bullet highlights from flags",
+1B: Business Summary,Management Team,Done,"name, pan, din, din_status, designation, date_of_appointment, date_of_cessation, , event_date, event","authorized_signatories, , association_history","Company website (photos/bio), LinkedIn, Company website (photos/bio),",API call → LinkedIn enrichment,"Build team cards from authorized_signatories; use director_network for cross-directorships; LinkedIn for photos/bio, Build team cards from authorized_signatories; use director_network for cross-directorships; LinkedIn for photos/bio",
+1C: Charts,MCAP/EBITDA Chart,Done,"operating_profit,, long_term_borrowings, short_term_borrowings,, cash_equivalents","financials [pnl], , financials [bs], company, nbfc_financials [bs / assets]","CMP from external source or Manually, CMP from external source or Manually, CMP from external source or Manually","API + CMP → calculation, API + CMP → calculation, API + CMP → calculation","EBITDA = operating_profit (or derive from pnl)
+MCAP = (CMP × total_shares) + total_debt − cash
+Only display when CMP is available, EBITDA = operating_profit (or derive from pnl)
+MCAP = (CMP × total_shares) + total_debt − cash
+Only display when CMP is available, EBITDA = operating_profit (or derive from pnl)
+MCAP = (CMP × total_shares) + total_debt − cash
+Only display when CMP is available",
+1C: Charts,OCF/PAT Quality Signal (Positive CF despite losses),Not Started,"cash_flows_from_used_in_operating_activities, profit_after_tax","financials [cash_flow], financials [pnl]",In-house calculation,API call → condition check,If OCF > 0 AND PAT < 0: GREEN info box 'Positive operating cash flow despite losses.' If OCF null: show 'Cash Flow Statement not filed' empty state.,
+1C: Charts,Operating Cash Flow /PAT Ratio Chart,Done,"cash_flows_from_used_in_operating_activities, , profit_after_tax","financials [cash_flow], , financials [pnl]","MCA AOC-4 / XBRL, MCA AOC-4 / XBRL","Direct API call → calculation, Direct API call → calculation","OCF/PAT = cash_flows_from_operating ÷ profit_after_tax
+Filter by nature='standalone' (toggle to consolidated)
+Show last 5 years, OCF/PAT = cash_flows_from_operating ÷ profit_after_tax
+Filter by nature='standalone' (toggle to consolidated)
+Show last 5 years",
+1C: Charts,Price Chart (Historical),Done,"overall_financial_score, growth_score, profitability_score, liquidity_score, solvency_score, efficiency_score",probe_financial_score,In-house scoring,Direct API call,"Display 6 horizontal progress bars (scale 1-10). Color: red 1-3, amber 4-6, green 7-10. Width = score/10 × 100%. PRO-gated expandable section in sidebar. If probe_financial_score is empty/null → show 'Not Scorable' with reason (zero revenue, NBFC, inactive, etc per Probe Score exceptions).",
+2B: Issue & Governance,Additional Auditors Details (>1)  Means ( Joint auditors are appointed),Done,"year , auditor_firm_name, firm_registration_number, ", financials [auditor_additional],MCA ADT-1 filing,Direct API call,Extract from latest financials[]; show firm name + registration number; flag auditor change YoY as governance signal,
+2B: Issue & Governance,Auditor Change History & Alert,Not Started,financials[].auditor.firm_registration_number (compare across years),financials [auditor],MCA ADT-1,API call → YoY comparison,Compare firm_registration_number across consecutive years. If changed: amber badge 'Auditor Changed' with from/to details. Show full auditor timeline.,
+2B: Issue & Governance,Auditor Name,Done,"auditor_name, membership_number, ","financials [auditor],",MCA ADT-1 filing,Direct API call,Extract from latest financials[]; show firm name + registration number; flag auditor change YoY as governance signal,
+2B: Issue & Governance,BIFR / CDR History (Insolvency & Restructuring),Not Started,"bifr_history[], cdr_history[]","bifr_history, cdr_history",NCLT records,Direct API call,If either array is non-empty: RED WARNING 'This company has a history of insolvency/debt restructuring.' Show event details. If empty: '✓ No insolvency history.' PRO-gated.,
+2B: Issue & Governance,Board Structure,Done,"name, din, din_status, designation, date_of_appointment, date_of_cessation, nationality, gender, age",authorized_signatories,"MCA DIR-12, DRHP",Direct API call,Group by designation: Chairman/MD/CEO/CFO/Independent/Nominee; show active (cessation=null) vs past; highlight independent director ratio,
+2B: Issue & Governance,BRLM Name,Done,N/A,N/A,"DRHP parsing, Chittorgarh scraper",PDF parser + scraper,Parse BRLM/lead manager from DRHP cover page; supplement with Chittorgarh; show only when DRHP filed,
+2B: Issue & Governance,Credit Ratings & Rationale,Not Started,"rating, rating_agency, date, outlook + credit_rating_rationale[] + unaccepted_rating","credit_ratings, credit_rating_rationale, unaccepted_rating",CRISIL/ICRA/CARE websites,Direct API call,"If ratings exist: show Agency, Rating, Date, Outlook. If unaccepted_rating exists: RED FLAG 'Company rejected a credit rating.' If empty: 'No credit rating on file.' PRO-gated.",
+2B: Issue & Governance,"IPO Details (Price Band, Lot Size)",Done,N/A,N/A,"DRHP PDF, Chittorgarh scraper",PDF parser + scraper,Price band/dates/lot size from DRHP or Chittorgarh; display only if IPO declared,
+2B: Issue & Governance,Legal Cases & Financial Disputes,Not Started,"legal_history[], legal_cases_of_financial_disputes[]","legal_history, legal_cases_of_financial_disputes","Court records, MCA",Direct API call,"If entries exist: show table with Court, Case Type, Amount, Status (Pending/Disposed), Filing Date. Public information only. If empty: show '✓ No legal cases found.' PRO-gated expandable in Governance tab.",
+2B: Issue & Governance,MSME Supplier Payment Delays,Not Started,msme_supplier_payment_delays[],msme_supplier_payment_delays,MSME portal,Direct API call,"If delays exist: show supplier count, total delayed amount, period. If empty: '✓ No MSME payment delays.' Add to Compliance Score calculation. PRO-gated in Governance tab.",
+2C: IPO Readiness Meter,Cap Structure Score,,"financial_year
+total_equity_shares
+total_preference_shares
+promoter
+public
+total, sum_of_charges, charge_id
+status
+amount
+holder_name, allotment_type
+allotment_date
+premium_amount_per_security 
+number_of_securities_allotted
+nominal_amount_per_security","shareholdings_summary, company, charge_sequence, securities_allotment",In-house scoring engine,API → scoring algorithm,Score = promoter holding stability YoY + preference share overhang check + charge coverage ratio (sum_of_charges vs net worth); flag open charges > threshold,
+2C: IPO Readiness Meter,Compliance Score,,"active_compliance ,efiling_status, gst_filing_delay
+epf_payment_delay, financial_year
+filing_date, struck_off_status
+restored_status","company, key_indicators, , filing_dates [aoc_4]
+filing_dates [mgt_7], struckOff248_details",In-house scoring engine,API → scoring algorithm,Score = active_compliance flag + timely AOC-4 & MGT-7 filings + no gst/epf delays + no struckoff risk; deduct for each failure,
+2C: IPO Readiness Meter,Financial Health Score,,"revenue_growth
+EBITDA Margin
+Net Margin
+return_on_equity
+debt_by_equity,
+interest_coverage_ratio, current_ratio",financials [ratios] ,In-house scoring engine,API → scoring algorithm,"Score = weighted avg of: revenue growth, PAT margins, D/E ratio, interest coverage
+",
+2C: IPO Readiness Meter,Governance Score,,"name
+designation
+din_status
+date_of_cessation, report_has_adverse_remarks, auditor ,footnotes, date
+agency
+bank
+amount
+defaulter_type
+, rating
+rating_agency","authorized_signatories, financials [auditor_comments], financials [auditor_comments / disclosures_auditor_report], defaulter_list, , credit_ratings",In-house scoring engine,API → scoring algorithm,"Score = % independent directors + clean auditor opinion + no defaulter_list + valid credit rating; penalise for modified audit opinions, Score = % independent directors + clean auditor opinion + no defaulter_list + valid credit rating; penalise for modified audit opinions, Score = % independent directors + clean auditor opinion + no defaulter_list + valid credit rating; penalise for modified audit opinions, Score = % independent directors + clean auditor opinion + no defaulter_list + valid credit rating; penalise for modified audit opinions, Score = % independent directors + clean auditor opinion + no defaulter_list + valid credit rating; penalise for modified audit opinions",
+2C: IPO Readiness Meter,"Probe Financial Health (6 sub-scores, expandable bars)",Not Started,"year
+nature
+filing_type
+filing_standard
+net_revenue
+total_cost_of_materials_consumed
+total_purchases_of_stock_in_trade
+total_changes_in_inventories_or_finished_goods
+total_employee_benefit_expense
+total_other_expenses
+total_operating_cost
+operating_profit
+other_income
+depreciation
+profit_before_interest_and_tax
+interest
+profit_before_tax
+income_tax
+profit_after_tax
+
+, managerial_remuneration
+payment_to_auditors
+","financials [pnl],
+
+
+
+
+
+
+
+
+
+financials [pnl / subTotals] , financials [pnl_key_schedule]","MCA AOC-4 / XBRL, DRHP, MCA AOC-4 / XBRL, DRHP","Direct API call, Direct API call","Filter by nature (standalone/consolidated toggle); sort by year desc; show last 5 years; all key P&L lines from pnl object, Filter by nature (standalone/consolidated toggle); sort by year desc; show last 5 years; all key P&L lines from pnl object",
+3A: Financials,Balance Sheet,Done,"year
+nature
+filing_type
+filing_standard
+
+, share_capital
+reserves_and_surplus
+total_equity
+long_term_borrowings
+total_non_current_liabilities
+short_term_borrowings
+trade_payables
+other_current_liabilities
+total_current_liabilities
+given_liabilities_total
+tangible_assets
+intangible_assets
+net_fixed_assets
+noncurrent_investments
+total_other_non_current_assets
+current_investments
+inventories
+trade_receivables
+cash_and_bank_balances
+total_current_assets
+given_assets_total  / Total Assets","financials, financials [bs / liabilities
+financials [bs / subTotals]","MCA AOC-4 / XBRL, DRHP, MCA AOC-4 / XBRL, DRHP","Direct API call, Direct API call","Same toggle; extract all BS line items from bs object; show fixed assets, current assets, equity, debt, Same toggle; extract all BS line items from bs object; show fixed assets, current assets, equity, debt",
+3A: Financials,Cash Flow Statement,Done,"year
+nature
+profit_before_tax
+adjustment_for_finance_cost_and_depreciation
+adjustment_for_current_and_non_current_assets
+adjustment_for_current_and_non_current_liabilities
+cash_flows_from_used_in_operating_activities
+cash_outflow_from_purchase_of_assets
+cash_inflow_from_sale_of_assets
+cash_flows_from_used_in_investing_activities
+cash_outflow_from_repayment_of_capital_and_borrowings
+cash_inflow_from_raisng_capital_and_borrowings
+interest_and_dividends_paid
+cash_flows_from_used_in_financing_activities
+incr_decr_in_cash_cash_equv
+cash_flow_statement_at_end_of_period",financials [cash_flow],"MCA AOC-4 / XBRL, DRHP",Direct API call,Operating/Investing/Financing cash flows from cash_flow object; same 5-year view and toggle,
+3A: Financials,"Financial Parameters (Employees, CSR, FC, Receivables)",Not Started,"year, nature, employee_benefit_expense, number_of_employees, prescribed_csr_expenditure, total_amount_csr_spent_for_financial_year, earning_fc, expenditure_fc, trade_receivable_exceeding_six_months, proposed_dividend, gross_fixed_assets",financial_parameters,MCA AOC-4,Direct API call,"Show as PRO expandable in Financials tab: Employee Count (trend chart), CSR Prescribed vs Spent, FC Earnings/Expenditure, Trade Receivables >6 months (aging risk flag), Proposed Dividend.",
+3A: Financials,Negative Reserves Alert Banner,Not Started,reserves_and_surplus,financials [bs / liabilities],In-house calculation,API call → condition check,If reserves_and_surplus < 0: display RED alert below Balance Sheet: 'Accumulated losses exceed paid-in capital — technically insolvent.',
+3A: Financials,Profit & Loss Statement,Done,total_preference_shares,shareholdings_summary,MCA MGT-7,Direct API call,Show separately from equity: 'Preference Shares: X Cr (₹Y Cr)' with amber warning: 'Senior claims — rank above equity in liquidation.' If 0: don't show.,
+3B: Related Party,Loans to/from Related Entities,Done,"financial_year
+name
+legal_name
+cin
+din
+relationship
+type_of_transaction
+amount
+, long_term_loans_and_advances
+short_term_loans_and_advances","related_party_transactions [company]
+related_party_transactions [individual]
+, financials [bs / assets]
+financials [bs / liabilities]","MCA AOC-4 / XBRL, DRHP",Direct API call → validation,Filter RPT for loan/advance/guarantee entries; cross-validate against BS loans; FLAG unsecured loans to directors,
+3B: Related Party,Purchase/Sales to Related Parties,Done,"financial_year
+name
+legal_name
+cin
+relationship
+type_of_transaction
+amount","related_party_transactions [company]
+related_party_transactions [llp]
+related_party_transactions [individual]
+related_party_transactions [others]","MCA AOC-4 / XBRL, DRHP",Direct API call → calculation,Parse RPT for sales/purchase; break down by counterparty type; FLAG if RPT > 10% of revenue,
+3B: Related Party,Remuneration vs Profits,Done,"year
+nature
+employee_benefit_expense
+number_of_employees
+transaction_related_parties_as_18
+
+, total_employee_benefit_expense
+profit_after_tax
+, managerial_remuneration","financial_parameters
+, financials [pnl], financials [pnl_key_schedule]","MCA AOC-4 / XBRL, DRHP, MCA AOC-4 / XBRL, DRHP, MCA AOC-4 / XBRL, DRHP","API call → calculation, API call → calculation, API call → calculation","Remuneration Ratio = employee_benefit_expense ÷ PAT
+Per-employee cost = employee_benefit_expense ÷ number_of_employees
+Chart trend over years, Remuneration Ratio = employee_benefit_expense ÷ PAT
+Per-employee cost = employee_benefit_expense ÷ number_of_employees
+Chart trend over years, Remuneration Ratio = employee_benefit_expense ÷ PAT
+Per-employee cost = employee_benefit_expense ÷ number_of_employees
+Chart trend over years",
+4A: Peer Comparison,Actual Value,,"revenue_growth
+ebitda_margin
+net_margin
+return_on_equity
+debt_by_equity
+inventory_holding_period
+debtor_days_outstanding
+trade_payable_days
+cash_conversion_cycle
+sales_by_net_fixed_assets
+median_revenue
+median_revenue_growth
+median_ebitda_margin
+median_net_margin
+median_return_on_equity
+median_debt_by_equity", peer_comparison [benchMarks],"DRHP peer list, In-house tagging",API call for each peer CIN,Use peer_comparison as primary unlisted peer list; supplement with DRHP-sourced peers; fetch same ratios for each,
+4A: Peer Comparison,Closest Peers by Revenue,,"cin
+legalName
+city
+revenue",peer_comparison [peers],"DRHP peer list, In-house tagging",API call for each peer CIN,Use peer_comparison as primary unlisted peer list; supplement with DRHP-sourced peers; fetch same ratios for each,
+4A: Peer Comparison,Listed Peer Industry Average,Not Started,N/A,N/A,"Money Control ,Screener.in, Tijori Finance, AI bot",API / scraper pipeline,Use industry_segments to identify sector; fetch median ratios of listed peers from Screener.in/Tijori; compute industry averages,
+4A: Peer Comparison,Ratios vs Industry Median (inline ▲/▼ comparison),Not Started,"median_revenue_growth, median_ebitda_margin, median_net_margin, median_return_on_equity, median_debt_by_equity, median_debtor_days_outstanding, median_cash_conversion_cycle",peer_comparison [benchMarks],In-house calculation,Direct API call,"For each ratio in sidebar: display Company Value | Industry Median | ▲ (green, better) or ▼ (red, worse). 'Better' logic: higher is better for ROE/margins/growth; lower is better for D/E/DSO/CCC. Data already in peer_comparison.benchMarks array.",
+4A: Peer Comparison,Target Company Ratios ,Done,"Revenue (Rs. Crore)  ,  Revenue Growth (%),EBITDA Margin (%),Net Margin (%),Return on Equity (%),Debt / Equity, Inventory / Sales (Days), Debtors / Sales (Days), Payables / Sales (Days), Cash Conversion Cycle (Days), Sales / Net Fixed Assets",Comparative Median Values of Peers,In-house ratio engine,API call → supplemental calculations,Will use the Peer comparision  that Prob  is giving to us ,
+4A: Peer Comparison,Unlisted Peer    Industry /  Segmnent  ,,"bizIndustry
+bizSegment
+refYear","peer_comparison, ","DRHP peer list, In-house tagging",API call for each peer CIN,Use peer_comparison as primary unlisted peer list; supplement with DRHP-sourced peers; fetch same ratios for each,
+5: SWOT Analysis,Company & Industry SWOT,Not Started,N/A,N/A,"DRHP risk factors, industry reports, AI generation",AI pipeline,Feed Probe data into AI: Strengths from financial health + market position; Weaknesses from audit qualifications + compliance; Opportunities from industry; Threats from legal + competition,
+6A: Cap Table,Category-wise Shareholding Breakdown,Done,"financial_year
+shareholders
+category
+indian_held_no_of_shares
+nri_held_no_of_shares
+foreign_held_other_than_nri_no_of_shares
+central_government_held_no_of_shares
+state_government_held_no_of_shares
+insurance_company_held_no_of_shares
+bank_held_no_of_shares
+mutual_funds_held_no_of_shares
+venture_capital_held_no_of_shares
+body_corporate_held_no_of_shares
+others_held_no_of_shares
+total_no_of_shares
+indian_held_percentage_of_share
+nri_held_percentage_of_share
+foreign_held_other_than_nri_percentage_of_shares
+central_government_held_percentage_of_shares
+state_government_held_percentage_of_shares
+insurance_company_held_percentage_of_shares
+bank_held_percentage_of_shares
+mutual_funds_held_percentage_of_shares
+venture_capital_held_percentage_of_shares
+body_corporate_held_percentage_of_shares
+others_held_percentage_of_shares
+total_percentage_of_shares","shareholdings
+","MCA MGT-7, PAS-3, DRHP",Direct API call,Promoter/public split pie chart from shareholdings_summary; category-wise breakdown table; promoter holding trend YoY,
+6A: Cap Table,Charges & Liens Detail (Open/Satisfied/Sequence),Not Started,"charge_id, status, date, amount, holder_name, property_type, property_particulars, rate_of_interest, terms_of_payment","open_charges, open_charges_latest_event, charge_sequence",MCA CHG-1 filings,Direct API call,"Show total exposure in red bold at top. Below: table of charges — Lender/Bank Name, Amount, Created Date, Status (Open/Satisfied). PRO-gated expandable in Cap Table tab with red badge showing total amount.",
+6A: Cap Table,Corporate Group Structure Tree,Not Started,"holding_entities, subsidiary_entities, associate_entities, joint_ventures","holding_entities, subsidiary_entities, associate_entities, joint_ventures",In-house DB (manual links),Direct API call,Build tree diagram: Holding Company ↑ → This Company ● → Subsidiaries ↓. Use left-border indentation. Each entity clickable to navigate to its UA page. Show relationship type (Holding/Subsidiary/Associate/JV). If all null → show 'No group structure on file.',
+6A: Cap Table,Director Network (Cross-Directorships),Not Started,"name, pan, din, network.companies[].name, network.companies[].designation, network.llps[].name",director_network,In-house DB,Direct API call,For each director: show all other companies/LLPs they are associated with + their role. Display as indented list with arrow prefix. PRO-gated. Moat feature — no consumer unlisted platform shows this.,
+6A: Cap Table,EPFO Establishments (Employee Footprint),Not Started,"establishments_registered_with_epfo[] (establishment_name, location, registration_number)",establishments_registered_with_epfo,EPFO portal,Direct API call,"Show establishment locations: Name, City/State, Registration Number. Cross-validate employee count claims. If empty: 'No EPFO records — employee footprint unverifiable.' PRO-gated.",
+6A: Cap Table,GST Registrations & Details,Not Started,"gst_details[] (gstin, state, status, registration_date)",gst_details,GST portal,Direct API call,"Show state-wise GST registrations: GSTIN, State, Status (Active/Cancelled), Registration Date. Cross-validate: company claiming pan-India ops with 1 GSTIN = flag. PRO-gated in Cap Table tab.",
+6A: Cap Table,Preference Shares Display,Not Started,"securities_allotment (allotment_date, premium_amount_per_security)",securities_allotment,Unlistedzone/Planify scraper,Scraper + API merge,Plot historical allotment prices from securities_allotment as funding round markers; overlay CMP from 3rd party scrape; Priority: latest unlisted trade > last funding round,
+6A: Cap Table,Shareholding Summary ,Done,"total_equity_shares
+total_preference_shares
+promoter
+public
+total",shareholdings_summary,"MCA MGT-7, PAS-3, DRHP",Direct API call,Promoter/public split pie chart from shareholdings_summary; category-wise breakdown table; promoter holding trend YoY,
+6B: Cap Table,Marquee Investor Name & Holding,Done,">5% holders: name, no_of_shares, shareholding_percentage + director_shareholdings","shareholdings_more_than_five_percent [company/individual/llp/others], director_shareholdings","DRHP, In-house investor classification DB",API call → manual classification,Pull >5% holders; classify as Individual/PE/VC/Family Office via in-house tagging; show entry round from securities_allotment vs CMP; unrealised gain/loss,
+6C: Cap Table,Fund Raised / Funding Rounds,Done,"allotment_type,
+ allotment_date,
+ total_amount_raised,
+ number_of_securities_allotted, 
+premium_amount_per_security",securities_allotment,"CMP from Unlistedzone/Planify  or  
+Last round price = latest allotment premium
+",API + CMP → calculation,"Last round price = latest allotment premium
+
+If CMP > last round → 'Premium of X%'
+If CMP < → 'Discount of X%'
+Show valuation at last round vs current",
+7A: News Feed,Interactive News Layout (Bull vs Bear),Not Started,N/A,N/A,"Google News API, NewsData.io, Bing News",API + sentiment model,Query by company name + CIN; classify Bullish/Bearish via sentiment analysis; Bull vs Bear toggle; show last 30 days,
+7B: News Feed,FAQs (Auto-generated),Not Started,N/A,N/A,"Google News, AI generation",AI pipeline,Auto-generate 5-7 FAQs from company description + recent news using AI; optimise for SEO,
+8A: MCA Docs,Charge Documents (CHG-1),Done,"charge_id, status, date, amount, holder_name, property_type, property_particulars, rate_of_interest, terms_of_payment","charge_sequence, open_charges, open_charges_latest_event",MCA portal,Direct API call,"List all charges with amount, lender, date, status; highlight open vs satisfied; sum total exposure",
+8A: MCA Docs,Financial Documents (AOC-4),Done,"financial_year, filing_date, filing_type, filing_standard","filing_dates [aoc_4], financials",MCA portal,Direct API call,List all AOC-4 filing dates; tag XBRL vs non-XBRL; link to MCA document download,
+8A: MCA Docs,Incorporation & Other Documents,Done,"cin, incorporation_date, legal_name, pan, filing_dates (mgt_7)","company, filing_dates [mgt_7]","MCA portal (INC, DIR-12, ADT-1, MGT-7)",Direct API call,"Categorise: Incorporation (MOA/AOA), Annual Returns (MGT-7), Director Changes (DIR-12), Auditor (ADT-1)",
+Data freshness indicator,Last Updated,Not Started,,,,,,
+DRHP Status,DRHP Status,Not Started,N/A,N/A,"SEBI, Chittorgarh, BSE/NSE scrapers",Scraper + manual,"New tab in company page. When DRHP not filed: empty state with notify CTA. When filed: show BRLM, Price Band, Lot Size, IPO Size, Open/Close Date, GMP, Subscription Status, Allotment Date, Listing Date.",
+Product and Services,List,,NA,NA,AOA/MOA file scrape/AI,,,
+Product and Services,Market Analysis,,NA,NA,Manual,,,
+X - AI Articles,SEO Articles,Feature,N/A,N/A,"Google Search, Company website, AI",AI pipeline,Curate/generate SEO articles around company + industry; update with major events,
+X - Decks ,Exclusive decks,Feature,N/A,N/A,"Google Search, Company website, 
+From merchant bankers and company 
+In house questionnaire, will be send half-yearly to companies automatically",,,
+X- 7A: News Feed,News Sentiment (Positive/Neutral/Negative),Feature,N/A,N/A,"Google News API, NewsData.io",API + sentiment model,Query by company name. Classify each article as Positive/Neutral/Negative via AI sentiment. Show count per sentiment + news items with colored left border. DO NOT use Bull/Bear labels — unlisted market compliance.,
+X Feature,AI Research Assistant (Company-Context Chat),Feature,N/A,N/A,Claude API + Probe data as context,AI pipeline,Fixed bottom chat bar on all company pages. Placeholder: 'Ask about [Company Name]...'. Suggested question chips when empty. Credits: 3 free then paid. Chat history per company.,
+X Feature,Express Interest Button + Modal,Feature,N/A,N/A,App DB,Product feature,Green success button in hero zone. Opens existing InterestExpressionModal. Captures buying interest with quantity and price range.,
+X Managment Q&A,Exclusive Management Questionnaire ,Feature,N/A,N/A,"Google Search, Company website, AI",,,
+1A: Identity Bar,Company Name,Done,Direct API call,Display directly as primary title,,,,

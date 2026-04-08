@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2023-02-18",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U27100TN2010PTC076620",
+      "legal_name": "HIGH STAR ALUMINIUM & STEEL PRIVATE LIMITED",
+      "efiling_status": "Strike Off",
+      "incorporation_date": "2010-07-16",
+      "paid_up_capital": 300000,
+      "sum_of_charges": 0,
+      "authorized_capital": 1000000,
+      "active_compliance": null,
+      "cirp_status": null,
+      "lei": {
+        "number": null,
+        "status": null,
+        "registration_date": null,
+        "last_updated_date": null,
+        "next_renewal_date": null
+      },
+      "registered_address": {
+        "full_address": "SECOND FLOOR,   193, VALLUVARKOTTAM HIGH ROAD, NUNGAMBAK, KAM,CHENNAI, Chennai, Tamil Nadu - 600034",
+        "address_line1": "SECOND FLOOR,   193, VALLUVARKOTTAM HIGH ROAD, NUNGAMBAK",
+        "address_line2": "KAM,",
+        "city": "CHENNAI",
+        "pincode": "600034",
+        "state": "Tamil Nadu"
+      },
+      "business_address": {
+        "address_line1": "193, Second Floor,",
+        "address_line2": "Valluvarkottam High Road, Nungambakkam",
+        "city": "Chennai",
+        "pincode": 600034,
+        "state": "Tamil Nadu"
+      },
+      "pan": null,
+      "website": null,
+      "classification": "Private Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": null,
+      "last_filing_date": null,
+      "email": "alexandermathew@vsnl.net"
+    },
+    "description": {
+      "desc_thousand_char": "High Star Aluminium & Steel Private Limited (HSASPL), as per its MoA, was incorporated with the object to carry on the business of manufacturing and trading of aluminum and steel panels, aluminum and steel products, aluminum and steel fabrication for building and fabrication, installation, claddings both exterior and interior, import and export of all kinds of aluminum and steel products and accessories. HSASPL was incorporated in 2010 and has its registered office located in Tamil Nadu."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "AUXPK3019L",
+        "din": "03106468",
+        "name": "SHAJI JOB KUZHIMANNIL",
+        "designation": "Director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Male",
+        "date_of_birth": "1964-05-30",
+        "age": 62,
+        "date_of_appointment": "2010-07-16",
+        "date_of_appointment_for_current_designation": "2010-07-16",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2010-07-16",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AFPPV9367K",
+        "din": "03106473",
+        "name": "SABU VARGHESE",
+        "designation": "Director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Male",
+        "date_of_birth": "1953-11-19",
+        "age": 73,
+        "date_of_appointment": "2010-07-16",
+        "date_of_appointment_for_current_designation": "2010-07-16",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2010-07-16",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "03106481",
+        "name": "JOHN NADUTHALAKALAYIL",
+        "designation": "Director",
+        "din_status": "Disqualified by RoC u/s 164(2)(a)",
+        "gender": "Male",
+        "date_of_birth": "1971-06-15",
+        "age": 55,
+        "date_of_appointment": "2010-07-16",
+        "date_of_appointment_for_current_designation": "2010-07-16",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2010-07-16",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "SHAJI JOB KUZHIMANNIL",
+        "pan": "AUXPK3019L",
+        "din": "03106468",
+        "network": {
+          "companies": [
+            {
+              "cin": "U27100TN2010PTC076620",
+              "legal_name": "HIGH STAR ALUMINIUM & STEEL PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2010-07-16",
+              "paid_up_capital": 300000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-07-16",
+              "date_of_appointment_for_current_designation": "2010-07-16",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "SABU VARGHESE",
+        "pan": "AFPPV9367K",
+        "din": "03106473",
+        "network": {
+          "companies": [
+            {
+              "cin": "U27100TN2010PTC076620",
+              "legal_name": "HIGH STAR ALUMINIUM & STEEL PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2010-07-16",
+              "paid_up_capital": 300000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-07-16",
+              "date_of_appointment_for_current_designation": "2010-07-16",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U70101TN1994PTC026657",
+              "legal_name": "CLUTTONS PROPERTIES PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "1994-01-28",
+              "paid_up_capital": 300000,
+              "sum_of_charges": 0,
+              "city": "MADRAS-600 034",
+              "active_compliance": "ACTIVE Non-Compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "1994-01-28",
+              "date_of_appointment_for_current_designation": "1994-01-28",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "JOHN NADUTHALAKALAYIL",
+        "pan": null,
+        "din": "03106481",
+        "network": {
+          "companies": [
+            {
+              "cin": "U27100TN2010PTC076620",
+              "legal_name": "HIGH STAR ALUMINIUM & STEEL PRIVATE LIMITED",
+              "company_status": "STRIKE OFF",
+              "incorporation_date": "2010-07-16",
+              "paid_up_capital": 300000,
+              "sum_of_charges": 0,
+              "city": "CHENNAI",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-07-16",
+              "date_of_appointment_for_current_designation": "2010-07-16",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "alexandermathew@vsnl.net",
+          "status": "Our attempt to reach this email was not successful"
+        }
+      ],
+      "phone": []
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [],
+    "nbfc_financials": [],
+    "financial_parameters": [],
+    "industry_segments": [
+      {
+        "industry": "Metals and Minerals",
+        "segments": [
+          "Steel"
+        ]
+      }
+    ],
+    "principal_business_activities": [],
+    "related_party_transactions": [],
+    "establishments_registered_with_epfo": [],
+    "shareholdings": [],
+    "shareholdings_more_than_five_percent": [],
+    "shareholdings_summary": [],
+    "director_shareholdings": [],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [],
+    "peer_comparison": [],
+    "gst_details": [],
+    "struckoff248_details": {
+      "struck_off_status": "Struck off by ROC under section 248(5)",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": [],
+    "key_indicators": {
+      "revenue": "-",
+      "profit": "-",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": null,
+      "epf_payment_delay": null
+    },
+    "filing_dates": {
+      "aoc_4": null,
+      "mgt_7": null
+    }
+  }
+}

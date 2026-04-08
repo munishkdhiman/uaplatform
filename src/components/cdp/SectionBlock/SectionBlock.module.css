@@ -1,0 +1,94 @@
+/* SectionBlock.module.css — Shared section wrapper matching Company Summary card */
+
+.section {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+  /* Offset anchor scroll below sticky nav (nav ~53px + 16px gap) */
+  scroll-margin-top: 72px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.titleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--color-slate);
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+.headerRight {
+  flex-shrink: 0;
+}
+
+.body {
+  padding: 24px 28px;
+}
+
+/* Accent top-border variants */
+.section.primary {
+  border-top: 3px solid var(--color-primary);
+}
+
+.section.secondary {
+  border-top: 3px solid var(--color-secondary);
+}
+
+.section.tertiary {
+  border-top: 3px solid var(--color-tertiary);
+}
+
+.section.success {
+  border-top: 3px solid var(--color-success);
+}
+
+/* Sub-section divider */
+.subSection {
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.subTitle {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-graphite);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subTitle::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border-subtle);
+}

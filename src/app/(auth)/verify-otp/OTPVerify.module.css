@@ -1,0 +1,124 @@
+.mailIcon { font-size: 2.5rem; text-align: center; }
+
+.otpRow {
+  display: flex;
+  gap: var(--space-3);
+  justify-content: center;
+  margin: var(--space-5) 0;
+}
+
+.digitBox {
+  width: 48px;
+  height: 56px;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  background: var(--color-bg-secondary);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  caret-color: var(--color-accent);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.digitBox:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-dim);
+  outline: none;
+}
+
+.digitBox.digitError { border-color: var(--color-danger); }
+.digitBox.digitSuccess { border-color: var(--color-success); color: var(--color-success); }
+
+/* Dev mode banner */
+.devOtpBanner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  background: rgba(245,158,11,0.1);
+  border: 1px solid rgba(245,158,11,0.3);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.devOtpLabel { font-size: 0.7rem; color: var(--color-warning); font-weight: 600; }
+.devOtpCode {
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  color: var(--color-gold);
+  letter-spacing: 0.2em;
+}
+
+/* Resend */
+.resendRow {
+  text-align: center;
+  margin-top: var(--space-4);
+  font-size: 0.8rem;
+}
+
+.resendBtn {
+  background: none;
+  border: none;
+  color: var(--color-accent-light);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.resendCountdown { color: var(--color-text-muted); }
+
+.noEmailNote {
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  margin-top: var(--space-3);
+  line-height: 1.5;
+}
+
+.noEmailNote a { color: var(--color-accent-light); }
+
+.disabledNote {
+  text-align: center;
+  font-size: 0.68rem;
+  color: var(--color-text-muted);
+  margin-top: var(--space-2);
+}
+
+/* Success state */
+.successState {
+  text-align: center;
+  padding: var(--space-6) 0;
+  animation: fadeIn 0.3s ease;
+}
+
+.successIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-success-dim);
+  border: 2px solid var(--color-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--color-success);
+  margin: 0 auto var(--space-4);
+  animation: scaleIn 0.3s ease;
+}
+
+.successTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-success);
+  margin-bottom: var(--space-2);
+}
+
+.successSub { font-size: 0.85rem; color: var(--color-text-muted); }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes scaleIn { from { transform: scale(0.5); } to { transform: scale(1); } }

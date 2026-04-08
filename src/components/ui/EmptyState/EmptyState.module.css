@@ -1,0 +1,13 @@
+.empty {
+  text-align: center;
+  padding: var(--space-10) var(--space-6);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--color-border);
+}
+.icon { font-size: 2rem; display: block; margin-bottom: var(--space-3); }
+.title { font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary); }
+.description { font-size: 0.8rem; color: var(--color-text-muted); margin-top: var(--space-1); }
+
+.success { border-color: rgba(34,197,94,0.25); background: var(--color-success-dim); }
+.success .title { color: var(--color-success); }
+.success .icon { filter: none; }

@@ -1,0 +1,263 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+/* ─── Hero ────────────────────────────────────────────────────── */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-10);
+  padding: var(--space-10) 0 var(--space-6);
+}
+
+.heroContent { max-width: 560px; }
+
+.heroTitle {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  color: var(--color-text-primary);
+}
+.heroAccent { color: var(--color-accent); }
+
+.heroSub {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  margin-top: var(--space-4);
+  max-width: 480px;
+}
+
+.heroCta {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.ctaPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-accent);
+  color: white !important;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all var(--transition-base);
+  border: none;
+  cursor: pointer;
+}
+.ctaPrimary:hover { background: var(--color-accent-dark); transform: translateY(-1px); box-shadow: var(--shadow-elevated); }
+
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-3) var(--space-5);
+  background: none;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary) !important;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all var(--transition-base);
+}
+.ctaSecondary:hover { border-color: var(--color-accent); color: var(--color-accent) !important; }
+
+.heroStats {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.statCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  min-width: 120px;
+  transition: all var(--transition-base);
+}
+.statCard:hover { box-shadow: var(--shadow-elevated); border-color: var(--color-border-accent); }
+
+.statValue {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  letter-spacing: -0.03em;
+}
+.statLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ─── Section ─────────────────────────────────────────────────── */
+.section { }
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-5);
+}
+
+.sectionTitle {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.viewAll {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-decoration: none !important;
+}
+.viewAll:hover { text-decoration: underline !important; }
+
+/* ─── Company Grid ────────────────────────────────────────────── */
+.companyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-4);
+}
+
+.companyCard {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none !important;
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+.companyCard:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-elevated);
+  transform: translateY(-2px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.cardAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--color-accent-dim);
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.cardInfo { min-width: 0; }
+
+.cardName {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: capitalize;
+}
+
+.cardSector {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.cardMeta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.cardMetaItem { display: flex; flex-direction: column; gap: 2px; }
+.cardMetaLabel { font-size: 0.68rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+.cardMetaValue { font-size: 0.85rem; color: var(--color-text-primary); font-weight: 600; }
+.statusActive { color: var(--color-success); }
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-3);
+}
+.cardCin { font-size: 0.68rem; color: var(--color-text-muted); font-family: var(--font-mono); }
+.cardArrow { font-size: 1rem; color: var(--color-accent); font-weight: 600; transition: transform var(--transition-base); }
+.companyCard:hover .cardArrow { transform: translateX(4px); }
+
+/* ─── Feature Grid ────────────────────────────────────────────── */
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.featureCard {
+  padding: var(--space-6);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+.featureCard:hover { border-color: var(--color-border-accent); box-shadow: var(--shadow-elevated); }
+
+.featureIcon { font-size: 1.5rem; margin-bottom: var(--space-3); }
+.featureTitle { font-size: 0.95rem; font-weight: 700; color: var(--color-text-primary); margin-bottom: var(--space-2); }
+.featureDesc { font-size: 0.82rem; color: var(--color-text-secondary); line-height: 1.6; }
+
+/* ─── CTA Banner ──────────────────────────────────────────────── */
+.ctaBanner {
+  text-align: center;
+  padding: var(--space-12) var(--space-8);
+  background: var(--color-accent-dim);
+  border: 1px solid var(--color-border-accent);
+  border-radius: var(--radius-xl);
+}
+.ctaBannerTitle { font-size: 1.6rem; font-weight: 800; color: var(--color-text-primary); letter-spacing: -0.02em; }
+.ctaBannerSub { font-size: 0.95rem; color: var(--color-text-secondary); margin: var(--space-3) 0 var(--space-6); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { flex-direction: column; text-align: center; }
+  .heroContent { max-width: 100%; }
+  .heroSub { max-width: 100%; }
+  .heroCta { justify-content: center; }
+  .heroStats { justify-content: center; }
+  .featureGrid { grid-template-columns: 1fr 1fr; }
+  .companyGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .heroTitle { font-size: 1.8rem; }
+  .featureGrid { grid-template-columns: 1fr; }
+  .heroStats { flex-direction: column; align-items: center; }
+}

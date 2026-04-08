@@ -1,0 +1,2610 @@
+{
+  "metadata": {
+    "api_version": "1.3",
+    "last_updated": "2025-06-11",
+    "identifier_changed": false
+  },
+  "data": {
+    "company": {
+      "cin": "U14290KL2013PTC035650",
+      "legal_name": "P G P SANDS & AGGREGATES PRIVATE LIMITED",
+      "efiling_status": "Active",
+      "incorporation_date": "2013-12-13",
+      "paid_up_capital": 400000,
+      "sum_of_charges": 0,
+      "authorized_capital": 2500000,
+      "active_compliance": "ACTIVE compliant",
+      "cirp_status": null,
+      "lei": {
+        "number": null,
+        "status": null,
+        "registration_date": null,
+        "last_updated_date": null,
+        "next_renewal_date": null
+      },
+      "registered_address": {
+        "full_address": "THEKKENEDUMPLACKAL   MALLAPPALLY WEST, MALLAPPALLY, Pathanamthitta, Kerala - 689585",
+        "address_line1": "THEKKENEDUMPLACKAL   MALLAPPALLY WEST",
+        "address_line2": null,
+        "city": "MALLAPPALLY",
+        "pincode": "689585",
+        "state": "Kerala"
+      },
+      "business_address": {
+        "address_line1": "Thekkenedumplackal,",
+        "address_line2": "Mallappally West",
+        "city": "Pathanamthitta",
+        "pincode": 689585,
+        "state": "Kerala"
+      },
+      "pan": "AAHCP7666F",
+      "website": null,
+      "classification": "Private Limited Indian Non-Government Company",
+      "status": "Unlisted",
+      "next_cin": null,
+      "last_agm_date": "2024-09-30",
+      "last_filing_date": "2024-03-31",
+      "email": "pgpsandsandaggregates@gmail.com"
+    },
+    "description": {
+      "desc_thousand_char": "P G P Sands & Aggregates Private Limited (PGPSA), as per its annual filings, is engaged in the business of manufacture, production, distribution and trading in boulder granite metal, metal dust and all other production, distribution and trading in boulder granite metal, metal dust and other products resulting and relating to crushing of boulder and granite, whether using electrical energy or manual energy or both, in all sizes, including metal sand, metal powder and slabs whether cut or uncut, of any size whatsoever and all related items. The company was incorporated in 2013 and has its registered office located in Kerala."
+    },
+    "name_history": [],
+    "authorized_signatories": [
+      {
+        "pan": "APAPJ1022J",
+        "din": "06515675",
+        "name": "CLEA JOSE",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Female",
+        "date_of_birth": "1988-01-15",
+        "age": 38,
+        "date_of_appointment": "2013-12-13",
+        "date_of_appointment_for_current_designation": "2013-12-13",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2013-12-13",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": "AFAPN5763Q",
+        "din": "01691518",
+        "name": "NAVEEN MATHEW PHILIP",
+        "designation": "Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1981-11-27",
+        "age": 45,
+        "date_of_appointment": "2013-12-13",
+        "date_of_appointment_for_current_designation": "2013-12-13",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2013-12-13",
+            "filing_date": null
+          }
+        ]
+      }
+    ],
+    "director_network": [
+      {
+        "name": "NAVEEN MATHEW PHILIP",
+        "pan": "AFAPN5763Q",
+        "din": "01691518",
+        "network": {
+          "companies": [
+            {
+              "cin": "U14292KL2007PTC021294",
+              "legal_name": "PEEGE AGGREGATES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-10-10",
+              "paid_up_capital": 7490300,
+              "sum_of_charges": 65565000,
+              "city": "PATHANAMTHITTA",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2007-10-10",
+              "date_of_appointment_for_current_designation": "2009-02-26",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2013PTC035650",
+              "legal_name": "P G P SANDS & AGGREGATES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-12-13",
+              "paid_up_capital": 400000,
+              "sum_of_charges": 0,
+              "city": "MALLAPPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-12-13",
+              "date_of_appointment_for_current_designation": "2013-12-13",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26931KL2014PTC037484",
+              "legal_name": "P G ROCK AND CONCRETE PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2014-11-12",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 63340000,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-11-12",
+              "date_of_appointment_for_current_designation": "2014-11-12",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U51900KL2015PTC038558",
+              "legal_name": "S2M BROTHERS IMPEX INDIA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2015-05-28",
+              "paid_up_capital": 5000000,
+              "sum_of_charges": 0,
+              "city": "KOTTAYAM",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-09-20",
+              "date_of_appointment_for_current_designation": "2016-09-20",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2016PTC046644",
+              "legal_name": "ST. ALOYSIUS GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-24",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-24",
+              "date_of_appointment_for_current_designation": "2016-08-24",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2016PTC046663",
+              "legal_name": "NATHAN GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-26",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-26",
+              "date_of_appointment_for_current_designation": "2016-08-26",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14100KL2019PTC057525",
+              "legal_name": "PEEGE GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-04-04",
+              "paid_up_capital": 1000000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY WEST PO",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2019-04-04",
+              "date_of_appointment_for_current_designation": "2019-04-04",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U08103KL2024PTC088250",
+              "legal_name": "SHARON ROCKS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2024-06-21",
+              "paid_up_capital": 1000000,
+              "sum_of_charges": 0,
+              "city": "Mallappally",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2024-06-21",
+              "date_of_appointment_for_current_designation": "2024-06-21",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U08103KL2024PTC088269",
+              "legal_name": "JOEL ROCK PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2024-06-22",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Mallappally",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2024-06-22",
+              "date_of_appointment_for_current_designation": "2024-06-22",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14294KL2012PTC032514",
+              "legal_name": "NPM GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2012-10-31",
+              "paid_up_capital": 400000,
+              "sum_of_charges": 63340000,
+              "city": "MALLAPPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2012-10-31",
+              "date_of_appointment_for_current_designation": "2025-03-31",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14292KL2016PTC046630",
+              "legal_name": "ST. IGNATHIOUS GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-23",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2016-08-23",
+              "date_of_appointment_for_current_designation": "2025-03-31",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14102KL2016PTC046678",
+              "legal_name": "CATHAL GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-29",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Managing Director",
+              "date_of_appointment": "2016-08-29",
+              "date_of_appointment_for_current_designation": "2025-03-31",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "CLEA JOSE",
+        "pan": "APAPJ1022J",
+        "din": "06515675",
+        "network": {
+          "companies": [
+            {
+              "cin": "U14292KL2007PTC021294",
+              "legal_name": "PEEGE AGGREGATES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2007-10-10",
+              "paid_up_capital": 7490300,
+              "sum_of_charges": 65565000,
+              "city": "PATHANAMTHITTA",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2022-12-08",
+              "date_of_appointment_for_current_designation": "2022-12-08",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14294KL2012PTC032514",
+              "legal_name": "NPM GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2012-10-31",
+              "paid_up_capital": 400000,
+              "sum_of_charges": 63340000,
+              "city": "MALLAPPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2022-12-08",
+              "date_of_appointment_for_current_designation": "2022-12-08",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2013PTC035650",
+              "legal_name": "P G P SANDS & AGGREGATES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2013-12-13",
+              "paid_up_capital": 400000,
+              "sum_of_charges": 0,
+              "city": "MALLAPPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2013-12-13",
+              "date_of_appointment_for_current_designation": "2013-12-13",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U26931KL2014PTC037484",
+              "legal_name": "P G ROCK AND CONCRETE PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2014-11-12",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 63340000,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2014-11-12",
+              "date_of_appointment_for_current_designation": "2014-11-12",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14292KL2016PTC046630",
+              "legal_name": "ST. IGNATHIOUS GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-23",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-23",
+              "date_of_appointment_for_current_designation": "2016-08-23",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2016PTC046644",
+              "legal_name": "ST. ALOYSIUS GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-24",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-24",
+              "date_of_appointment_for_current_designation": "2016-08-24",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14290KL2016PTC046663",
+              "legal_name": "NATHAN GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-26",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-26",
+              "date_of_appointment_for_current_designation": "2016-08-26",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14102KL2016PTC046678",
+              "legal_name": "CATHAL GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2016-08-29",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2016-08-29",
+              "date_of_appointment_for_current_designation": "2016-08-29",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U14100KL2019PTC057525",
+              "legal_name": "PEEGE GRANITES PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2019-04-04",
+              "paid_up_capital": 1000000,
+              "sum_of_charges": 0,
+              "city": "MALLAPALLY WEST PO",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Whole-time director",
+              "date_of_appointment": "2019-04-04",
+              "date_of_appointment_for_current_designation": "2019-04-04",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U08103KL2024PTC088250",
+              "legal_name": "SHARON ROCKS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2024-06-21",
+              "paid_up_capital": 1000000,
+              "sum_of_charges": 0,
+              "city": "Mallappally",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-06-21",
+              "date_of_appointment_for_current_designation": "2024-06-21",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U08103KL2024PTC088269",
+              "legal_name": "JOEL ROCK PRODUCTS PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2024-06-22",
+              "paid_up_capital": 100000,
+              "sum_of_charges": 0,
+              "city": "Mallappally",
+              "active_compliance": null,
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2024-06-22",
+              "date_of_appointment_for_current_designation": "2024-06-22",
+              "date_of_cessation": null
+            }
+          ],
+          "llps": []
+        }
+      }
+    ],
+    "contact_details": {
+      "email": [
+        {
+          "emailId": "pgpsandsandaggregates@gmail.com",
+          "status": null
+        }
+      ],
+      "phone": [
+        {
+          "phoneNumber": "9544292777",
+          "status": null
+        }
+      ]
+    },
+    "open_charges": [],
+    "open_charges_latest_event": [],
+    "charge_sequence": [],
+    "financials": [
+      {
+        "year": "2024-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2024-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -16.36,
+          "return_on_capital_employed": -0.41,
+          "debt_ratio": 0.46,
+          "debt_by_equity": 38.81,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 116140,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7650500
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -308942,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3534000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3920390,
+            "short_term_provisions": 105052,
+            "given_liabilities_total": 7650500
+          },
+          "subTotals": {
+            "total_equity": 91058,
+            "total_non_current_liabilities": 3534000,
+            "total_current_liabilities": 4025442,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 116140,
+            "capital_wip": 0,
+            "total_debt": 3534000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/2a25121cadd31a6533147f8db36f180bv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 14900,
+            "operating_profit": -14900,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -14900,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -14900,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -14900,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -14900,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -14900
+          },
+          "subTotals": {
+            "total_operating_cost": 14900
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/2a25121cadd31a6533147f8db36f180bv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 5900,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2023-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2024-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -20.29,
+          "return_on_capital_employed": -0.59,
+          "debt_ratio": 0.46,
+          "debt_by_equity": 33.35,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 116140,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7650500
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -294042,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3534000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911542,
+            "short_term_provisions": 99000,
+            "given_liabilities_total": 7650500
+          },
+          "subTotals": {
+            "total_equity": 105958,
+            "total_non_current_liabilities": 3534000,
+            "total_current_liabilities": 4010542,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 116140,
+            "capital_wip": 0,
+            "total_debt": 3534000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/2a25121cadd31a6533147f8db36f180bv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 21500,
+            "operating_profit": -21500,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -21500,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -21500,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -21500,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -21500,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -21500
+          },
+          "subTotals": {
+            "total_operating_cost": 21500
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/2a25121cadd31a6533147f8db36f180bv1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 5500,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2022-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2023-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -15.3,
+          "return_on_capital_employed": -0.53,
+          "debt_ratio": 0.46,
+          "debt_by_equity": 27.73,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 116140,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7650500
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -272540,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3534000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 77500,
+            "given_liabilities_total": 7650500
+          },
+          "subTotals": {
+            "total_equity": 127460,
+            "total_non_current_liabilities": 3534000,
+            "total_current_liabilities": 3989040,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 116140,
+            "capital_wip": 0,
+            "total_debt": 3534000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/8178db610fa657f452e5346fe6c8d3f0v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 19500,
+            "operating_profit": -19500,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -19500,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -19500,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -19500,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -19500,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -19500
+          },
+          "subTotals": {
+            "total_operating_cost": 19500
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/8178db610fa657f452e5346fe6c8d3f0v1.pdf",
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 5000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO, THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2021-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2022-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -13.27,
+          "return_on_capital_employed": -0.53,
+          "debt_ratio": 0.46,
+          "debt_by_equity": 24.05,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 116140,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7650500
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -253040,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 0,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3534000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 58000,
+            "given_liabilities_total": 7650500
+          },
+          "subTotals": {
+            "total_equity": 146960,
+            "total_non_current_liabilities": 3534000,
+            "total_current_liabilities": 3969540,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 116140,
+            "capital_wip": 0,
+            "total_debt": 3534000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 19500,
+            "operating_profit": -19500,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -19500,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -19500,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -19500,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -19500,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -19500
+          },
+          "subTotals": {
+            "total_operating_cost": 19500
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 5000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO, THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2020-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2021-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -19.61,
+          "return_on_capital_employed": -1.07,
+          "debt_ratio": 0.46,
+          "debt_by_equity": 17.37,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 127638,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7661998
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -233542,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3499000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 50000,
+            "given_liabilities_total": 7661998
+          },
+          "subTotals": {
+            "total_equity": 201458,
+            "total_non_current_liabilities": 3499000,
+            "total_current_liabilities": 3961540,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 127638,
+            "capital_wip": 0,
+            "total_debt": 3499000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 39500,
+            "operating_profit": -39500,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -39500,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -39500,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -39500,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -39500,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -39500
+          },
+          "subTotals": {
+            "total_operating_cost": 39500
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO, THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2019-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2020-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -8.3,
+          "return_on_capital_employed": -0.54,
+          "debt_ratio": 0.45,
+          "debt_by_equity": 14.44,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 127638,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7661998
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -194042,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3479500,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 30000,
+            "given_liabilities_total": 7661998
+          },
+          "subTotals": {
+            "total_equity": 240958,
+            "total_non_current_liabilities": 3479500,
+            "total_current_liabilities": 3941540,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 127638,
+            "capital_wip": 0,
+            "total_debt": 3479500,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 20000,
+            "operating_profit": -20000,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -20000,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -20000,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -20000,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -20000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -20000
+          },
+          "subTotals": {
+            "total_operating_cost": 20000
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR PO, THIRUVALLA KL IN 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2018-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2019-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -8.86,
+          "return_on_capital_employed": -0.62,
+          "debt_ratio": 0.45,
+          "debt_by_equity": 13.33,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.03,
+          "quick_ratio": 0.03,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 127638,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7661998
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -174042,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3479500,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 10000,
+            "given_liabilities_total": 7661998
+          },
+          "subTotals": {
+            "total_equity": 260958,
+            "total_non_current_liabilities": 3479500,
+            "total_current_liabilities": 3921540,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 127638,
+            "capital_wip": 0,
+            "total_debt": 3479500,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 23117,
+            "operating_profit": -23117,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -23117,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -23117,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -23117,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -23117,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -23117
+          },
+          "subTotals": {
+            "total_operating_cost": 23117
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR THIRUVALLA KL INDIA 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2017-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2018-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -8.14,
+          "return_on_capital_employed": -0.53,
+          "debt_ratio": 0.45,
+          "debt_by_equity": 12.25,
+          "interest_coverage_ratio": -6.42,
+          "current_ratio": 0.04,
+          "quick_ratio": 0.04,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7534360,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 150755,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 7685115
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -150925,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3479500,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 3911540,
+            "short_term_provisions": 10000,
+            "given_liabilities_total": 7685115
+          },
+          "subTotals": {
+            "total_equity": 284075,
+            "total_non_current_liabilities": 3479500,
+            "total_current_liabilities": 3921540,
+            "net_fixed_assets": 7534360,
+            "total_current_assets": 150755,
+            "capital_wip": 0,
+            "total_debt": 3479500,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 7534360,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 20000,
+            "operating_profit": -20000,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -20000,
+            "interest": 3117,
+            "profit_before_tax_and_exceptional_items_before_tax": -23117,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -23117,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -23117,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -23117
+          },
+          "subTotals": {
+            "total_operating_cost": 20000
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR THIRUVALLA KL INDIA 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2016-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2017-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -3.95,
+          "return_on_capital_employed": -0.34,
+          "debt_ratio": 0.5,
+          "debt_by_equity": 10.68,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0,
+          "quick_ratio": 0,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 6544310,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 3872,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 6548182
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -127808,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 3279500,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 2921490,
+            "short_term_provisions": 40000,
+            "given_liabilities_total": 6548182
+          },
+          "subTotals": {
+            "total_equity": 307192,
+            "total_non_current_liabilities": 3279500,
+            "total_current_liabilities": 2961490,
+            "net_fixed_assets": 6544310,
+            "total_current_assets": 3872,
+            "capital_wip": 0,
+            "total_debt": 3279500,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 6544310,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 12137,
+            "operating_profit": -12137,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -12137,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -12137,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -12137,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -12137,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -12137
+          },
+          "subTotals": {
+            "total_operating_cost": 12137
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "CHARTERED ACCOUNTANTS CHUMATHRA ROAD, MUTHOOR THIRUVALLA KL INDIA 689107"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2015-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2016-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": -6.62,
+          "return_on_capital_employed": -1.53,
+          "debt_ratio": 0.29,
+          "debt_by_equity": 3.33,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0,
+          "quick_ratio": 0,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 3602740,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 0,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 6009,
+            "short_term_loans_and_advances": 0,
+            "other_current_assets": 0,
+            "given_assets_total": 3608749
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": -115671,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 1063000,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 2196420,
+            "short_term_provisions": 30000,
+            "given_liabilities_total": 3608749
+          },
+          "subTotals": {
+            "total_equity": 319329,
+            "total_non_current_liabilities": 1063000,
+            "total_current_liabilities": 2226420,
+            "net_fixed_assets": 3602740,
+            "total_current_assets": 6009,
+            "capital_wip": 0,
+            "total_debt": 1063000,
+            "total_other_non_current_assets": 0
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": 3602740,
+            "trade_receivable_exceeding_six_months": 0
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 21146,
+            "operating_profit": -21146,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": -21146,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": -21146,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": -21146,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": -21146,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": -21146
+          },
+          "subTotals": {
+            "total_operating_cost": 21146
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 10000,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": {
+          "auditor_name": "VENKITACHALAM M S",
+          "auditor_firm_name": "ABRAHAM & KURIAN",
+          "pan": "AAGFA4515J",
+          "membership_number": "201186",
+          "firm_registration_number": "006800S",
+          "address": "FIRST FLOOR, AMBRAYIL BUILDINGS, T K ROAD THIRUVALLA KL INDIA 689101"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
+        "year": "2014-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2015-03-31",
+        "filing_type": "E_FORM",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": null,
+          "gross_profit_margin": null,
+          "net_margin": null,
+          "ebitda_margin": null,
+          "return_on_equity": 0,
+          "return_on_capital_employed": 0,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": null,
+          "current_ratio": 0.08,
+          "quick_ratio": 0.08,
+          "inventory_by_sales_days": null,
+          "debtors_by_sales_days": null,
+          "payables_by_sales_days": null,
+          "cash_conversion_cycle": null,
+          "sales_by_net_fixed_assets": 0
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 349720,
+            "producing_properties": null,
+            "intangible_assets": 0,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 0,
+            "intangible_assets_under_development": 0,
+            "noncurrent_investments": 0,
+            "deferred_tax_assets_net": 0,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 0,
+            "other_noncurrent_assets": 94525,
+            "current_investments": 0,
+            "inventories": 0,
+            "trade_receivables": 0,
+            "cash_and_bank_balances": 0,
+            "short_term_loans_and_advances": 755,
+            "other_current_assets": 0,
+            "given_assets_total": 445000
+          },
+          "liabilities": {
+            "share_capital": 400000,
+            "reserves_and_surplus": 0,
+            "money_received_against_share_warrants": 0,
+            "share_application_money_pending_allotment": 35000,
+            "deferred_government_grants": null,
+            "minority_interest": null,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 0,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 0,
+            "long_term_provisions": 0,
+            "short_term_borrowings": 0,
+            "trade_payables": 0,
+            "other_current_liabilities": 0,
+            "short_term_provisions": 10000,
+            "given_liabilities_total": 445000
+          },
+          "subTotals": {
+            "total_equity": 435000,
+            "total_non_current_liabilities": 0,
+            "total_current_liabilities": 10000,
+            "net_fixed_assets": 349720,
+            "total_current_assets": 755,
+            "capital_wip": 0,
+            "total_debt": 0,
+            "total_other_non_current_assets": 94525
+          },
+          "metadata": {
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
+          },
+          "notes": {
+            "gross_fixed_assets": null,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 0,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 0,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 0,
+            "total_other_expenses": 0,
+            "operating_profit": 0,
+            "other_income": 0,
+            "depreciation": 0,
+            "profit_before_interest_and_tax": 0,
+            "interest": 0,
+            "profit_before_tax_and_exceptional_items_before_tax": 0,
+            "exceptional_items_before_tax": 0,
+            "profit_before_tax": 0,
+            "income_tax": 0,
+            "profit_for_period_from_continuing_operations": 0,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 0
+          },
+          "subTotals": {
+            "total_operating_cost": 0
+          },
+          "revenue_breakup": {
+            "sale_of_goods_manufactured_domestic": 0,
+            "sale_of_goods_traded_domestic": 0,
+            "sale_or_supply_of_services_domestic": 0,
+            "sale_of_goods_manufactured_export": 0,
+            "sale_of_goods_traded_export": 0,
+            "sale_or_supply_of_services_export": 0
+          },
+          "depreciation_breakup": {
+            "depreciation_and_amortization": 0
+          },
+          "metadata": {
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
+          }
+        },
+        "cash_flow": null,
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 0,
+          "insurance_expenses": 0,
+          "power_and_fuel": 0
+        },
+        "auditor": null,
+        "auditor_comments": null,
+        "auditor_additional": null
+      }
+    ],
+    "nbfc_financials": [],
+    "financial_parameters": [
+      {
+        "year": "2024",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2023",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2022",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2021",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 0,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2020",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2019",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2018",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2017",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 7534360,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2016",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 6544310,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2015",
+        "nature": "STANDALONE",
+        "earning_fc": 0,
+        "expenditure_fc": 0,
+        "transaction_related_parties_as_18": 0,
+        "employee_benefit_expense": 0,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": 0,
+        "gross_fixed_assets": 3602740,
+        "trade_receivable_exceeding_six_months": 0,
+        "proposed_dividend": "No"
+      },
+      {
+        "year": "2014",
+        "nature": "STANDALONE",
+        "earning_fc": null,
+        "expenditure_fc": null,
+        "transaction_related_parties_as_18": null,
+        "employee_benefit_expense": null,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": null,
+        "total_amount_csr_spent_for_financial_year": null,
+        "gross_fixed_assets": null,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "No"
+      }
+    ],
+    "industry_segments": [
+      {
+        "industry": "Manufacturing",
+        "segments": [
+          "Construction Materials"
+        ]
+      }
+    ],
+    "principal_business_activities": [],
+    "related_party_transactions": [
+      {
+        "financial_year": "2024-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2023-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2022-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2021-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2020-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2019-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2018-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2017-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2016-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      },
+      {
+        "financial_year": "2015-03-31",
+        "company": [],
+        "llp": [],
+        "individual": [],
+        "others": []
+      }
+    ],
+    "establishments_registered_with_epfo": [],
+    "shareholdings": [
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 4000,
+        "indian_held_percentage_of_shares": 100,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 4000,
+        "total_percentage_of_shares": 100
+      },
+      {
+        "shareholders": "promoter",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": null,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": null,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": null,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": null,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": null,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": null,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": null,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": null,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": null,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "equity",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": 0,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": 0,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": 0,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": 0,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": 0,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      },
+      {
+        "shareholders": "public",
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "category": "preference",
+        "indian_held_no_of_shares": 0,
+        "indian_held_percentage_of_shares": 0,
+        "nri_held_no_of_shares": 0,
+        "nri_held_percentage_of_shares": 0,
+        "foreign_held_other_than_nri_no_of_shares": 0,
+        "foreign_held_other_than_nri_percentage_of_shares": 0,
+        "central_government_held_no_of_shares": 0,
+        "central_government_held_percentage_of_shares": 0,
+        "state_government_held_no_of_shares": 0,
+        "state_government_held_percentage_of_shares": 0,
+        "government_company_held_no_shares": 0,
+        "government_company_held_percentage_of_shares": 0,
+        "insurance_company_held_no_of_shares": 0,
+        "insurance_company_held_percentage_of_shares": 0,
+        "bank_held_no_of_shares": 0,
+        "bank_held_percentage_of_shares": 0,
+        "financial_institutions_held_no_of_shares": 0,
+        "financial_institutions_held_percentage_of_shares": 0,
+        "financial_institutions_investors_held_no_of_shares": 0,
+        "financial_institutions_investors_held_percentage_of_shares": null,
+        "mutual_funds_held_no_of_shares": 0,
+        "mutual_funds_held_percentage_of_shares": null,
+        "venture_capital_held_no_of_shares": 0,
+        "venture_capital_held_percentage_of_shares": null,
+        "body_corporate_held_no_of_shares": 0,
+        "body_corporate_held_percentage_of_shares": null,
+        "others_held_no_of_shares": 0,
+        "others_held_percentage_of_shares": null,
+        "total_no_of_shares": 0,
+        "total_percentage_of_shares": 0
+      }
+    ],
+    "shareholdings_more_than_five_percent": [
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "CLEA JOSE",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          },
+          {
+            "name": "NAVEEN MATHEW PHILIP",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          }
+        ],
+        "others": [],
+        "financial_year": "2024-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "CLEA JOSE",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          },
+          {
+            "name": "NAVEEN MATHEW",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          }
+        ],
+        "others": [],
+        "financial_year": "2023-03-31"
+      },
+      {
+        "company": [],
+        "llp": [],
+        "individual": [
+          {
+            "name": "CLEA JOSE",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          },
+          {
+            "name": "NAVEEN MATHEW",
+            "shareholding_percentage": 50,
+            "no_of_shares": 2000
+          }
+        ],
+        "others": [],
+        "financial_year": "2022-03-31"
+      }
+    ],
+    "shareholdings_summary": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "total_equity_shares": 4000,
+        "total_preference_shares": 0,
+        "promoter": 2,
+        "public": null,
+        "total": 2,
+        "metadata": {
+          "doc_id": "804/U14290KL2013PTC035650/mca/AnnualReturnsEform/f032d875a0886106ec27032f66876b3bv1.pdf",
+          "xml_to_pdf_converted_doc_id": null
+        }
+      }
+    ],
+    "director_shareholdings": [
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "01691518",
+        "full_name": "NAVEEN MATHEW PHILIP",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 2000,
+        "percentage_holding": 50
+      },
+      {
+        "year": "2024",
+        "financial_year": "2024-03-31",
+        "din_pan": "06515675",
+        "full_name": "CLEA JOSE",
+        "designation": "Director",
+        "date_of_cessation": null,
+        "no_of_shares": 2000,
+        "percentage_holding": 50
+      }
+    ],
+    "bifr_history": [],
+    "cdr_history": [],
+    "defaulter_list": [],
+    "legal_history": [],
+    "credit_ratings": [],
+    "credit_rating_rationale": [],
+    "unaccepted_rating": null,
+    "holding_entities": null,
+    "subsidiary_entities": null,
+    "associate_entities": null,
+    "joint_ventures": null,
+    "securities_allotment": [],
+    "peer_comparison": [],
+    "gst_details": [],
+    "struckoff248_details": {
+      "struck_off_status": "As per our records, this corporate name was never removed under section 248(5) by ROC",
+      "restored_status": null
+    },
+    "msme_supplier_payment_delays": [],
+    "legal_cases_of_financial_disputes": [],
+    "probe_financial_score": [],
+    "key_indicators": {
+      "revenue": "Less than 5 cr.",
+      "profit": "Loss Making",
+      "employee_count": "Upto 100",
+      "pending_cases_filed_against_this_corporate": false,
+      "bureau_defaults": false,
+      "gst_filing_delay": null,
+      "epf_payment_delay": null
+    },
+    "filing_dates": {
+      "aoc_4": {
+        "financial_year": "2024-03-31",
+        "filing_date": "2024-11-07"
+      },
+      "mgt_7": {
+        "financial_year": "2024-03-31",
+        "filing_date": "2024-11-25"
+      }
+    }
+  }
+}
