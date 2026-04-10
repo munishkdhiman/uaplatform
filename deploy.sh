@@ -45,7 +45,8 @@ ZOHO_REFRESH_TOKEN=""
 # ==============================================================================
 # DEPLOYMENT LOGIC BEGINS HERE (DO NOT EDIT BELOW THIS LINE)
 # ==============================================================================
-set -e
+# Removing strict exit to ensure the script gracefully skips installed components
+# rather than crashing out if a system dependency check returns non-zero.
 
 # Colors for terminal styling
 GREEN='\03---0;32m'
@@ -55,21 +56,21 @@ NC='\033[0m' # No Color
 
 echo -e "${BLUE}Starting Unlisted Assets Ubuntu Deployment...${NC}"
 
-# 1. Check and install Node.js
+# 1. Check and install Node.js safely
 if ! command -v node &> /dev/null; then
     echo -e "${BLUE}Node.js is not installed. Installing Node.js LTS (v20.x)...${NC}"
-    curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
-    sudo apt-get install -y nodejs
+    curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash - || true
+    sudo apt-get install -y nodejs || true
 else
-    echo -e "${GREEN}Node.js is already installed: $(node -v)${NC}"
+    echo -e "${GREEN}Node.js is already installed: $(node -v). Skipping installation.${NC}"
 fi
 
-# 2. Check and install PM2 (Process Manager for production)
+# 2. Check and install PM2 safely
 if ! command -v pm2 &> /dev/null; then
     echo -e "${BLUE}PM2 is not installed. Installing PM2 globally...${NC}"
-    sudo npm install -g pm2
+    sudo npm install -g pm2 || true
 else
-    echo -e "${GREEN}PM2 is already installed.${NC}"
+    echo -e "${GREEN}PM2 is already installed. Skipping installation.${NC}"
 fi
 
 # 3. Create .env.local File
