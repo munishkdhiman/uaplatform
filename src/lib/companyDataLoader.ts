@@ -145,6 +145,118 @@ export function getCompanyByCin(cin: string): ProbeData | null {
 // Re-export the alias for backward compat
 export const getCompanyByCinFromFS = getCompanyByCin;
 
+// ─── Discover Page Data Helpers ──────────────────────────────────────────────
+
+export interface NewsItem {
+  cin: string;
+  companyName: string;
+  title: string;
+  link: string;
+  publishedAt: string;
+  sentiment: string;
+}
+
+/** Returns the latest N news items across all companies that have ai_news set. */
+export function getLatestNews(limit = 6): NewsItem[] {
+  const registry = loadCompanyRegistry();
+  const items: NewsItem[] = [];
+  for (const root of registry) {
+    const d = root?.data;
+    if (!d?.company?.cin) continue;
+    const override = loadOverride(d.company.cin);
+    const news: { title: string; link: string; publishedAt: string; sentiment: string }[] =
+      (override as any).ai_news ?? d.ai_news ?? [];
+    for (const n of news) {
+      items.push({ cin: d.company.cin, companyName: d.company.legal_name, ...n });
+    }
+  }
+  return items
+    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .slice(0, limit);
+}
+
+export interface IPOPipelineItem {
+  cin: string;
+  name: string;
+  sector: string | null;
+  ipoStatus: string;
+  filingDate: string | null;
+  ipoReadinessScore: number;
+  sebiUrl: string | null;
+}
+
+/** Returns companies with a non-trivial IPO status from ai_ipo overrides. */
+export function getIPOPipeline(limit = 6): IPOPipelineItem[] {
+  const registry = loadCompanyRegistry();
+  const items: IPOPipelineItem[] = [];
+  const noFilingStatuses = ['No DRHP', 'Not Filed', 'Unknown', ''];
+  for (const root of registry) {
+    const d = root?.data;
+    if (!d?.company?.cin) continue;
+    const override = loadOverride(d.company.cin);
+    const ipo = (override as any).ai_ipo ?? null;
+    if (!ipo || noFilingStatuses.includes(ipo.ipoStatus ?? '')) continue;
+    items.push({
+      cin: d.company.cin,
+      name: d.company.legal_name,
+      sector: d.company.classification,
+      ipoStatus: ipo.ipoStatus ?? 'Filed',
+      filingDate: ipo.filingDate ?? null,
+      ipoReadinessScore: ipo.ipoReadinessScore ?? 0,
+      sebiUrl: ipo.sebiUrl ?? null,
+    });
+  }
+  return items.slice(0, limit);
+}
+
+export type OwnershipClass = 'promoter-heavy' | 'balanced' | 'widely-held' | 'unknown';
+
+export interface OwnershipRow {
+  cin: string;
+  name: string;
+  sector: string | null;
+  ownershipClass: OwnershipClass;
+  promoterPct: number | null;
+}
+
+/** Derives promoter % from shareholdings cap table and classifies ownership. */
+export function getOwnershipData(): OwnershipRow[] {
+  const registry = loadCompanyRegistry();
+  return registry
+    .filter((r) => r?.data?.company?.cin)
+    .map((root) => {
+      const d = root.data;
+      const cin = d.company.cin;
+      const name = d.company.legal_name;
+      const sector = d.company.classification;
+
+      // Get latest year of shareholdings
+      const sh = d.shareholdings ?? [];
+      if (!sh.length) return { cin, name, sector, ownershipClass: 'unknown' as OwnershipClass, promoterPct: null };
+
+      const years = [...new Set(sh.map((s) => s.financial_year))].sort().reverse();
+      const latestYear = years[0];
+      const latestSh = sh.filter((s) => s.financial_year === latestYear);
+
+      // Sum promoter %
+      const promoterRows = latestSh.filter((s) =>
+        s.shareholders?.toLowerCase().includes('promoter')
+      );
+      const promoterPct = promoterRows.reduce(
+        (sum, s) => sum + (s.total_percentage_of_shares ?? 0),
+        0
+      );
+
+      let ownershipClass: OwnershipClass = 'unknown';
+      if (promoterPct > 75) ownershipClass = 'promoter-heavy';
+      else if (promoterPct >= 25) ownershipClass = 'balanced';
+      else if (promoterPct > 0) ownershipClass = 'widely-held';
+
+      return { cin, name, sector, ownershipClass, promoterPct: promoterPct || null };
+    });
+}
+
+
 // ─── Formatting helpers (duplicated from probeMapper to avoid circular deps) ─
 
 function fmtIndianNumber(value: number | null | undefined): string {

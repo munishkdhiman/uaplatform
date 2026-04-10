@@ -10,13 +10,13 @@ if (!process.env.GEMINI_API_KEY) {
 
 export const genai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY ?? 'missing' });
 
-/** Flash-lite: ultra-low latency — ideal for chatbot */
-export const CHAT_MODEL = 'gemini-2.0-flash-lite';
+/** Flash-lite: low latency — chatbot (using 2.5-flash as 2.0-flash-lite deprecated) */
+export const CHAT_MODEL = 'gemini-2.5-flash';
 
-/** Flash: balanced quality + speed — for summaries, podcast, astro */
-export const SMART_MODEL = 'gemini-2.0-flash';
+/** Flash: balanced quality + speed — summaries, astro, indicators */
+export const SMART_MODEL = 'gemini-2.5-flash';
 
-/** 2.5 Flash: high-quality analysis — for admin batch summary generation (paid tier) */
+/** 2.5 Flash: high-quality — SWOT, descriptions, batch enrichment */
 export const DEEP_MODEL = 'gemini-2.5-flash';
 
 /** Common safety config: allow financial discussions */

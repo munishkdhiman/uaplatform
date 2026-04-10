@@ -8,6 +8,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/auth';
 import { genai, CHAT_MODEL } from '@/lib/gemini';
+import { getCompanyByCin } from '@/lib/companyDataLoader';
 
 export interface ChatMessage {
   role: 'user' | 'model';
@@ -35,15 +36,50 @@ Your role:
 - Help users understand MCA filings, compliance status, and regulatory matters
 - Provide context on sectors — automotive, entertainment, infrastructure, etc.
 
-Rules:
+CRITICAL RULES:
+- If a "Currently viewing company" context block is provided below, YOU MUST ONLY ANSWER questions related to that specific company.
+- If the user asks about a different company, generic finance questions unrelated to the provided company, or casual chit-chat, YOU MUST REFUSE politely and state: "I am currently focused on analyzing [Company Name]. Please return to the global search or clear the context if you wish to ask about something else."
 - Always use ₹ for Indian Rupees, say "crore" or "lakh" (not Cr/L)
 - Be concise: 2-4 sentences for simple questions, structured for complex ones
 - This is educational, not investment advice — mention this when giving opinions
-- If asked about a specific company in context, use the data provided
 - Today's date: ${new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'long', year: 'numeric' })}`;
 
-function buildContextBlock(context?: CompanyContext): string {
+function buildContextBlock(context?: CompanyContext, probeData?: any): string {
+  if (!context?.cin && !probeData) return '';
+  
+  if (probeData) {
+    const c = probeData.company;
+    const f = probeData.financials?.[0]; // Latest year
+    
+    let block = `
+Currently viewing company (CDP Page Active):
+- Name: ${c.legal_name} (CIN: ${c.cin})
+- Sector: ${c.classification ?? 'Private Company'}
+- Paid-up Capital: ${c.paid_up_capital ? `₹${(c.paid_up_capital / 1_00_00_000).toFixed(2)} Cr` : 'N/A'}
+- Incorporated: ${c.incorporation_date ?? 'N/A'}
+- Location: ${[c.registered_address?.city, c.registered_address?.state].filter(Boolean).join(', ') || 'India'}
+- Latest Revenue: ${f?.total_revenue ? `₹${(f.total_revenue / 1_00_00_000).toFixed(2)} Cr` : 'Not disclosed'}
+- Latest PAT: ${f?.profit_after_tax ? `₹${(f.profit_after_tax / 1_00_00_000).toFixed(2)} Cr` : 'Not disclosed'}
+`;
+
+    if (probeData.ai_swot) {
+      block += `- Known Strengths: ${probeData.ai_swot.strengths?.join(', ')}\n`;
+      block += `- Known Risks: ${probeData.ai_swot.weaknesses?.join(', ')}\n`;
+    }
+    
+    if (probeData.ai_ipo?.ipoStatus && probeData.ai_ipo.ipoStatus !== 'No DRHP') {
+      block += `- IPO Status: ${probeData.ai_ipo.ipoStatus}. ${probeData.ai_ipo.statusContext ?? ''}\n`;
+    }
+
+    if (probeData.description?.desc_thousand_char) {
+      block += `- About: ${probeData.description.desc_thousand_char.slice(0, 500)}\n`;
+    }
+    
+    return block;
+  }
+
   if (!context?.legalName) return '';
+  
   return `
 Currently viewing company:
 - Name: ${context.legalName} (CIN: ${context.cin ?? 'N/A'})
@@ -79,7 +115,10 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const systemWithContext = SYSTEM_PROMPT + buildContextBlock(context);
+    // Fetch full data if CIN is passed to strictly adhere to CDP context
+    const fullProbeData = context?.cin ? getCompanyByCin(context.cin) : null;
+    
+    const systemWithContext = SYSTEM_PROMPT + buildContextBlock(context, fullProbeData);
 
     // Build Gemini conversation history
     const history = messages.slice(0, -1).map((m) => ({

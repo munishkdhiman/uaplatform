@@ -1627,7 +1627,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -3041,7 +3041,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -5911,7 +5911,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -7414,7 +7414,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -8569,7 +8569,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -8654,7 +8654,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -8833,7 +8833,7 @@
               "legal_name": "ICICI BANK LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "1994-01-05",
-              "paid_up_capital": 14316268530,
+              "paid_up_capital": 14317252330,
               "sum_of_charges": 12354000000,
               "city": "Vadodara",
               "active_compliance": "ACTIVE compliant",
@@ -35593,12 +35593,12 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Ajay Sarkar, Ajay Sarkar  Advocate:  - Sharmistha Poddar",
+        "petitioner": "Ajay Sarkar",
         "respondent": "TATA STEEL LIMITED",
         "court": "City Civil Court, Calcutta",
-        "date": "2024-08-29",
+        "date": "2026-02-10",
         "case_status": "Pending",
-        "case_number": "TS/813/2020",
+        "case_number": "TS /813/2020",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -35736,10 +35736,10 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Paramjeet Kaur, Paramjeet Kaur  Advocate:  - SALABAT MAHATO",
+        "petitioner": "Paramjeet Kaur",
         "respondent": "TATA STEEL LIMITED",
         "court": "Civil Judge Junior Division Courts, Jamshedpur",
-        "date": "2024-11-16",
+        "date": "2026-03-17",
         "case_status": "Pending",
         "case_number": "ORIGINAL SUIT/119/2020",
         "case_type": "Cases Filed Against This Corporate",
@@ -35962,6 +35962,17 @@
         "date": "2023-01-18",
         "case_status": "Pending",
         "case_number": "ORIGINAL SUIT/6/2023",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "Paramjeet Singh",
+        "respondent": "TATA STEEL LIMITED",
+        "court": "Civil Judge Senior Division Courts, Jamshedpur",
+        "date": "2026-03-26",
+        "case_status": "Pending",
+        "case_number": "ORIGINAL SUIT/576/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -38162,6 +38173,17 @@
         "date": "2025-06-24",
         "case_status": "Pending",
         "case_number": "Misc. Arb (Com) /36/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Jagjeet Singh",
+        "respondent": "TATA STEEL LIMITED",
+        "court": "Civil Judge Senior Division",
+        "date": "2026-03-13",
+        "case_status": "Pending",
+        "case_number": "Misc. Civil Cases/60/2023",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -47751,7 +47773,7 @@
         "petitioner": "TATA STEEL LIMITED",
         "respondent": "SOHAN SAW",
         "court": "Civil Judge Junior Division",
-        "date": "2024-05-20",
+        "date": "2026-03-26",
         "case_status": "Pending",
         "case_number": "ORIGINAL SUIT/277/2023",
         "case_type": "Cases Filed By This Corporate",
@@ -47773,7 +47795,7 @@
         "petitioner": "TATA STEEL LIMITED",
         "respondent": "VIKRAM YADAV",
         "court": "Civil Judge Junior Division",
-        "date": "2024-05-14",
+        "date": "2026-01-19",
         "case_status": "Pending",
         "case_number": "ORIGINAL SUIT/264/2023",
         "case_type": "Cases Filed By This Corporate",
@@ -47985,17 +48007,6 @@
         "date": null,
         "case_status": "Pending",
         "case_number": "CS/90463/2014",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "TATA STEEL LIMITED",
-        "respondent": "MS PASONDIA STEEL PROFILES LTD.",
-        "court": "Metropolitan Magistrate Court, Calcutta",
-        "date": "2022-06-28",
-        "case_status": "Pending",
-        "case_number": "CS/91705/2014",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -49896,9 +49907,9 @@
         "petitioner": "TATA STEEL LIMITED",
         "respondent": "SHAH VADILAL JETHALAL AND ORS",
         "court": "Chief Metropolitan Magistrate, Esplanade Court, Mumbai",
-        "date": "2023-06-27",
+        "date": "2026-03-04",
         "case_status": "Pending",
-        "case_number": "Ss casess  SS/6406146/2012",
+        "case_number": "Ss casess SS /6406146/2012",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -49949,17 +49960,6 @@
       },
       {
         "petitioner": "TATA STEEL LIMITED",
-        "respondent": "Sallauddin",
-        "court": "Chief judicial Magistrate",
-        "date": "2023-08-01",
-        "case_status": "Pending",
-        "case_number": "Complaint Case/1885/2018",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "TATA STEEL LIMITED",
         "respondent": "Satyanarayan",
         "court": "Chief judicial Magistrate",
         "date": "2023-06-06",
@@ -49987,6 +49987,17 @@
         "date": "2010-06-08",
         "case_status": "Pending",
         "case_number": "CS /67451/2014",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA STEEL LIMITED",
+        "respondent": "MS PASONDIA STEEL PROFILES LTD., UPENDRA GOEL",
+        "court": "Metropolitan Magistrate Court, Calcutta",
+        "date": "2026-03-09",
+        "case_status": "Pending",
+        "case_number": "CS /91705/2014",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -56989,6 +57000,17 @@
       },
       {
         "petitioner": "TATA STEEL LIMITED",
+        "respondent": "Sallauddin",
+        "court": "Chief judicial Magistrate",
+        "date": "2025-12-04",
+        "case_status": "Disposed",
+        "case_number": "Complaint Case/1885/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA STEEL LIMITED",
         "respondent": "Vinod Singh",
         "court": "Chief judicial Magistrate",
         "date": "2025-12-04",
@@ -57126,6 +57148,17 @@
         "date": "2025-12-04",
         "case_status": "Disposed",
         "case_number": "Complaint Case/1860/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA STEEL LIMITED",
+        "respondent": "Aishna Shukla",
+        "court": "Chief judicial Magistrate",
+        "date": "2025-12-04",
+        "case_status": "Disposed",
+        "case_number": "Complaint Case/1861/2018",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -63724,28 +63757,6 @@
       {
         "rating_date": "2025-12-03",
         "rating_agency": "india_ratings",
-        "rating": "AAA (Stable)/A1+ (Affirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Affirmed",
-            "outlook": "Stable",
-            "remarks": null
-          },
-          {
-            "rating": "A1+",
-            "action": "Affirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Loan Facility",
-        "currency": "INR",
-        "amount": 503310000000
-      },
-      {
-        "rating_date": "2025-12-03",
-        "rating_agency": "india_ratings",
         "rating": "AAA (Stable)/A1+ (Assigned)",
         "rating_details": [
           {
@@ -63764,6 +63775,28 @@
         "type_of_loan": "Bank Loan Facility",
         "currency": "INR",
         "amount": 24990000000
+      },
+      {
+        "rating_date": "2025-12-03",
+        "rating_agency": "india_ratings",
+        "rating": "AAA (Stable)/A1+ (Affirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Affirmed",
+            "outlook": "Stable",
+            "remarks": null
+          },
+          {
+            "rating": "A1+",
+            "action": "Affirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Loan Facility",
+        "currency": "INR",
+        "amount": 503310000000
       },
       {
         "rating_date": "2025-12-03",
@@ -63962,28 +63995,6 @@
       {
         "rating_date": "2024-02-12",
         "rating_agency": "india_ratings",
-        "rating": "AA+ |(Positive)/A1+ (Affirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Affirmed",
-            "outlook": "Positive",
-            "remarks": null
-          },
-          {
-            "rating": "A1+",
-            "action": "Affirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Facilities",
-        "currency": "INR",
-        "amount": 490660000000
-      },
-      {
-        "rating_date": "2024-02-12",
-        "rating_agency": "india_ratings",
         "rating": "AA+ (Positive)/A1+ (Assigned)",
         "rating_details": [
           {
@@ -64002,6 +64013,28 @@
         "type_of_loan": "Bank Facilities",
         "currency": "INR",
         "amount": 6110000000
+      },
+      {
+        "rating_date": "2024-02-12",
+        "rating_agency": "india_ratings",
+        "rating": "AA+ |(Positive)/A1+ (Affirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Affirmed",
+            "outlook": "Positive",
+            "remarks": null
+          },
+          {
+            "rating": "A1+",
+            "action": "Affirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Facilities",
+        "currency": "INR",
+        "amount": 490660000000
       },
       {
         "rating_date": "2024-02-12",
@@ -64200,22 +64233,6 @@
       {
         "rating_date": "2022-06-22",
         "rating_agency": "india_ratings",
-        "rating": "A1+ (Assigned)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Assigned",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Commercial Paper",
-        "currency": "INR",
-        "amount": 75000000000
-      },
-      {
-        "rating_date": "2022-06-22",
-        "rating_agency": "india_ratings",
         "rating": "A1+ (Affirmed)",
         "rating_details": [
           {
@@ -64228,6 +64245,22 @@
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
         "amount": 150000000000
+      },
+      {
+        "rating_date": "2022-06-22",
+        "rating_agency": "india_ratings",
+        "rating": "A1+ (Assigned)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Assigned",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Commercial Paper",
+        "currency": "INR",
+        "amount": 75000000000
       },
       {
         "rating_date": "2022-06-22",
@@ -64805,22 +64838,6 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 4150000000
-      },
-      {
-        "rating_date": "2025-09-15",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
         "amount": 64200000000
       },
       {
@@ -64872,23 +64889,7 @@
         "amount": 3300000000
       },
       {
-        "rating_date": "2025-06-30",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 136650000000
-      },
-      {
-        "rating_date": "2025-06-30",
+        "rating_date": "2025-09-15",
         "rating_agency": "care",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
@@ -64915,9 +64916,9 @@
             "remarks": null
           }
         ],
-        "type_of_loan": "Non Convertible Debenture",
+        "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
-        "amount": 50000000000
+        "amount": 136650000000
       },
       {
         "rating_date": "2025-06-30",
@@ -64949,6 +64950,38 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
+        "amount": 50000000000
+      },
+      {
+        "rating_date": "2025-06-30",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 4150000000
+      },
+      {
+        "rating_date": "2025-06-30",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
         "amount": 64200000000
       },
       {
@@ -64965,7 +64998,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 20000000000
       },
       {
         "rating_date": "2025-06-30",
@@ -64981,7 +65014,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 20000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2025-06-30",
@@ -65046,6 +65079,70 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 4150000000
+      },
+      {
+        "rating_date": "2024-10-15",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 64200000000
+      },
+      {
+        "rating_date": "2024-10-15",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 20000000000
+      },
+      {
+        "rating_date": "2024-10-15",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-10-15",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-10-15",
@@ -65062,70 +65159,6 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 25000000000
-      },
-      {
-        "rating_date": "2024-10-15",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 64200000000
-      },
-      {
-        "rating_date": "2024-10-15",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2024-10-15",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-10-15",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 10000000000
       },
       {
         "rating_date": "2024-07-05",
@@ -65157,6 +65190,38 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-07-05",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-07-05",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
         "amount": 50000000000
       },
       {
@@ -65189,22 +65254,6 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 64200000000
-      },
-      {
-        "rating_date": "2024-07-05",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
         "amount": 20000000000
       },
       {
@@ -65221,23 +65270,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-07-05",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 10000000000
+        "amount": 64200000000
       },
       {
         "rating_date": "2023-07-07",
@@ -65254,86 +65287,6 @@
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
         "amount": 40800000000
-      },
-      {
-        "rating_date": "2023-07-07",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 15000000000
-      },
-      {
-        "rating_date": "2023-07-07",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2023-07-07",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2023-07-07",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 64200000000
-      },
-      {
-        "rating_date": "2023-07-07",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 25000000000
       },
       {
         "rating_date": "2023-07-07",
@@ -65352,6 +65305,86 @@
         "amount": 50000000000
       },
       {
+        "rating_date": "2023-07-07",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 25000000000
+      },
+      {
+        "rating_date": "2023-07-07",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 64200000000
+      },
+      {
+        "rating_date": "2023-07-07",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 20000000000
+      },
+      {
+        "rating_date": "2023-07-07",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2023-07-07",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 15000000000
+      },
+      {
         "rating_date": "2023-02-16",
         "rating_agency": "care",
         "rating": "AA+ (Stable/Reaffirmed)",
@@ -65366,6 +65399,38 @@
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
         "amount": 40800000000
+      },
+      {
+        "rating_date": "2023-02-16",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 25000000000
+      },
+      {
+        "rating_date": "2023-02-16",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 64200000000
       },
       {
         "rating_date": "2023-02-16",
@@ -65432,38 +65497,6 @@
         "amount": 50000000000
       },
       {
-        "rating_date": "2023-02-16",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 25000000000
-      },
-      {
-        "rating_date": "2023-02-16",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 64200000000
-      },
-      {
         "rating_date": "2022-09-13",
         "rating_agency": "care",
         "rating": "AA+ (Stable/Assigned)",
@@ -65509,7 +65542,23 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 15000000000
+        "amount": 64200000000
+      },
+      {
+        "rating_date": "2022-09-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 20000000000
       },
       {
         "rating_date": "2022-09-13",
@@ -65529,54 +65578,6 @@
       },
       {
         "rating_date": "2022-09-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2022-09-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 64200000000
-      },
-      {
-        "rating_date": "2022-07-06",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2022-07-06",
         "rating_agency": "care",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
@@ -65621,7 +65622,39 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
+        "amount": 20000000000
+      },
+      {
+        "rating_date": "2022-07-06",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
         "amount": 10000000000
+      },
+      {
+        "rating_date": "2022-07-06",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 15000000000
       },
       {
         "rating_date": "2021-07-07",
@@ -65856,22 +65889,6 @@
       {
         "rating_date": "2022-09-22",
         "rating_agency": "brickwork",
-        "rating": "Withdrawn (AA+/Stable)",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Unsecured Non Convertible Debenture (Long Term)",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2022-09-22",
-        "rating_agency": "brickwork",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -65886,20 +65903,20 @@
         "amount": 25000000000
       },
       {
-        "rating_date": "2021-08-23",
+        "rating_date": "2022-09-22",
         "rating_agency": "brickwork",
-        "rating": "AA+ (Stable/Upgraded from AA)",
+        "rating": "Withdrawn (AA+/Stable)",
         "rating_details": [
           {
-            "rating": "AA+",
-            "action": "Upgraded",
-            "outlook": "Stable",
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
             "remarks": null
           }
         ],
         "type_of_loan": "Unsecured Non Convertible Debenture (Long Term)",
         "currency": "INR",
-        "amount": 30000000000
+        "amount": 0
       },
       {
         "rating_date": "2021-08-23",
@@ -65916,6 +65933,22 @@
         "type_of_loan": "Unsecured Non Convertible Debenture (Long Term)",
         "currency": "INR",
         "amount": 10000000000
+      },
+      {
+        "rating_date": "2021-08-23",
+        "rating_agency": "brickwork",
+        "rating": "AA+ (Stable/Upgraded from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Unsecured Non Convertible Debenture (Long Term)",
+        "currency": "INR",
+        "amount": 30000000000
       },
       {
         "rating_date": "2021-06-24",

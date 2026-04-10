@@ -921,6 +921,32 @@
       {
         "pan": null,
         "din": null,
+        "name": "SARVOTTAM SATYANARAYAN AGRAWAL",
+        "designation": "Company Secretary",
+        "din_status": null,
+        "gender": null,
+        "date_of_birth": null,
+        "age": 0,
+        "date_of_appointment": null,
+        "date_of_appointment_for_current_designation": "2015-01-21",
+        "date_of_cessation": "2015-04-21",
+        "nationality": null,
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": []
+      },
+      {
+        "pan": null,
+        "din": null,
         "name": "SANJEEV BHARGAVA",
         "designation": "Manager",
         "din_status": null,
@@ -956,32 +982,6 @@
         "date_of_appointment": null,
         "date_of_appointment_for_current_designation": "2016-01-05",
         "date_of_cessation": "2019-07-22",
-        "nationality": null,
-        "dsc_status": null,
-        "dsc_expiry_date": null,
-        "father_name": null,
-        "address": {
-          "address_line1": null,
-          "address_line2": null,
-          "city": null,
-          "state": null,
-          "pincode": null,
-          "country": null
-        },
-        "association_history": []
-      },
-      {
-        "pan": null,
-        "din": null,
-        "name": "SARVOTTAM SATYANARAYAN AGRAWAL",
-        "designation": "Company Secretary",
-        "din_status": null,
-        "gender": null,
-        "date_of_birth": null,
-        "age": 0,
-        "date_of_appointment": null,
-        "date_of_appointment_for_current_designation": "2015-01-21",
-        "date_of_cessation": "2015-04-21",
         "nationality": null,
         "dsc_status": null,
         "dsc_expiry_date": null,
@@ -2563,6 +2563,21 @@
               "date_of_appointment": "2010-07-30",
               "date_of_appointment_for_current_designation": "2010-09-25",
               "date_of_cessation": "2024-04-01"
+            },
+            {
+              "cin": "L24111UR1983PLC009097",
+              "legal_name": "INDIA GLYCOLS LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "1983-11-19",
+              "paid_up_capital": 335133825,
+              "sum_of_charges": 36136816649,
+              "city": "UDHAM SINGH NAGAR",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Director",
+              "date_of_appointment": "2010-08-13",
+              "date_of_appointment_for_current_designation": "2011-09-27",
+              "date_of_cessation": "2024-09-30"
             }
           ],
           "llps": []
@@ -2715,7 +2730,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2005-12-27",
               "paid_up_capital": 110000000,
-              "sum_of_charges": 3190000000,
+              "sum_of_charges": 2885000000,
               "city": "Mumbai",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -3475,7 +3490,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2007-08-29",
               "paid_up_capital": 3326363120,
-              "sum_of_charges": 140248217252,
+              "sum_of_charges": 138498217252,
               "city": "Egmore Nungambakka",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -5133,7 +5148,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -5492,7 +5507,7 @@
               "legal_name": "ICICI BANK LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "1994-01-05",
-              "paid_up_capital": 14316268530,
+              "paid_up_capital": 14317252330,
               "sum_of_charges": 12354000000,
               "city": "Vadodara",
               "active_compliance": "ACTIVE compliant",
@@ -6457,7 +6472,7 @@
               "legal_name": "ICICI BANK LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "1994-01-05",
-              "paid_up_capital": 14316268530,
+              "paid_up_capital": 14317252330,
               "sum_of_charges": 12354000000,
               "city": "Vadodara",
               "active_compliance": "ACTIVE compliant",
@@ -10299,12 +10314,12 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Ganta Yadagiri  Advocate:  - Nageshwar Rao Pujari, Ganta Yadagiri",
+        "petitioner": "Ganta Yadagiri",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
-        "court": "ADJ-cum-Family Courts, Kukatpally",
-        "date": "2025-02-13",
+        "court": "Prl. Jr. Civil Courts, Kukatpally",
+        "date": "2026-02-20",
         "case_status": "Pending",
-        "case_number": "OS/835/2024",
+        "case_number": "OS /835/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -10706,6 +10721,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Ms. Surekha",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Jr. Civil Courts, Hyderabad - CCC",
+        "date": "2026-04-07",
+        "case_status": "Pending",
+        "case_number": "OS /5447/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "DARA SATYANARAYANA RAO",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "Jr. Civil Courts, Hyderabad - CCC",
@@ -10723,6 +10749,17 @@
         "date": "2025-03-05",
         "case_status": "Pending",
         "case_number": "OS /917/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "GANTI SAI KAPIL",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Jr. Civil Courts, Hyderabad - CCC",
+        "date": "2026-04-07",
+        "case_status": "Pending",
+        "case_number": "OS /5272/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -10767,6 +10804,17 @@
         "date": "2024-11-07",
         "case_status": "Pending",
         "case_number": "OS /5201/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "LAKKIREDDY KISHORE KUMAR REDDY",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Jr. Civil Courts, Hyderabad - CCC",
+        "date": "2026-03-05",
+        "case_status": "Pending",
+        "case_number": "OS /5706/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -10833,6 +10881,17 @@
         "date": "2025-09-12",
         "case_status": "Pending",
         "case_number": "OS/1632/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "KALIKA LOKESH",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Jr. Civil Courts, Hyderabad - CCC",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "OS /1787/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -11157,17 +11216,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Saiprasad Tulsidas Mandala",
-        "respondent": "ADITYA BIRLA FINANCE LIMITED",
-        "court": "Civil court Junior Divison , Bhiwandi",
-        "date": "2024-01-17",
-        "case_status": "Pending",
-        "case_number": "R.C.S./571/2022",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
         "petitioner": "HARIOM ALL IN ONE, RUTULKUMAR A SAVALIYA",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "DISTRICT AND SESSIONS COURT SURAT",
@@ -11207,6 +11255,17 @@
         "date": "2024-07-22",
         "case_status": "Pending",
         "case_number": "OS /464/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "NALLABOTULA NARESH S/O N.BOYA LINGANNA",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Prl. Jr. Civil Courts, Rangareddy",
+        "date": "2026-02-12",
+        "case_status": "Pending",
+        "case_number": "OS /475/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -11487,6 +11546,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "AMRITSAR FASHION PLANET THROUGH KARAN",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Civil Judge Senior Division, Amritsar",
+        "date": "2026-03-05",
+        "case_status": "Pending",
+        "case_number": "CS /767/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "Parkash Kumar Sah",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "Civil Judge Senior Division, Bathinda",
@@ -11597,12 +11667,12 @@
         "severity": "medium"
       },
       {
-        "petitioner": "B.Kumar  Advocate:  - Ramachandran.T, Surya Enterprises, B.Kumar",
+        "petitioner": "B.Kumar, Surya Enterprises",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
-        "court": "Family Court, Coimbatore",
-        "date": "2025-07-10",
+        "court": "Principal District Munsif Court, Coimbatore",
+        "date": "2026-03-24",
         "case_status": "Pending",
-        "case_number": "OS/589/2025",
+        "case_number": "OS /589/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -12103,6 +12173,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Shanmugam",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Principal District Munsif Court, Salem",
+        "date": "2026-04-09",
+        "case_status": "Pending",
+        "case_number": "OS /565/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "GURU KIRPA MOTOR GARAGE",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "Civil Judge Senior Division,Taluka Court, Samana",
@@ -12560,6 +12641,17 @@
         "date": "2026-04-01",
         "case_status": "Pending",
         "case_number": "OS /4407/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "Rajeswari and one another, Sree Abarnamaya Enterprises Represented by its proprietrix Rajeswari",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "District Munsif Court, Sivakasi",
+        "date": "2026-03-12",
+        "case_status": "Pending",
+        "case_number": "OS /25/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -13302,6 +13394,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "M/S SHRI JAGANNATH MEMORIAL EDUCATIONAL TRUST",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Chief Metropolitan Magistrate, North-West, RHC",
+        "date": "2025-12-20",
+        "case_status": "Pending",
+        "case_number": "Ct. Cases /15104/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
         "petitioner": "RAM KISHAN SINGH",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "Chief Metropolitan Magistrate, South, Saket",
@@ -13495,6 +13598,17 @@
         "date": "2022-12-05",
         "case_status": "Pending",
         "case_number": "Cr. Reg. Case /49308/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FIN. LTD.",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "CMM ACMM JAIPUR METRO HQ II",
+        "date": "2025-10-30",
+        "case_status": "Pending",
+        "case_number": "Cr. Reg. Case /48229/2022",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -13731,6 +13845,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "Saiprasad Tulsidas Mandala",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Civil court Junior Divison , Bhiwandi",
+        "date": "2026-03-23",
+        "case_status": "Pending",
+        "case_number": "R.C.S. /571/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "Vedica Sanjeevani Projects Private Limited, Christopher Estates Private Limited",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "Commercial Court Alipur",
@@ -13792,6 +13917,17 @@
         "date": "2020-11-18",
         "case_status": "Pending",
         "case_number": "Civil Misc. Non connected (38) /2497/2020",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "KAMLESH SIYAL",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "DJ ADJ Udaipur District HQ",
+        "date": "2026-03-18",
+        "case_status": "Pending",
+        "case_number": "Civil Misc. Non connected (38) /19/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -13907,12 +14043,34 @@
         "severity": "low"
       },
       {
+        "petitioner": "AMIT NASKAR",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "District and Sessions Judge, Alipur, South 24 Pgs",
+        "date": "2026-01-13",
+        "case_status": "Pending",
+        "case_number": "INSOLVENCY CASE/119/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "VIRAT MOHAN",
         "respondent": "ADITYA BIRLA FINANCE LIMITED",
         "court": "District and Sessions Judge,New Delhi, PHC",
         "date": "2023-08-19",
         "case_status": "Pending",
         "case_number": "CS (COMM.) /469/2023",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Mr. Mohammed Mushtaq",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "III ADDL. DISTRICT AND SESSIONS JUDGE, SITTING AT ANEKAL",
+        "date": "2026-03-23",
+        "case_status": "Pending",
+        "case_number": "I.C. /5001/2020",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -14166,6 +14324,17 @@
         "date": "2024-12-20",
         "case_status": "Pending",
         "case_number": "IP /24/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Dasari Raja",
+        "respondent": "ADITYA BIRLA FINANCE LIMITED",
+        "court": "Sr. Civil courts, Parchur",
+        "date": "2026-03-06",
+        "case_status": "Pending",
+        "case_number": "IP /10/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -21751,6 +21920,17 @@
       },
       {
         "petitioner": "ADITYA BIRLA FINANCE LIMITED",
+        "respondent": "Caral Facility and General Service",
+        "court": "Civil Court Senior Division , Belapur",
+        "date": "2026-03-12",
+        "case_status": "Pending",
+        "case_number": "Arbitration R.D/852/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
         "respondent": "Aegis Infrasolutions Private Limited",
         "court": "Civil Court Senior Division , Belapur",
         "date": "2024-02-08",
@@ -21855,6 +22035,28 @@
         "date": "2026-03-27",
         "case_status": "Pending",
         "case_number": "Arbitration R.D/1658/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
+        "respondent": "M J Bricks Solution and ANR",
+        "court": "Civil Court Senior Division , Nashik",
+        "date": "2026-03-25",
+        "case_status": "Pending",
+        "case_number": "Arbitration R.D /1728/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
+        "respondent": "Adgaonkar Slik and Private Limited",
+        "court": "Civil Court Senior Division , Nashik",
+        "date": "2026-03-25",
+        "case_status": "Pending",
+        "case_number": "Arbitration R.D /1730/2024",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Arbitration Matters",
         "severity": "medium"
@@ -22790,6 +22992,28 @@
         "date": "2026-03-27",
         "case_status": "Pending",
         "case_number": "Arbitration R.D/1660/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
+        "respondent": "J S P Surgical",
+        "court": "Civil Court Senior Division , Nashik",
+        "date": "2026-03-25",
+        "case_status": "Pending",
+        "case_number": "Arbitration R.D /1727/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
+        "respondent": "Ramesan K",
+        "court": "Civil Court Senior Division , Thane",
+        "date": "2026-01-29",
+        "case_status": "Pending",
+        "case_number": "Arbitration R.D /1375/2023",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Arbitration Matters",
         "severity": "medium"
@@ -27377,17 +27601,6 @@
         "date": null,
         "case_status": "Pending",
         "case_number": "MISCS/141/2024",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
-        "respondent": "KESMA IMPEX PRIVATE LIMITED",
-        "court": "Metropolitan Magistrate Court, Calcutta",
-        "date": "2024-09-26",
-        "case_status": "Pending",
-        "case_number": "CS/126571/2022",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -42925,50 +43138,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
-        "respondent": "Sharma Sales Corporation  and ors",
-        "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-        "date": "2019-04-03",
-        "case_status": "Disposed",
-        "case_number": "MISC. CASES/1800056/2018",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
-        "respondent": "Shree Ram Avtar Fruit Co. India Pvt. and Ors",
-        "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-        "date": "2020-02-08",
-        "case_status": "Disposed",
-        "case_number": "SUMMONS  CASES SS/1800130/2020",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
-        "respondent": "Emporio Select Sourcing Pvt. Ltd., Anil Chokra",
-        "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-        "date": "2020-02-08",
-        "case_status": "Disposed",
-        "case_number": "SUMMONS  CASES SS/1800986/2019",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "ADITYA BIRLA FINANCE LIMITED",
-        "respondent": "Shalibhadra Cottrade Pvt. Ltd. and Ors, Mr. Ravindra Govindji Khona, Mr. Somchand Umrasi Lodaya",
-        "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-        "date": "2023-02-11",
-        "case_status": "Disposed",
-        "case_number": "SUMMONS  CASES SS/1801587/2019",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
         "petitioner": "Self",
         "respondent": null,
         "court": "National Company Law Tribunal",
@@ -43107,6 +43276,17 @@
         "date": "2021-07-18",
         "case_status": "Pending",
         "case_number": "SUMMONS CASES SS /1801582/2021",
+        "case_type": "Cases for Consolidation of Corporate affairs",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Self",
+        "respondent": "",
+        "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+        "date": "2025-11-01",
+        "case_status": "Pending",
+        "case_number": "SUMMONS CASES SS /1407397/2022",
         "case_type": "Cases for Consolidation of Corporate affairs",
         "case_category": "Others",
         "severity": "low"
@@ -43507,22 +43687,6 @@
       {
         "rating_date": "2023-07-14",
         "rating_agency": "india_ratings",
-        "rating": "AAA (Stable/Assigned)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Assigned",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Loan",
-        "currency": "INR",
-        "amount": 200000000000
-      },
-      {
-        "rating_date": "2023-07-14",
-        "rating_agency": "india_ratings",
         "rating": "AAA (Stable/Affirmed)",
         "rating_details": [
           {
@@ -43535,6 +43699,22 @@
         "type_of_loan": "Bank Loan",
         "currency": "INR",
         "amount": 500000000000
+      },
+      {
+        "rating_date": "2023-07-14",
+        "rating_agency": "india_ratings",
+        "rating": "AAA (Stable/Assigned)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Loan",
+        "currency": "INR",
+        "amount": 200000000000
       },
       {
         "rating_date": "2023-07-14",
@@ -43603,22 +43783,6 @@
       {
         "rating_date": "2023-07-14",
         "rating_agency": "india_ratings",
-        "rating": "AAA (Stable/Assigned)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Assigned",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture (Public Issue)",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2023-07-14",
-        "rating_agency": "india_ratings",
         "rating": "AAA (Stable/Affirmed)",
         "rating_details": [
           {
@@ -43631,6 +43795,22 @@
         "type_of_loan": "Non Convertible Debenture (Public Issue)",
         "currency": "INR",
         "amount": 40000000000
+      },
+      {
+        "rating_date": "2023-07-14",
+        "rating_agency": "india_ratings",
+        "rating": "AAA (Stable/Assigned)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture (Public Issue)",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2023-07-14",
@@ -43763,22 +43943,6 @@
       {
         "rating_date": "2023-03-31",
         "rating_agency": "india_ratings",
-        "rating": "AAA (Stable/Affirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Affirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 159066000000
-      },
-      {
-        "rating_date": "2023-03-31",
-        "rating_agency": "india_ratings",
         "rating": "AAA (Stable/Assigned)",
         "rating_details": [
           {
@@ -43791,6 +43955,22 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 150000000000
+      },
+      {
+        "rating_date": "2023-03-31",
+        "rating_agency": "india_ratings",
+        "rating": "AAA (Stable/Affirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Affirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 159066000000
       },
       {
         "rating_date": "2023-03-31",
@@ -43827,22 +44007,6 @@
       {
         "rating_date": "2023-03-31",
         "rating_agency": "india_ratings",
-        "rating": "PP MLD AAA (Stable/Affirmed)",
-        "rating_details": [
-          {
-            "rating": "PP MLD AAA",
-            "action": "Affirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Principal Protected Market Linked Debenture",
-        "currency": "INR",
-        "amount": 5233000000
-      },
-      {
-        "rating_date": "2023-03-31",
-        "rating_agency": "india_ratings",
         "rating": "PP MLD AAA (Stable/Assigned)",
         "rating_details": [
           {
@@ -43857,20 +44021,20 @@
         "amount": 10000000000
       },
       {
-        "rating_date": "2022-10-21",
+        "rating_date": "2023-03-31",
         "rating_agency": "india_ratings",
-        "rating": "AAA (Stable/Assigned)",
+        "rating": "PP MLD AAA (Stable/Affirmed)",
         "rating_details": [
           {
-            "rating": "AAA",
-            "action": "Assigned",
+            "rating": "PP MLD AAA",
+            "action": "Affirmed",
             "outlook": "Stable",
             "remarks": null
           }
         ],
-        "type_of_loan": "Bank Loan",
+        "type_of_loan": "Principal Protected Market Linked Debenture",
         "currency": "INR",
-        "amount": 150000000000
+        "amount": 5233000000
       },
       {
         "rating_date": "2022-10-21",
@@ -43887,6 +44051,22 @@
         "type_of_loan": "Bank Loan",
         "currency": "INR",
         "amount": 350000000000
+      },
+      {
+        "rating_date": "2022-10-21",
+        "rating_agency": "india_ratings",
+        "rating": "AAA (Stable/Assigned)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Loan",
+        "currency": "INR",
+        "amount": 150000000000
       },
       {
         "rating_date": "2022-10-21",
@@ -44238,7 +44418,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 159066000000
+        "amount": 50000000000
       },
       {
         "rating_date": "2021-04-05",
@@ -44254,7 +44434,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 50000000000
+        "amount": 159066000000
       },
       {
         "rating_date": "2021-04-05",
@@ -44761,6 +44941,22 @@
       {
         "rating_date": "2025-01-31",
         "rating_agency": "icra",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 287621000000
+      },
+      {
+        "rating_date": "2025-01-31",
+        "rating_agency": "icra",
         "rating": "Withdrawn (AAA/Stable)",
         "rating_details": [
           {
@@ -44789,22 +44985,6 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 150000000000
-      },
-      {
-        "rating_date": "2025-01-31",
-        "rating_agency": "icra",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 287621000000
       },
       {
         "rating_date": "2025-01-31",
@@ -44943,22 +45123,6 @@
       {
         "rating_date": "2024-02-02",
         "rating_agency": "icra",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 257744000000
-      },
-      {
-        "rating_date": "2024-02-02",
-        "rating_agency": "icra",
         "rating": "AAA (Stable/Assigned)",
         "rating_details": [
           {
@@ -44987,6 +45151,22 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 0
+      },
+      {
+        "rating_date": "2024-02-02",
+        "rating_agency": "icra",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 257744000000
       },
       {
         "rating_date": "2024-02-02",
@@ -45039,22 +45219,6 @@
       {
         "rating_date": "2024-02-02",
         "rating_agency": "icra",
-        "rating": "AAA (Stable/Assigned)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Assigned",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Subordinated Debt Programme",
-        "currency": "INR",
-        "amount": 15000000000
-      },
-      {
-        "rating_date": "2024-02-02",
-        "rating_agency": "icra",
         "rating": "AAA (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -45067,6 +45231,22 @@
         "type_of_loan": "Subordinated Debt Programme",
         "currency": "INR",
         "amount": 34000000000
+      },
+      {
+        "rating_date": "2024-02-02",
+        "rating_agency": "icra",
+        "rating": "AAA (Stable/Assigned)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Subordinated Debt Programme",
+        "currency": "INR",
+        "amount": 15000000000
       },
       {
         "rating_date": "2024-02-02",
@@ -45137,18 +45317,18 @@
       {
         "rating_date": "2023-08-04",
         "rating_agency": "icra",
-        "rating": "AAA (Stable/Reaffirmed)",
+        "rating": "Withdrawn (AAA/Stable)",
         "rating_details": [
           {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
             "remarks": null
           }
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 50000000000
+        "amount": 0
       },
       {
         "rating_date": "2023-08-04",
@@ -45169,18 +45349,18 @@
       {
         "rating_date": "2023-08-04",
         "rating_agency": "icra",
-        "rating": "Withdrawn (AAA/Stable)",
+        "rating": "AAA (Stable/Reaffirmed)",
         "rating_details": [
           {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
             "remarks": null
           }
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 0
+        "amount": 50000000000
       },
       {
         "rating_date": "2023-08-04",
@@ -45217,22 +45397,6 @@
       {
         "rating_date": "2023-08-04",
         "rating_agency": "icra",
-        "rating": "AAA (Stable/Assigned)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Assigned",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Subordinated Debt Programme",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2023-08-04",
-        "rating_agency": "icra",
         "rating": "AAA (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -45261,6 +45425,22 @@
         "type_of_loan": "Subordinated Debt Programme",
         "currency": "INR",
         "amount": 0
+      },
+      {
+        "rating_date": "2023-08-04",
+        "rating_agency": "icra",
+        "rating": "AAA (Stable/Assigned)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Subordinated Debt Programme",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2023-08-04",
@@ -45353,18 +45533,18 @@
       {
         "rating_date": "2023-02-03",
         "rating_agency": "icra",
-        "rating": "Withdrawn (AAA/Stable)",
+        "rating": "AAA (Stable/Assigned)",
         "rating_details": [
           {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
+            "rating": "AAA",
+            "action": "Assigned",
+            "outlook": "Stable",
             "remarks": null
           }
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 0
+        "amount": 50000000000
       },
       {
         "rating_date": "2023-02-03",
@@ -45385,18 +45565,18 @@
       {
         "rating_date": "2023-02-03",
         "rating_agency": "icra",
-        "rating": "AAA (Stable/Assigned)",
+        "rating": "Withdrawn (AAA/Stable)",
         "rating_details": [
           {
-            "rating": "AAA",
-            "action": "Assigned",
-            "outlook": "Stable",
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
             "remarks": null
           }
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 50000000000
+        "amount": 0
       },
       {
         "rating_date": "2023-02-03",
@@ -61847,991 +62027,45 @@
           "type_of_financial_dispute": "CHEQUE BOUNCE",
           "currency": null,
           "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
-          "litigant": "MUNIYANDI VITHYAKALA",
-          "case_no": "C.C /7209/2025",
-          "default_date": null,
-          "date_of_judgement": "2026-03-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
-          "litigant": "SEKAR JANAKRISHNAMOORTHI, SEKAR M, POONGODI S",
-          "case_no": "C.C /7216/2025",
-          "default_date": null,
-          "date_of_judgement": "2026-03-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
-          "litigant": "MALLIKARJUNA N",
-          "case_no": "C.C /7208/2025",
-          "default_date": null,
-          "date_of_judgement": "2026-03-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "PATRA ENTERPRISES, SANGRAM SUDHGANSU PATRA",
-          "case_no": "CC /40964/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "OCEANWHARF SHIPPING SERVICES PRIVATE LIMITED, AMEYA SATISH KARANDE",
-          "case_no": "CC /40767/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "MAA HARSIDDI PAINTS AND ELECTRIC - JITENDRA SINGH RAJPUT",
-          "case_no": "CC /138535/2023",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "BALRAM GUPTA",
-          "case_no": "CC /138594/2023",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "SNK CONCEPT DESIGNER PRIVATE LIMITED, JIGNESH HARIDAS JUTHANI",
-          "case_no": "CC /16557/2025",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "NISARG APPLIANCES PRIVATE LIMITED",
-          "case_no": "CC /138265/2023",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "AQUARIUS H20 DYNAMICS PVT LTD, SANDIP RAMABHAI PATEL",
-          "case_no": "CC /16179/2025",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "TANISHKA ENTERPRISES, ROHAN SUNIL DONGRE",
-          "case_no": "CC /16350/2025",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "KISAN FARSHAN AND SPICES, PADMAJA HEMANTKUMAR SURVANSHI",
-          "case_no": "CC /71148/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "PARAKRAMSINH KANUBHA GOHIL",
-          "case_no": "CC /24290/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "KRISHNA PARLOUR, ASHISH AJITSINH PATEL, POOJA ASHISH PATEL",
-          "case_no": "CC /184177/2025",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "JEEVAN PARADKAR",
-          "case_no": "CC /40524/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "ASHUTOSH SATISH NAVGIRE",
-          "case_no": "CC /3322/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "TILAK SACHIN THAKKER",
-          "case_no": "CC /4044/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "KALIM ABBU SHAIKH",
-          "case_no": "CC /3329/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "AKBAR ALI MOOSA ALI SANGRAM",
-          "case_no": "CC /40242/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "MAHADEV GOVIND KAMBLE",
-          "case_no": "CC /40234/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "RINKU MAYURKUMAR SHAH",
-          "case_no": "CC /4027/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "GOMTIBEN VINODBHAI PARMAR",
-          "case_no": "CC /3999/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "RISHISH SANTOSHKUMAR SHAKYAWAR",
-          "case_no": "CC /22983/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "ATUL SURESH JOSHI",
-          "case_no": "CC /40237/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "SWATI SANTOSH UBALE",
-          "case_no": "CC /40487/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "DAGDU SHANKAR KORADE",
-          "case_no": "CC /40497/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "TARKESHWAR SINGH",
-          "case_no": "CC /40350/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "SHREE IMITATION JEWELLERY, NILESH MAHADEO SHIGHVAN",
-          "case_no": "CC /69748/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "NIKITESH NITIN SHELAR",
-          "case_no": "CC /40597/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-12-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "INNOVINC ASPIRE INFRATECH SOLUTION PRIVATE LIMITED, RUTUJA PRASAD GUPTE, HARISH SHEENA POOJARI",
-          "case_no": "CC /155842/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-07-12"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "CHINTAMANI FABRICATION, GANESH DNYANDEV KORDE",
-          "case_no": "CC /16417/2025",
-          "default_date": null,
-          "date_of_judgement": "2025-07-12"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "PANCHAGANGA MEDICALS, SHARVEEL DEEPAK JAWARE",
-          "case_no": "CC /22602/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-07-12"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "CIVIL COURT, AHMEDABAD",
-          "litigant": "ANEESH ENTERPRISE, BHAGVAN VINAYAK PHATARPEKAR, PREETI BHAGVAN PHATARPEKAR",
-          "case_no": "CC /18613/2024",
-          "default_date": null,
-          "date_of_judgement": "2025-06-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "1.Rochak Agro Food Products Pvt Ltd, 2. Mira Devi Choudhary, 3. Ghanshyam  Choudhury, 4.Suman  Choudhary",
-          "case_no": "MISC. CASES/1400720/2023",
-          "default_date": null,
-          "date_of_judgement": "2025-03-22"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "J N Robotic Automation Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804483/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-12-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "M/s. R S Ajit Singh And Co. (Automotives) Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804490/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-12-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Pushpak Car Rentals PVT. Ltd.",
-          "case_no": "MISC. CASES/1804201/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-12-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "The Next Automotive Era Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804404/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-12-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "M K Electricals, Nikhil Agrawal, Akhil Agrawal, Mohini Agrawal, Parul Agrawal",
-          "case_no": "MISC. CASES/1804249/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-12-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "District and Session Judge, South-West DWK",
-          "litigant": "M/S.SHALIN IMPEX P.LTD.",
-          "case_no": "Ct. Cases/39693/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-10-14"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Trend Setters Books Ltd.",
-          "case_no": "MISC. CASES/1804413/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Trend Setters Books Ltd.",
-          "case_no": "MISC. CASES/1804326/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Las Tronics Technology Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804198/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "M/s. Calix Life Sciences Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804343/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Oswal Motors Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804340/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Just Click Travels Pvt. Ltd.",
-          "case_no": "MISC. CASES/1804339/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Just Click Travels Pvt Ltd",
-          "case_no": "MISC. CASES/1804300/2019",
-          "default_date": null,
-          "date_of_judgement": "2024-09-28"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
-          "litigant": "MG BUILDCARE INFRATECH PVT LTD, MOHD GULSHAD BAHNA",
-          "case_no": "CC/24992/2024",
-          "default_date": null,
-          "date_of_judgement": "2024-09-14"
-        },
-        {
-          "type_of_financial_dispute": "LOAN RECOVERY",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "National Company Law Tribunal",
-          "litigant": "SEQUEL BUILDCON PRIVATE LIMITED",
-          "case_no": "C.P. (IB) - 558/2022",
-          "default_date": null,
-          "date_of_judgement": "2024-06-13"
-        },
-        {
-          "type_of_financial_dispute": "RECOVERY FROM GOODS AND SERVICES",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "National Company Law Tribunal",
-          "litigant": "SEQUEL BUILDCON PRIVATE LIMITED",
-          "case_no": "558(ND)2022",
-          "default_date": null,
-          "date_of_judgement": "2024-06-13"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Metropolitan Magistrate, South-East , Saket",
-          "litigant": "CHARBHUJA ENTERPRISES, REKHA REKHA, KIRAN KUMAR",
-          "case_no": "CC NI ACT /1333/2022",
-          "default_date": null,
-          "date_of_judgement": "2024-04-18"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "SIDDHANT",
-          "case_no": "NACT /104011/2023",
-          "default_date": null,
-          "date_of_judgement": "2024-03-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "BURGULA",
-          "case_no": "NACT /98304/2023",
-          "default_date": null,
-          "date_of_judgement": "2024-03-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "VISHNU OIL MILL PVT LTD",
-          "case_no": "SUMMONS  CASES SS/1408710/2022",
-          "default_date": null,
-          "date_of_judgement": "2024-03-03"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Sri Kausthub Motors Pvt Ltd, Bala Reddy Sanjeeva Reddy  Bharathi, Krishnamurthy Arun Kumar",
-          "case_no": "MISC. CASES/1400602/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-12-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "THANGJAM",
-          "case_no": "NACT /83869/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-12-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "ANJALI DHIR",
-          "case_no": "NACT /7430/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-12-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "MOURYA SARITHA",
-          "case_no": "NACT /95038/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-12-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Judicial Magistrate, Gurugram",
-          "litigant": "LALITHMOHAN",
-          "case_no": "NACT /88515/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-12-09"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "GHIBELLINES SECURITY SOLUTIONS LIMITED, GAURAV KISHORE BHARTIYA, PRASHANT  TOMAR, MINAKASHI  SINGH",
-          "case_no": "CS/74391/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-11-01"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "INDUS GARTEX PRIVATE LIMITED, SHYAM KUMAR HARSHA, REETA  HARSHA",
-          "case_no": "CS/101745/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-10-30"
-        },
-        {
-          "type_of_financial_dispute": "SARFAESI",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Metropolitan Magistrate, West, THC",
-          "litigant": "GOTT INTER CON PVT LTD",
-          "case_no": "Ct. Cases/1053/2023",
-          "default_date": null,
-          "date_of_judgement": "2023-09-15"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "SRI KAUSTHUB MOTORS PVT LTD",
-          "case_no": "SUMMONS  CASES SS/1408703/2022",
-          "default_date": null,
-          "date_of_judgement": "2023-09-09"
-        },
-        {
-          "type_of_financial_dispute": "SARFAESI",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Debts Recovery Tribunal",
-          "litigant": "ADITYA BIRLA FINANCE LIMITED",
-          "case_no": "SA/431/2019",
-          "default_date": null,
-          "date_of_judgement": "2023-08-04"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
+          "verdict": "DISALLOWED",
           "court": "Chief Judicial Magistrate, Ambala",
-          "litigant": "ANIL KUMAR N",
-          "case_no": "NACT /2111/2022",
+          "litigant": "ARUN KUMAR",
+          "case_no": "NACT /2893/2022",
           "default_date": null,
-          "date_of_judgement": "2023-06-05"
+          "date_of_judgement": "2026-04-04"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
           "currency": null,
           "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
-          "litigant": "Jai Balaji Fashion",
-          "case_no": "MISC. CASES/1402032/2022",
-          "default_date": null,
-          "date_of_judgement": "2023-04-30"
-        },
-        {
-          "type_of_financial_dispute": "SARFAESI",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Debts Recovery Tribunal",
-          "litigant": "ADITYA BIRLA FINANCE LIMITED and Others.",
-          "case_no": "SA/604/2022",
-          "default_date": null,
-          "date_of_judgement": "2023-02-02"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SRI VINAYAGA TRADERS, R YUVARANI, T VIMAL",
-          "case_no": "CS /101044/2022",
-          "default_date": null,
-          "date_of_judgement": "2023-01-30"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Chief Metropolitan Magistrate, South-East , Saket",
-          "litigant": "KOMAL TEA COMPANY, KAILASH, SUMESH DEVI, KAILASH CHAND DANGI",
-          "case_no": "CC NI ACT /1388/2022",
-          "default_date": null,
-          "date_of_judgement": "2022-11-12"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
+          "verdict": "DISALLOWED",
           "court": "Chief Judicial Magistrate, Ambala",
-          "litigant": "JALDHARA AGRO AND MACHINERY",
-          "case_no": "NACT /5818/2022",
+          "litigant": "ATUL BELWAL",
+          "case_no": "NACT /272/2022",
           "default_date": null,
-          "date_of_judgement": "2022-09-23"
+          "date_of_judgement": "2026-04-03"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
           "currency": null,
           "amount_under_default": null,
-          "verdict": "OTHERS",
+          "verdict": "DISALLOWED",
           "court": "Chief Judicial Magistrate, Ambala",
-          "litigant": "B.D.S. PROJECTS",
-          "case_no": "NACT /3236/2022",
+          "litigant": "KUSHAL",
+          "case_no": "NACT /278/2022",
           "default_date": null,
-          "date_of_judgement": "2022-08-12"
+          "date_of_judgement": "2026-04-03"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
           "currency": null,
           "amount_under_default": null,
-          "verdict": "OTHERS",
+          "verdict": "DISALLOWED",
           "court": "Chief Judicial Magistrate, Ambala",
-          "litigant": "ANANT BHARDWAJ",
-          "case_no": "NACT /587/2022",
+          "litigant": "MOHD FIROZ AHMED",
+          "case_no": "NACT /271/2022",
           "default_date": null,
-          "date_of_judgement": "2022-08-12"
-        },
-        {
-          "type_of_financial_dispute": "LOAN RECOVERY",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "National Company Law Tribunal",
-          "litigant": "Sintex Prefab and Infra Ltd",
-          "case_no": "CP(IB)262of2020",
-          "default_date": null,
-          "date_of_judgement": "2022-03-12"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "ELECTROMAX MARKETING PVT LTD, PRAVESH BAWEJA, PRATEEK BAWEJA",
-          "case_no": "CS/4384/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-15"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SRI BALAJI CORRUBOXES AND PAPERS PVT LTD",
-          "case_no": "CS/4730/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "KARTHIK ENTERPRISES, MALEPATI VIJAYA BABU, MADHURAMBAL MALEPATI",
-          "case_no": "CS/4751/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SAI PROJECTS AND SYSTEMS PVT LTD",
-          "case_no": "CS/4756/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "FRONTLINE CONTAINERS PVT LTD",
-          "case_no": "CS/4797/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SRI GIRI TRAVELS PVT LTD",
-          "case_no": "CS/4747/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "KUMAR IMPORTS AND EXPORTS, M KUMAR, JYOTHI M K",
-          "case_no": "CS/4812/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "M BHARATHKUMAR, M MANOHARAN, DURGA MOORTHY",
-          "case_no": "CS/4788/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "LUX STUDIO",
-          "case_no": "CS/4809/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "DAILY FOOD ENTERPRISES, FAIJUL HOQUE, FIROS BABU, IMRAN SHARIFF",
-          "case_no": "CS/4753/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "AISHWARIYA MEDICAL FOUNDATION, I TAMILSELVI, A G RAJAN",
-          "case_no": "CS/4733/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SAI GANESH DISTRIBUTORS, SUBBA LAKSHMAMMA, NARENDRA R",
-          "case_no": "CS/4764/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "STREET SMART MEDIA SOLUTIONS, SAVITHA B M, SHRUTHI T",
-          "case_no": "CS/4758/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "SRI HARINIBALA GARMENTS, K ANAND, K NIRMALA ANAND",
-          "case_no": "CS/4737/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "KEERTHI ENTERPRISES, K BARANIDHARAN, JEEVITHA J",
-          "case_no": "CS/4792/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "CHEQUE BOUNCE",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "Metropolitan Magistrate Court, Calcutta",
-          "litigant": "KESHARRIYA INC, ARAVIND KOTHARI, SUNITA K",
-          "case_no": "CS/4727/2020",
-          "default_date": null,
-          "date_of_judgement": "2021-11-08"
-        },
-        {
-          "type_of_financial_dispute": "LOAN RECOVERY",
-          "currency": null,
-          "amount_under_default": null,
-          "verdict": "OTHERS",
-          "court": "National Company Law Tribunal",
-          "litigant": "SINTEX PREFAB AND INFRA LIMITED",
-          "case_no": "262(AHM)2020",
-          "default_date": null,
-          "date_of_judgement": "2021-03-12"
+          "date_of_judgement": "2026-04-03"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
@@ -62843,6 +62077,39 @@
           "case_no": "NACT /2340/2022",
           "default_date": null,
           "date_of_judgement": "2026-03-27"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "DISALLOWED",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "JAGIR SINGH",
+          "case_no": "NACT /2903/2022",
+          "default_date": null,
+          "date_of_judgement": "2026-03-20"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "DISALLOWED",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "MAHA SINGH",
+          "case_no": "NACT /2899/2022",
+          "default_date": null,
+          "date_of_judgement": "2026-03-20"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "DISALLOWED",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "MAHESHBHAI CHELDAS PANCHAL",
+          "case_no": "NACT /4798/2022",
+          "default_date": null,
+          "date_of_judgement": "2026-03-20"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
@@ -63862,6 +63129,17 @@
           "amount_under_default": null,
           "verdict": "DISALLOWED",
           "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "M/S SRI GURU AGENCIES, G KUMAR",
+          "case_no": "C.C /11500/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-10-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "DISALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
           "litigant": "SRI RAJARAJESHWARI RICE TRADERS, MARIPAREDDY.B",
           "case_no": "C.C /1073/2022",
           "default_date": null,
@@ -64080,12 +63358,1068 @@
           "type_of_financial_dispute": "CHEQUE BOUNCE",
           "currency": null,
           "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "MUNIYANDI VITHYAKALA",
+          "case_no": "C.C /7209/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SEKAR JANAKRISHNAMOORTHI, SEKAR M, POONGODI S",
+          "case_no": "C.C /7216/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "MALLIKARJUNA N",
+          "case_no": "C.C /7208/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "PATRA ENTERPRISES, SANGRAM SUDHGANSU PATRA",
+          "case_no": "CC /40964/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "OCEANWHARF SHIPPING SERVICES PRIVATE LIMITED, AMEYA SATISH KARANDE",
+          "case_no": "CC /40767/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "MAA HARSIDDI PAINTS AND ELECTRIC - JITENDRA SINGH RAJPUT",
+          "case_no": "CC /138535/2023",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "BALRAM GUPTA",
+          "case_no": "CC /138594/2023",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "SNK CONCEPT DESIGNER PRIVATE LIMITED, JIGNESH HARIDAS JUTHANI",
+          "case_no": "CC /16557/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "NISARG APPLIANCES PRIVATE LIMITED",
+          "case_no": "CC /138265/2023",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "AQUARIUS H20 DYNAMICS PVT LTD, SANDIP RAMABHAI PATEL",
+          "case_no": "CC /16179/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "TANISHKA ENTERPRISES, ROHAN SUNIL DONGRE",
+          "case_no": "CC /16350/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "KISAN FARSHAN AND SPICES, PADMAJA HEMANTKUMAR SURVANSHI",
+          "case_no": "CC /71148/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "PARAKRAMSINH KANUBHA GOHIL",
+          "case_no": "CC /24290/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "KRISHNA PARLOUR, ASHISH AJITSINH PATEL, POOJA ASHISH PATEL",
+          "case_no": "CC /184177/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "JEEVAN PARADKAR",
+          "case_no": "CC /40524/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "ASHUTOSH SATISH NAVGIRE",
+          "case_no": "CC /3322/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "TILAK SACHIN THAKKER",
+          "case_no": "CC /4044/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "KALIM ABBU SHAIKH",
+          "case_no": "CC /3329/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "AKBAR ALI MOOSA ALI SANGRAM",
+          "case_no": "CC /40242/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "MAHADEV GOVIND KAMBLE",
+          "case_no": "CC /40234/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "RINKU MAYURKUMAR SHAH",
+          "case_no": "CC /4027/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "GOMTIBEN VINODBHAI PARMAR",
+          "case_no": "CC /3999/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "RISHISH SANTOSHKUMAR SHAKYAWAR",
+          "case_no": "CC /22983/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "ATUL SURESH JOSHI",
+          "case_no": "CC /40237/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "SWATI SANTOSH UBALE",
+          "case_no": "CC /40487/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "DAGDU SHANKAR KORADE",
+          "case_no": "CC /40497/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "TARKESHWAR SINGH",
+          "case_no": "CC /40350/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "SHREE IMITATION JEWELLERY, NILESH MAHADEO SHIGHVAN",
+          "case_no": "CC /69748/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "NIKITESH NITIN SHELAR",
+          "case_no": "CC /40597/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "INNOVINC ASPIRE INFRATECH SOLUTION PRIVATE LIMITED, RUTUJA PRASAD GUPTE, HARISH SHEENA POOJARI",
+          "case_no": "CC /155842/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-07-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "CHINTAMANI FABRICATION, GANESH DNYANDEV KORDE",
+          "case_no": "CC /16417/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-07-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "PANCHAGANGA MEDICALS, SHARVEEL DEEPAK JAWARE",
+          "case_no": "CC /22602/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-07-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "CIVIL COURT, AHMEDABAD",
+          "litigant": "ANEESH ENTERPRISE, BHAGVAN VINAYAK PHATARPEKAR, PREETI BHAGVAN PHATARPEKAR",
+          "case_no": "CC /18613/2024",
+          "default_date": null,
+          "date_of_judgement": "2025-06-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "1.Rochak Agro Food Products Pvt Ltd, 2. Mira Devi Choudhary, 3. Ghanshyam  Choudhury, 4.Suman  Choudhary",
+          "case_no": "MISC. CASES/1400720/2023",
+          "default_date": null,
+          "date_of_judgement": "2025-03-22"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "J N Robotic Automation Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804483/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-12-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "M/s. R S Ajit Singh And Co. (Automotives) Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804490/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-12-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Pushpak Car Rentals PVT. Ltd.",
+          "case_no": "MISC. CASES/1804201/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-12-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "The Next Automotive Era Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804404/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-12-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "M K Electricals, Nikhil Agrawal, Akhil Agrawal, Mohini Agrawal, Parul Agrawal",
+          "case_no": "MISC. CASES/1804249/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-12-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "District and Session Judge, South-West DWK",
+          "litigant": "M/S.SHALIN IMPEX P.LTD.",
+          "case_no": "Ct. Cases/39693/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-10-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Trend Setters Books Ltd.",
+          "case_no": "MISC. CASES/1804413/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Trend Setters Books Ltd.",
+          "case_no": "MISC. CASES/1804326/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Las Tronics Technology Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804198/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "M/s. Calix Life Sciences Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804343/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Oswal Motors Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804340/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Just Click Travels Pvt. Ltd.",
+          "case_no": "MISC. CASES/1804339/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Just Click Travels Pvt Ltd",
+          "case_no": "MISC. CASES/1804300/2019",
+          "default_date": null,
+          "date_of_judgement": "2024-09-28"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "METROPOLITAN MAGISTRATE COURT, AHMEDABAD",
+          "litigant": "MG BUILDCARE INFRATECH PVT LTD, MOHD GULSHAD BAHNA",
+          "case_no": "CC/24992/2024",
+          "default_date": null,
+          "date_of_judgement": "2024-09-14"
+        },
+        {
+          "type_of_financial_dispute": "LOAN RECOVERY",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "National Company Law Tribunal",
+          "litigant": "SEQUEL BUILDCON PRIVATE LIMITED",
+          "case_no": "C.P. (IB) - 558/2022",
+          "default_date": null,
+          "date_of_judgement": "2024-06-13"
+        },
+        {
+          "type_of_financial_dispute": "RECOVERY FROM GOODS AND SERVICES",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "National Company Law Tribunal",
+          "litigant": "SEQUEL BUILDCON PRIVATE LIMITED",
+          "case_no": "558(ND)2022",
+          "default_date": null,
+          "date_of_judgement": "2024-06-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Metropolitan Magistrate, South-East , Saket",
+          "litigant": "CHARBHUJA ENTERPRISES, REKHA REKHA, KIRAN KUMAR",
+          "case_no": "CC NI ACT /1333/2022",
+          "default_date": null,
+          "date_of_judgement": "2024-04-18"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "SIDDHANT",
+          "case_no": "NACT /104011/2023",
+          "default_date": null,
+          "date_of_judgement": "2024-03-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "BURGULA",
+          "case_no": "NACT /98304/2023",
+          "default_date": null,
+          "date_of_judgement": "2024-03-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "VISHNU OIL MILL PVT LTD",
+          "case_no": "SUMMONS  CASES SS/1408710/2022",
+          "default_date": null,
+          "date_of_judgement": "2024-03-03"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Sri Kausthub Motors Pvt Ltd, Bala Reddy Sanjeeva Reddy  Bharathi, Krishnamurthy Arun Kumar",
+          "case_no": "MISC. CASES/1400602/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-12-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "THANGJAM",
+          "case_no": "NACT /83869/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-12-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "ANJALI DHIR",
+          "case_no": "NACT /7430/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-12-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "MOURYA SARITHA",
+          "case_no": "NACT /95038/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-12-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Gurugram",
+          "litigant": "LALITHMOHAN",
+          "case_no": "NACT /88515/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-12-09"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "GHIBELLINES SECURITY SOLUTIONS LIMITED, GAURAV KISHORE BHARTIYA, PRASHANT  TOMAR, MINAKASHI  SINGH",
+          "case_no": "CS/74391/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-11-01"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "INDUS GARTEX PRIVATE LIMITED, SHYAM KUMAR HARSHA, REETA  HARSHA",
+          "case_no": "CS/101745/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-10-30"
+        },
+        {
+          "type_of_financial_dispute": "SARFAESI",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Metropolitan Magistrate, West, THC",
+          "litigant": "GOTT INTER CON PVT LTD",
+          "case_no": "Ct. Cases/1053/2023",
+          "default_date": null,
+          "date_of_judgement": "2023-09-15"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "SRI KAUSTHUB MOTORS PVT LTD",
+          "case_no": "SUMMONS  CASES SS/1408703/2022",
+          "default_date": null,
+          "date_of_judgement": "2023-09-09"
+        },
+        {
+          "type_of_financial_dispute": "SARFAESI",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Debts Recovery Tribunal",
+          "litigant": "ADITYA BIRLA FINANCE LIMITED",
+          "case_no": "SA/431/2019",
+          "default_date": null,
+          "date_of_judgement": "2023-08-04"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "ANIL KUMAR N",
+          "case_no": "NACT /2111/2022",
+          "default_date": null,
+          "date_of_judgement": "2023-06-05"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Additional Metropolitan Magistrate, Girgaon, Mumbai",
+          "litigant": "Jai Balaji Fashion",
+          "case_no": "MISC. CASES/1402032/2022",
+          "default_date": null,
+          "date_of_judgement": "2023-04-30"
+        },
+        {
+          "type_of_financial_dispute": "SARFAESI",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Debts Recovery Tribunal",
+          "litigant": "ADITYA BIRLA FINANCE LIMITED and Others.",
+          "case_no": "SA/604/2022",
+          "default_date": null,
+          "date_of_judgement": "2023-02-02"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SRI VINAYAGA TRADERS, R YUVARANI, T VIMAL",
+          "case_no": "CS /101044/2022",
+          "default_date": null,
+          "date_of_judgement": "2023-01-30"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Metropolitan Magistrate, South-East , Saket",
+          "litigant": "KOMAL TEA COMPANY, KAILASH, SUMESH DEVI, KAILASH CHAND DANGI",
+          "case_no": "CC NI ACT /1388/2022",
+          "default_date": null,
+          "date_of_judgement": "2022-11-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "JALDHARA AGRO AND MACHINERY",
+          "case_no": "NACT /5818/2022",
+          "default_date": null,
+          "date_of_judgement": "2022-09-23"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "B.D.S. PROJECTS",
+          "case_no": "NACT /3236/2022",
+          "default_date": null,
+          "date_of_judgement": "2022-08-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Chief Judicial Magistrate, Ambala",
+          "litigant": "ANANT BHARDWAJ",
+          "case_no": "NACT /587/2022",
+          "default_date": null,
+          "date_of_judgement": "2022-08-12"
+        },
+        {
+          "type_of_financial_dispute": "LOAN RECOVERY",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "National Company Law Tribunal",
+          "litigant": "Sintex Prefab and Infra Ltd",
+          "case_no": "CP(IB)262of2020",
+          "default_date": null,
+          "date_of_judgement": "2022-03-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "ELECTROMAX MARKETING PVT LTD, PRAVESH BAWEJA, PRATEEK BAWEJA",
+          "case_no": "CS/4384/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-15"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SRI BALAJI CORRUBOXES AND PAPERS PVT LTD",
+          "case_no": "CS/4730/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "KARTHIK ENTERPRISES, MALEPATI VIJAYA BABU, MADHURAMBAL MALEPATI",
+          "case_no": "CS/4751/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SAI PROJECTS AND SYSTEMS PVT LTD",
+          "case_no": "CS/4756/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "FRONTLINE CONTAINERS PVT LTD",
+          "case_no": "CS/4797/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SRI GIRI TRAVELS PVT LTD",
+          "case_no": "CS/4747/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "KUMAR IMPORTS AND EXPORTS, M KUMAR, JYOTHI M K",
+          "case_no": "CS/4812/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "M BHARATHKUMAR, M MANOHARAN, DURGA MOORTHY",
+          "case_no": "CS/4788/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "LUX STUDIO",
+          "case_no": "CS/4809/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "DAILY FOOD ENTERPRISES, FAIJUL HOQUE, FIROS BABU, IMRAN SHARIFF",
+          "case_no": "CS/4753/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "AISHWARIYA MEDICAL FOUNDATION, I TAMILSELVI, A G RAJAN",
+          "case_no": "CS/4733/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SAI GANESH DISTRIBUTORS, SUBBA LAKSHMAMMA, NARENDRA R",
+          "case_no": "CS/4764/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "STREET SMART MEDIA SOLUTIONS, SAVITHA B M, SHRUTHI T",
+          "case_no": "CS/4758/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "SRI HARINIBALA GARMENTS, K ANAND, K NIRMALA ANAND",
+          "case_no": "CS/4737/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "KEERTHI ENTERPRISES, K BARANIDHARAN, JEEVITHA J",
+          "case_no": "CS/4792/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "Metropolitan Magistrate Court, Calcutta",
+          "litigant": "KESHARRIYA INC, ARAVIND KOTHARI, SUNITA K",
+          "case_no": "CS/4727/2020",
+          "default_date": null,
+          "date_of_judgement": "2021-11-08"
+        },
+        {
+          "type_of_financial_dispute": "LOAN RECOVERY",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "OTHERS",
+          "court": "National Company Law Tribunal",
+          "litigant": "SINTEX PREFAB AND INFRA LIMITED",
+          "case_no": "262(AHM)2020",
+          "default_date": null,
+          "date_of_judgement": "2021-03-12"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
           "verdict": "ALLOWED",
           "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
           "litigant": "MOHAN S H, LIKHITHAA M",
           "case_no": "C.C /12304/2024",
           "default_date": null,
           "date_of_judgement": "2026-03-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SELVAMANIYAN MARIMUTHU",
+          "case_no": "C.C /14106/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "AMUTHA MANOHARAN",
+          "case_no": "C.C /14112/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "KRISHNAPANDIAN BALUSAMY",
+          "case_no": "C.C /14110/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "J ROOSEWELT",
+          "case_no": "C.C /14107/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-03-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "ANGAMUTHU TEXTILES, SHANMUGASUNDARAM UMAMAHESWARI, SHANMUGASUNDARAM ANGAMUTHU",
+          "case_no": "C.C /14339/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-02-10"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "DHISHEGHA RAVICHANDRAN",
+          "case_no": "C.C /14460/2025",
+          "default_date": null,
+          "date_of_judgement": "2026-02-10"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",
@@ -65687,6 +66021,83 @@
           "currency": null,
           "amount_under_default": null,
           "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "TOOLTEC ENGINEERING, AFSALKHAN K V, HISANA FATHIMA F",
+          "case_no": "C.C /14333/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "KCM SRI BALAJI FURNITORES AND ELECTRONICS, MANIMEGALAI GOVINDARAJ, SUDHAKAR V RAMANUJAM",
+          "case_no": "C.C /14331/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SHABEER MEETHALE PARAKKAL",
+          "case_no": "C.C /6564/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SAI TELESERVICES, RAJA RAJESWARI",
+          "case_no": "C.C /14343/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "THIMMARAYAPPA SAGAR",
+          "case_no": "C.C /14475/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SUNITHA INDUSTRIES, MANDA MAHESH",
+          "case_no": "C.C /19294/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "SRI LAKSHMI SRINIVASA TRADERS, GNANA KRISHNA REDDY MAMANDUR, SARASWATHI MAMUDURU",
+          "case_no": "C.C /19292/2025",
+          "default_date": null,
+          "date_of_judgement": "2025-12-13"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
           "court": "Metropolitan Magistrate Court, Calcutta",
           "litigant": "LET US MAKE HEALTHY EARTH SOLUTIONS, HOSAHUDYA SRINIVASAIAH PRASAD",
           "case_no": "CS /122221/2025",
@@ -66176,6 +66587,17 @@
           "case_no": "CS /4279/2023",
           "default_date": null,
           "date_of_judgement": "2024-08-14"
+        },
+        {
+          "type_of_financial_dispute": "CHEQUE BOUNCE",
+          "currency": null,
+          "amount_under_default": null,
+          "verdict": "ALLOWED",
+          "court": "CHIEF JUDGE, COURT OF SMALL CAUSES, BENGALURU",
+          "litigant": "AERO STAINLESS STEEL, SANTHOSH G, JISHA R",
+          "case_no": "P.C.R. /12883/2024",
+          "default_date": null,
+          "date_of_judgement": "2024-07-13"
         },
         {
           "type_of_financial_dispute": "CHEQUE BOUNCE",

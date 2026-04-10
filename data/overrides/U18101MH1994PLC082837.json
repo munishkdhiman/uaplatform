@@ -1,0 +1,98 @@
+{
+  "description": {
+    "desc_thousand_char": "GINI & JONY LIMITED is a Public Limited Indian Non-Government Company, incorporated on November 11, 1994, in Maharashtra. The company operates within the consumer products industry, with a core focus on manufacturing. Its primary business involves the design, production, retail, and sale of a diverse range of products tailored for children. This includes kids' apparel, covering various clothing items, as well as accessories and footwear. The company's operations span the entire value chain from manufacturing to direct sales, indicating a vertically integrated or partially integrated business model. Headquartered in Mumbai, Maharashtra, GINI & JONY LIMITED has been active in the Indian market for several decades, establishing its brand in the competitive children's wear and accessories segment. Its business model likely involves a network of retail stores, possibly a mix of company-owned and franchised outlets, alongside potential online sales channels, to reach its target consumer base across India. The company's long-standing presence suggests a sustained effort in product development and market penetration within the children's fashion sector.",
+    "desc_hundred_char": "GINI & JONY LIMITED manufactures, retails, and sells kids' apparel, accessories, and footwear.",
+    "desc_five_hundred_char": "GINI & JONY LIMITED is an Indian Public Limited Non-Government Company incorporated in Maharashtra on November 11, 1994. The company operates in the consumer products manufacturing sector, primarily focusing on the kids' segment. Its business activities encompass the manufacturing, retailing, and selling of a range of products including apparel, accessories, and footwear specifically designed for children. Headquartered in Mumbai, Maharashtra, GINI & JONY LIMITED has established its presence in the market as a player in the children's fashion and accessories industry."
+  },
+  "ai_swot": {
+    "strengths": [
+      "Long-standing presence and established brand in the children's wear and accessories segment since 1994.",
+      "Vertically integrated or partially integrated business model covering design, production, retail, and sales.",
+      "Healthy Net Margin of 5.6% and Return on Equity (ROE) of 12.2%.",
+      "Low Debt-to-Equity (D/E) Ratio of 0.58, indicating prudent financial leverage."
+    ],
+    "weaknesses": [
+      "Small operational scale with Revenue between 50 and 250 Cr and Profit between 1 and 5 Cr.",
+      "Low employee count (Upto 100) which might limit scalability and operational capacity.",
+      "Presence of Bureau Defaults, indicating past credit payment issues.",
+      "Pending Cases, suggesting ongoing legal or regulatory challenges.",
+      "GST Delay and EPF Delay, indicating potential issues with compliance and operational efficiency."
+    ],
+    "opportunities": [
+      "Expansion of retail network (company-owned, franchised, and online) to reach a wider consumer base across India.",
+      "Diversification of product range within children's consumer products beyond apparel, accessories, and footwear.",
+      "Leveraging brand legacy to capture a larger share of the growing Indian children's fashion market."
+    ],
+    "threats": [
+      "Intense competition from established and emerging players in the children's wear and accessories segment.",
+      "Reputational damage and financial penalties due to Bureau Defaults, Pending Cases, GST Delay, and EPF Delay.",
+      "Economic downturns impacting consumer spending on discretionary items like children's fashion.",
+      "Operational risks associated with managing a vertically integrated model at a relatively small scale."
+    ],
+    "generatedAt": "2026-04-09T05:52:50.898Z"
+  },
+  "ai_astro": {
+    "sign": "Scorpio",
+    "tagline": "GINI & JONY LIMITED (Incorporated November 1994)",
+    "insight": "Oh, a Scorpio company! With those default 'secrets,' it seems GINI & JONY have been playing a bit too close to the financial edge. Perhaps a new moon ritual involving balancing the books and fewer dramatic revenue plunges is in order.",
+    "generatedAt": "2026-04-09T05:52:58.936Z"
+  },
+  "ai_news": [
+    {
+      "title": "Google News",
+      "link": "https://news.google.com/",
+      "publishedAt": "Tue, 23 Dec 2025 08:00:00 GMT",
+      "sentiment": "Neutral"
+    },
+    {
+      "title": "Suditi Industries to raise ₹58.9 crore to scale Gini &amp; Jony retail push - ET Retail",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNblNZZl83aXdnVlNZSDk5dWVxckpmWGxKQUo4Z2x0YWo4WXd3amtfdnl4ZTVrcEV2MHFvT0puazFMOTNQX0tud1N2M1pIbXNHbURzWUQxbnN2UWgzbEFCTkN6NGVRTTZuazdhRjdNLWhuVmVhSjFPNjZTR3o4UDVvVFo1MnU4YlctMjVJa21DbUlMaXVZVFpULTlTaVpzYzk4N0VFVXZMUnZZSGxXY2ZQaGdtUmRmRlE3QmFKTzk2ZzFndks2MTBTQzM1cU5zR1YxU3JqUGJGbU9XQnhLbVIzUlU1ejYtTGotYXhz?oc=5",
+      "publishedAt": "Wed, 08 Oct 2025 07:00:00 GMT",
+      "sentiment": "Positive"
+    },
+    {
+      "title": "India's Suditi Industries to raise Rs 58.87 crore to expand Gini &amp; Jony - FashionNetwork - The World's Fashion Business News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkE3S1JGTHBjbzlwQ1JqeWZNRE9GaktTRTNBeWNhX1lMZENMX3hKTFJDRXdHZl82Sk1uUGhfU2tqWXhUUlVta0xuM2tMem9pNkxjNjBnUmhYQVgxVVNRUHF4elQ2WDZPYi1scXJyQlgycHhQbHJDUjM0WGRBWG1QYUs1R2dWekFIbi1jclY3QzdzOFNHWkl0RGdDWms3QXNSVUlrY29ic3lSa1NacmVlY0FkV2VfTml3?oc=5",
+      "publishedAt": "Tue, 07 Oct 2025 07:00:00 GMT",
+      "sentiment": "Positive"
+    },
+    {
+      "title": "Gini &amp; Jony Collaborates with Unicommerce to Expand Online Reach - SMEStreet",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTi1Ja3ZENUstMTlRR0d1TnhDTWNBWHhoeE9ISUVlaGlmWFg1dWVmWDNpU2hyU2lwdXpIbWZCb0R3RWwtYkhramxMMDNRSGxlek45UVhxTDdPUHFOaDZkUlB6YzZpZXItQjkwd3FZWmNCU0x2bTI1U1NnRTVBWDRiVWRLdkVycU1aejNUeU1fTzJoMDdGNFAzTEpfSXdnQUhkeWfSAaIBQVVfeXFMUE4tSWt2RDVLLTE5UUdHdU54Q01jQVh4aHhPSElFZWhpZlhYNXVlZlgzaVNoclNpcHV6SG1mQm9Ed0VsLWJIa2psTDAzUUhsZXpOOVFYcUw3T1BxTmg2ZFJQemM2aWVyLUI5MHdxWVpjQlNMdm0yNVNTZ0U1QVg0YlVkS3ZFcnFNWnozVHlNX08yaDA3RjRQM0xKX0l3Z0FIZHln?oc=5",
+      "publishedAt": "Tue, 07 Oct 2025 07:00:00 GMT",
+      "sentiment": "Positive"
+    },
+    {
+      "title": "Gini &amp; Jony partners with Unicommerce to scale its digital biz - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMFZXT3ZvcWVBZnZtWElJckF4eVBDSDhsdS1lSGxCRDRyVlVEdUYzTkVKd2R3aVlRcjZXRW5FQ2hYLVpuWlpwOWpDbV9sZFNHR25wZmx5TkV0RWdBMHpUeW5WMFVHMTNqc3JGbGVtSWh2Y2VWZTZNVWtZWjU0ZEhVbXhaV2dVVXlXTFgtMFg4NmotVWJaODg3LXo3QVpWOElhNVViSWt1b3JIb3RPVVhMaFVfM1JXYlNPWW96SlVwX3J6XzNHU1VFZ0VteHdEeExzR2JRR0N4UjF1Z9IB3wFBVV95cUxNNDdiM1d4WkxjYlZUdFluZXZwS2h4UWM1MXdhRTJJZmxYbzE2dUM3S3g0OEdYRVB5Z0Z2Q3pTZXRHTEpJelhId0lidFdOYXNUbUVRcEZCNWw3VmZIUm5wQU5xUWRTUGRFNGNEM2ZvSk04cDhsdWc4bUhwdDV4OEhDT2VBY1dQU3FFYmt2OEhKRUtiX0owQ0FFc091dXR1VFJiN3lFVEJMaElPWTVlMHFXd3dIVmhxMDM1R04wTHE2WHhBLUFTaldneEpNNmpSVFFCeDZSNmtFMGhqaWFaX1Yw?oc=5",
+      "publishedAt": "Tue, 07 Oct 2025 07:00:00 GMT",
+      "sentiment": "Positive"
+    },
+    {
+      "title": "Gini &amp; Jony Strengthens Digital Presence Across India - Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeXpfTWZSQS1RMFowUHJiMUtEN2pLQlU1dTI1SC1Tb3dCTGt1Y19wbk1SZmtKcU9jS1hja0lhXzE0eUJlOFhnNFUxZUkwV3RsT1psVy1DTFBpbVIxbTFSR0pweEhUSC10NG9DenE0NjE2YWx2ZUZ4SEYwQmk3NmJoRERXbV9Bck9GMFhFTUNpcTd0UUhFVEZpZTFWczNLSGozbXo5bHNTT1k?oc=5",
+      "publishedAt": "Sun, 02 Nov 2025 01:27:33 GMT",
+      "sentiment": "Positive"
+    }
+  ],
+  "ai_ipo": {
+    "ipoStatus": "No DRHP",
+    "filingDate": null,
+    "statusContext": "GINI & JONY LIMITED has no IPO filing on record, indicating it is not currently pursuing a public listing.",
+    "drhpSummary": "GINI & JONY LIMITED is an established Indian children's apparel and accessories manufacturer with a long operating history since 1994. The company focuses on design, production, retail, and sale of kids' wear, footwear, and accessories, operating primarily in Maharashtra.",
+    "keyHighlights": [
+      "The company has a long-standing presence in the Indian children's wear market since 1994.",
+      "It operates a vertically integrated or partially integrated business model from manufacturing to sales.",
+      "The company reported a positive PAT of ₹4.47 Cr with a net margin of 5.6% in FY23."
+    ],
+    "watchPoints": [
+      "The company has reported bureau defaults and pending cases, indicating potential operational or financial challenges.",
+      "There are reported delays in GST and EPF payments, suggesting compliance issues.",
+      "The company's employee count is relatively low (Upto 100) for a manufacturing and retail operation of its scale."
+    ],
+    "investorVerdict": "MEDIUM TERM - The company shows potential in a growing market but significant red flags regarding compliance and defaults need to be addressed before considering an IPO.",
+    "ipoReadinessScore": 4,
+    "sebiUrl": null,
+    "generatedAt": "2026-04-09T18:40:25.355Z"
+  }
+}

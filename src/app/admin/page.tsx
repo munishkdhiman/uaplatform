@@ -1,441 +1,168 @@
 'use client';
-import { useState, useEffect, useCallback, useRef } from 'react';
+
+import React, { useEffect, useState } from 'react';
 import { useSession } from 'next-auth/react';
 import { useRouter } from 'next/navigation';
-import styles from './page.module.css';
+import {
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend,
+  Filler
+} from 'chart.js';
+import { Line, Bar } from 'react-chartjs-2';
 
-interface CompanyRow {
-  cin: string;
-  name: string | null;
-  classification: string | null;
-  exists: boolean;
-  size: number;
-  lastModified: string | null;
-  hasSummary: boolean;
-}
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  PointElement,
+  LineElement,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend,
+  Filler
+);
 
-interface AdminData {
-  total: number;
-  pulled: number;
-  pending: number;
-  summaries: number;
-  companies: CompanyRow[];
-}
-
-export default function AdminPage() {
+export default function AdminDashboard() {
   const { data: session, status } = useSession();
   const router = useRouter();
-  const [data, setData] = useState<AdminData | null>(null);
+  const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
-  const [batchRunning, setBatchRunning] = useState(false);
-  const [batchLogs, setBatchLogs] = useState<string[]>([]);
-  const [pullingCin, setPullingCin] = useState<string | null>(null);
-  const [summarizingCin, setSummarizingCin] = useState<string | null>(null);
-  const logRef = useRef<HTMLDivElement>(null);
 
-  // Redirect non-admins
   useEffect(() => {
-    if (status === 'loading') return;
-    if (!session?.user || session.user.role !== 'admin') {
+    if (status === 'unauthenticated' || (session && session.user.role !== 'admin')) {
       router.replace('/login');
-    }
-  }, [session, status, router]);
-
-  // Fetch companies
-  const fetchData = useCallback(async () => {
-    try {
-      const res = await fetch('/api/admin/companies');
-      if (res.ok) {
-        const json = await res.json();
-        setData(json);
-      }
-    } catch (err) {
-      console.error('Failed to fetch admin data:', err);
-    } finally {
-      setLoading(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    if (session?.user?.role === 'admin') fetchData();
-  }, [session, fetchData]);
-
-  // Auto-scroll logs
-  useEffect(() => {
-    if (logRef.current) {
-      logRef.current.scrollTop = logRef.current.scrollHeight;
-    }
-  }, [batchLogs]);
-
-  // Pull single company (with override-aware confirm)
-  async function pullCompany(cin: string) {
-    setPullingCin(cin);
-    try {
-      // First attempt — server returns 409 if override exists
-      let res = await fetch('/api/admin/pull-company', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ cin }),
-      });
-      let json = await res.json();
-
-      // Handle override warning — ask admin to confirm
-      if (res.status === 409 && json.warning) {
-        const confirmed = confirm(`${json.message}\n\nProceed with re-pull? (Manual overrides will be preserved)`);
-        if (!confirmed) { setPullingCin(null); return; }
-        // Re-send with force=true
-        res = await fetch('/api/admin/pull-company', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ cin, force: true }),
-        });
-        json = await res.json();
-      }
-
-      if (json.success) {
-        setBatchLogs((prev) => [...prev, `✅ Pulled: ${json.companyName} (${cin})${json.overridePreserved ? ' [override preserved]' : ''}`]);
-      } else {
-        setBatchLogs((prev) => [...prev, `❌ Failed ${cin}: ${json.error}`]);
-      }
-      await fetchData();
-    } catch (err) {
-      setBatchLogs((prev) => [...prev, `❌ Error pulling ${cin}: ${err}`]);
-    } finally {
-      setPullingCin(null);
-    }
-  }
-
-  // Generate AI summary
-  async function generateSummary(cin: string) {
-    setSummarizingCin(cin);
-    try {
-      const res = await fetch('/api/admin/generate-summary', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ cin }),
-      });
-      const json = await res.json();
-      if (json.success) {
-        setBatchLogs((prev) => [...prev, `🤖 AI Summary generated for ${cin}`]);
-      } else {
-        setBatchLogs((prev) => [...prev, `❌ AI failed ${cin}: ${json.error}`]);
-      }
-      await fetchData();
-    } catch (err) {
-      setBatchLogs((prev) => [...prev, `❌ AI error ${cin}: ${err}`]);
-    } finally {
-      setSummarizingCin(null);
-    }
-  }
-
-  // Delete company
-  async function deleteCompany(cin: string) {
-    if (!confirm(`Delete all data for ${cin}?`)) return;
-    try {
-      await fetch('/api/admin/delete-company', {
-        method: 'DELETE',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ cin }),
-      });
-      setBatchLogs((prev) => [...prev, `🗑️ Deleted: ${cin}`]);
-      await fetchData();
-    } catch (err) {
-      setBatchLogs((prev) => [...prev, `❌ Delete error: ${err}`]);
-    }
-  }
-
-  // Batch pull all
-  async function startBatchPull() {
-    if (batchRunning) return;
-    setBatchRunning(true);
-    setBatchLogs((prev) => [...prev, '🚀 Starting batch pull...']);
-
-    try {
-      const res = await fetch('/api/admin/pull-all', { method: 'POST' });
-      const reader = res.body?.getReader();
-      const decoder = new TextDecoder();
-
-      if (!reader) {
-        setBatchLogs((prev) => [...prev, '❌ Failed to start SSE stream']);
-        setBatchRunning(false);
-        return;
-      }
-
-      let buffer = '';
-
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split('\n\n');
-        buffer = lines.pop() ?? '';
-
-        for (const line of lines) {
-          if (line.startsWith('data: ')) {
-            try {
-              const event = JSON.parse(line.slice(6));
-              setBatchLogs((prev) => [...prev, event.message]);
-              if (event.type === 'complete') {
-                await fetchData();
-              }
-            } catch {
-              // Skip parse errors
-            }
-          }
-        }
-      }
-    } catch (err) {
-      setBatchLogs((prev) => [...prev, `❌ Batch error: ${err}`]);
-    } finally {
-      setBatchRunning(false);
-      await fetchData();
-    }
-  }
-
-  // Batch generate all summaries
-  async function startBatchSummaries() {
-    if (!data) return;
-    const pulled = data.companies.filter((c) => c.exists && !c.hasSummary);
-    if (pulled.length === 0) {
-      setBatchLogs((prev) => [...prev, 'ℹ️ All pulled companies already have summaries.']);
       return;
     }
 
-    setBatchRunning(true);
-    setBatchLogs((prev) => [...prev, `🤖 Generating AI summaries for ${pulled.length} companies...`]);
-
-    for (const company of pulled) {
-      setSummarizingCin(company.cin);
-      try {
-        const res = await fetch('/api/admin/generate-summary', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ cin: company.cin }),
-        });
-        const json = await res.json();
-        if (json.success) {
-          setBatchLogs((prev) => [...prev, `✅ AI: ${company.name ?? company.cin}`]);
-        } else {
-          setBatchLogs((prev) => [...prev, `❌ AI failed: ${company.cin} — ${json.error}`]);
-        }
-      } catch (err) {
-        setBatchLogs((prev) => [...prev, `❌ AI error: ${company.cin} — ${err}`]);
-      }
-      // 2s delay between AI calls
-      await new Promise((r) => setTimeout(r, 2000));
+    if (session) {
+      fetch('/api/admin/analytics')
+        .then(res => res.json())
+        .then(json => {
+           setData(json);
+           setLoading(false);
+        })
+        .catch(console.error);
     }
+  }, [session, status, router]);
 
-    setSummarizingCin(null);
-    setBatchRunning(false);
-    await fetchData();
-    setBatchLogs((prev) => [...prev, '✅ Batch AI summaries complete.']);
-  }
+  if (loading || !data) return <div style={{ padding: '32px' }}>Loading analytics...</div>;
+  if (data.error) return <div style={{ padding: '32px', color: 'red' }}>Error loading data: {data.error}</div>;
 
-  if (status === 'loading' || loading) {
-    return (
-      <div className={styles.page}>
-        <div className={styles.loadingState}>Loading admin panel...</div>
-      </div>
-    );
-  }
+  const kpiData = [
+    { label: 'Total Views (7d)', value: (data.kpis?.totalViews || 0).toLocaleString(), trend: 'Live', positive: true },
+    { label: 'Unique Users', value: (data.kpis?.uniqueUsers || 0).toLocaleString(), trend: 'Active', positive: true },
+    { label: 'Most Visited Tab', value: data.kpis?.mostVisitedTab || 'None', trend: `${data.kpis?.topTabViews || 0} views`, positive: true },
+  ];
 
-  if (!session?.user || session.user.role !== 'admin') {
-    return null;
-  }
-
-  const formatSize = (bytes: number) => {
-    if (bytes === 0) return '—';
-    if (bytes < 1024) return `${bytes} B`;
-    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
-    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+  const trafficChartData = {
+    labels: data.traffic?.labels || [],
+    datasets: [{
+      label: 'Platform Page Views',
+      data: data.traffic?.values || [],
+      borderColor: '#5b47c0',
+      backgroundColor: 'rgba(91, 71, 192, 0.15)',
+      fill: true,
+      tension: 0.4
+    }]
   };
 
-  const formatDate = (date: string | null) => {
-    if (!date) return '—';
-    return new Date(date).toLocaleDateString('en-IN', {
-      day: 'numeric',
-      month: 'short',
-      hour: '2-digit',
-      minute: '2-digit',
-    });
+  const topCompaniesData = {
+    labels: (data.topCompanies || []).map((c: any) => c.label),
+    datasets: [{
+      label: 'Views (7d)',
+      data: (data.topCompanies || []).map((c: any) => c.views),
+      backgroundColor: 'rgba(0, 188, 212, 0.8)',
+      borderRadius: 4,
+    }]
   };
 
   return (
-    <div className={styles.page}>
-      {/* Header */}
-      <div className={styles.header}>
+    <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <header style={{ marginBottom: '32px', display: 'flex', justifyContent: 'space-between' }}>
         <div>
-          <h1 className={styles.title}>
-            <span className={styles.adminBadge}>ADMIN</span>
-            Data Management Console
-          </h1>
-          <p className={styles.subtitle}>
-            Pull company data from Probe42 API, generate AI reports, and manage the platform dataset.
-          </p>
+           <h1 style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--color-ink)', marginBottom: '8px' }}>Analytics Dashboard</h1>
+           <p style={{ color: 'var(--color-slate)', fontSize: '0.95rem' }}>Monitor platform traffic, tab engagement, and active viewing sessions.</p>
+        </div>
+        <div>
+           <button onClick={() => window.location.reload()} style={{ background: 'var(--color-primary)', color: '#fff', border: 'none', padding: '8px 16px', borderRadius: '4px', cursor: 'pointer', fontWeight: 600 }}>Refresh Data</button>
+        </div>
+      </header>
+
+      {/* KPI Cards */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginBottom: '32px' }}>
+        {kpiData.map((kpi, i) => (
+          <div key={i} style={{ background: 'var(--color-bg-primary)', padding: '24px', borderRadius: 'var(--radius-md)', border: '1px solid var(--color-border)' }}>
+            <p style={{ margin: '0 0 8px 0', fontSize: '0.85rem', color: 'var(--color-slate)', fontWeight: 600, textTransform: 'uppercase' }}>{kpi.label}</p>
+            <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between' }}>
+              <span style={{ fontSize: '1.8rem', fontWeight: 700, color: 'var(--color-ink)' }}>{kpi.value}</span>
+              <span style={{ fontSize: '0.85rem', fontWeight: 600, color: kpi.positive ? 'var(--color-success)' : 'var(--color-danger)' }}>{kpi.trend}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Charts Grid */}
+      <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: '24px', marginBottom: '32px' }}>
+        <div style={{ background: 'var(--color-bg-primary)', padding: '24px', borderRadius: 'var(--radius-md)', border: '1px solid var(--color-border)' }}>
+          <h3 style={{ margin: '0 0 20px 0', fontSize: '1rem', color: 'var(--color-ink)' }}>Platform Traffic (7 Days)</h3>
+          <div style={{ height: '280px' }}>
+            <Line data={trafficChartData} options={{ maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, ticks: { stepSize: 1 } } } }} />
+          </div>
+        </div>
+
+        <div style={{ background: 'var(--color-bg-primary)', padding: '24px', borderRadius: 'var(--radius-md)', border: '1px solid var(--color-border)' }}>
+          <h3 style={{ margin: '0 0 20px 0', fontSize: '1rem', color: 'var(--color-ink)' }}>Top Viewed Companies</h3>
+          <div style={{ height: '280px' }}>
+            {(data.topCompanies || []).length > 0 ? (
+               <Bar data={topCompaniesData} options={{ maintainAspectRatio: false, indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { ticks: { stepSize: 1 } } } }} />
+            ) : (
+               <div style={{ padding: '40px', textAlign: 'center', color: 'var(--color-slate)' }}>No views logged yet.</div>
+            )}
+          </div>
         </div>
       </div>
 
-      {/* Stats */}
-      {data && (
-        <div className={styles.statsGrid}>
-          <div className={styles.statCard}>
-            <span className={styles.statValue}>{data.total}</span>
-            <span className={styles.statLabel}>Master CINs</span>
-          </div>
-          <div className={`${styles.statCard} ${styles.statSuccess}`}>
-            <span className={styles.statValue}>{data.pulled}</span>
-            <span className={styles.statLabel}>Pulled</span>
-          </div>
-          <div className={`${styles.statCard} ${styles.statWarning}`}>
-            <span className={styles.statValue}>{data.pending}</span>
-            <span className={styles.statLabel}>Pending</span>
-          </div>
-          <div className={`${styles.statCard} ${styles.statAccent}`}>
-            <span className={styles.statValue}>{data.summaries}</span>
-            <span className={styles.statLabel}>AI Summaries</span>
-          </div>
+      {/* User Activity Table */}
+      <div style={{ background: 'var(--color-bg-primary)', borderRadius: 'var(--radius-md)', border: '1px solid var(--color-border)', overflow: 'hidden' }}>
+        <div style={{ padding: '20px 24px', borderBottom: '1px solid var(--color-border)' }}>
+          <h3 style={{ margin: 0, fontSize: '1rem', color: 'var(--color-ink)' }}>Live Company Views (Audit Log)</h3>
         </div>
-      )}
-
-      {/* Action Buttons */}
-      <div className={styles.actionBar}>
-        <button
-          className={styles.batchBtn}
-          onClick={startBatchPull}
-          disabled={batchRunning}
-        >
-          {batchRunning ? '⏳ Processing...' : '📥 Pull All Companies'}
-        </button>
-        <button
-          className={styles.batchBtnAI}
-          onClick={startBatchSummaries}
-          disabled={batchRunning}
-        >
-          {batchRunning ? '⏳ Processing...' : '🤖 Generate All AI Summaries'}
-        </button>
-        <button className={styles.refreshBtn} onClick={fetchData} disabled={loading}>
-          🔄 Refresh
-        </button>
-      </div>
-
-      {/* Live Log */}
-      {batchLogs.length > 0 && (
-        <div className={styles.logPanel}>
-          <div className={styles.logHeader}>
-            <h3>📋 Activity Log</h3>
-            <button className={styles.logClear} onClick={() => setBatchLogs([])}>Clear</button>
-          </div>
-          <div className={styles.logBody} ref={logRef}>
-            {batchLogs.map((log, i) => (
-              <div key={i} className={styles.logLine}>{log}</div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Company Table */}
-      {data && (
-        <div className={styles.tableWrap}>
-          <table className={styles.table}>
-            <thead>
-              <tr>
-                <th>#</th>
-                <th>CIN</th>
-                <th>Company</th>
-                <th>Sector</th>
-                <th>Status</th>
-                <th>Size</th>
-                <th>Last Pull</th>
-                <th>AI</th>
-                <th>Override</th>
-                <th>Actions</th>
+        <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.9rem' }}>
+          <thead>
+            <tr style={{ background: 'var(--color-bg-secondary)' }}>
+              <th style={{ padding: '12px 24px', color: 'var(--color-slate)', fontWeight: 600 }}>User / Email</th>
+              <th style={{ padding: '12px 24px', color: 'var(--color-slate)', fontWeight: 600 }}>Target Company</th>
+              <th style={{ padding: '12px 24px', color: 'var(--color-slate)', fontWeight: 600 }}>Tab Engaged</th>
+              <th style={{ padding: '12px 24px', color: 'var(--color-slate)', fontWeight: 600 }}>Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(data.recentVisits || []).map((visit: any) => (
+              <tr key={visit.id} style={{ borderBottom: '1px solid var(--color-border-subtle)' }}>
+                <td style={{ padding: '16px 24px', fontWeight: 500, color: 'var(--color-ink)' }}>{visit.user}</td>
+                <td style={{ padding: '16px 24px', color: 'var(--color-graphite)' }}>{visit.company}</td>
+                <td style={{ padding: '16px 24px' }}>
+                  <span style={{ background: 'var(--color-bg-secondary)', padding: '4px 10px', borderRadius: '4px', fontSize: '0.8rem', fontWeight: 500, color: 'var(--color-slate)' }}>
+                    {visit.tab}
+                  </span>
+                </td>
+                <td style={{ padding: '16px 24px', color: 'var(--color-slate)', fontSize: '0.85rem' }}>{visit.time}</td>
               </tr>
-            </thead>
-            <tbody>
-              {data.companies.map((c, i) => (
-                <tr key={c.cin} className={c.exists ? '' : styles.rowPending}>
-                  <td className={styles.rowIndex}>{i + 1}</td>
-                  <td className={styles.cinCell}>
-                    <code>{c.cin}</code>
-                  </td>
-                  <td className={styles.nameCell}>
-                    {c.name ? (
-                      <a href={`/company/${c.cin}`} target="_blank" rel="noopener">
-                        {c.name}
-                      </a>
-                    ) : (
-                      <span className={styles.pending}>Not pulled</span>
-                    )}
-                  </td>
-                  <td className={styles.sectorCell}>{c.classification ?? '—'}</td>
-                  <td>
-                    {c.exists ? (
-                      <span className={styles.statusPulled}>🟢 Pulled</span>
-                    ) : (
-                      <span className={styles.statusPending}>🟡 Pending</span>
-                    )}
-                  </td>
-                  <td className={styles.sizeCell}>{formatSize(c.size)}</td>
-                  <td className={styles.dateCell}>{formatDate(c.lastModified)}</td>
-                  <td>
-                    {c.hasSummary ? (
-                      <span className={styles.aiDone}>✅</span>
-                    ) : (
-                      <span className={styles.aiPending}>—</span>
-                    )}
-                  </td>
-                  <td>
-                    {c.exists && (
-                      <a
-                        href={`/admin/company/${c.cin}/edit`}
-                        className={styles.actionEdit}
-                        title="Edit Data"
-                      >
-                        ✏️
-                      </a>
-                    )}
-                  </td>
-                  <td className={styles.actionsCell}>
-                    <button
-                      className={styles.actionPull}
-                      onClick={() => pullCompany(c.cin)}
-                      disabled={pullingCin === c.cin || batchRunning}
-                      title={c.exists ? 'Re-pull' : 'Pull'}
-                    >
-                      {pullingCin === c.cin ? '⏳' : c.exists ? '🔄' : '📥'}
-                    </button>
-                    {c.exists && (
-                      <button
-                        className={styles.actionAI}
-                        onClick={() => generateSummary(c.cin)}
-                        disabled={summarizingCin === c.cin || batchRunning}
-                        title="Generate AI Summary"
-                      >
-                        {summarizingCin === c.cin ? '⏳' : '🤖'}
-                      </button>
-                    )}
-                    {c.exists && (
-                      <button
-                        className={styles.actionDelete}
-                        onClick={() => deleteCompany(c.cin)}
-                        disabled={batchRunning}
-                        title="Delete"
-                      >
-                        🗑️
-                      </button>
-                    )}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
+            ))}
+            {(data.recentVisits?.length === 0) && (
+               <tr><td colSpan={4} style={{ padding: '24px', textAlign: 'center', color: 'var(--color-slate)' }}>No recent views tracked. Browse a company to see them appear here!</td></tr>
+            )}
+          </tbody>
+        </table>
+      </div>
 
-      <footer className={styles.footer}>
-        Admin Panel · Probe42 API Integration · Gemini AI Enrichment · Unlisted Assets Platform
-      </footer>
     </div>
   );
 }

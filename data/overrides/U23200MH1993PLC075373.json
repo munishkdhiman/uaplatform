@@ -1,0 +1,91 @@
+{
+  "description": {
+    "desc_thousand_char": "Unimark Remedies Limited (URL), a Public Limited Indian Non-Government Company, was incorporated on December 1, 1993, in Maharashtra. Operating within the pharmaceutical industry, URL focuses on the manufacturing and marketing of Active Pharmaceutical Ingredients (APIs), intermediates, and fine chemicals. The company's product categories encompass a range of offerings, including commercialized APIs that are actively supplied to the market, APIs currently in the development pipeline, and those undergoing research and development phases. This structured approach to product lifecycle management underscores its commitment to innovation and market expansion. URL has cultivated a robust international presence, extending its market reach to over 35 countries globally. This extensive network includes supplying products to major global pharmaceutical players, indicating its adherence to international quality standards and its competitive position within the global API market. The company's strategic focus on APIs positions it as a key supplier for pharmaceutical formulations, contributing essential components to the broader healthcare sector. With its registered office in Maharashtra, URL maintains its operational base within India while serving a diverse international clientele.",
+    "desc_hundred_char": "Unimark Remedies Limited (URL) manufactures and markets Active Pharmaceutical Ingredients (APIs), intermediates, and fine chemicals.",
+    "desc_five_hundred_char": "Unimark Remedies Limited (URL), incorporated in 1993 in Maharashtra, is a Public Limited Indian Non-Government Company operating in the pharmaceutical industry. Formerly Unimark Remedies Private Limited, the company specializes in the manufacturing and marketing of Active Pharmaceutical Ingredients (APIs), intermediates, and fine chemicals. Its product portfolio includes commercialized APIs, APIs in the pipeline, and those under R&D. URL has established a significant global footprint, supplying its products to over 35 countries worldwide, including major international pharmaceutical players, demonstrating its reach and integration within the global pharma supply chain."
+  },
+  "ai_swot": {
+    "strengths": [
+      "Established company incorporated in 1993, indicating longevity in the market.",
+      "Focuses on manufacturing and marketing Active Pharmaceutical Ingredients (APIs), intermediates, and fine chemicals, a critical segment of the pharma industry.",
+      "Structured approach to product lifecycle management (commercialized, pipeline, R&D APIs) suggests commitment to innovation and market expansion.",
+      "Robust international presence, supplying to over 35 countries globally, including major pharmaceutical players, indicating adherence to international quality standards and competitive positioning."
+    ],
+    "weaknesses": [
+      "Significant financial loss with a PAT of ₹-197.72 Cr and a Net Margin of -190.7% as of 2019-03-31.",
+      "Classified as 'Loss Making' in the profit band.",
+      "Bureau Defaults are present.",
+      "Pending Cases are present.",
+      "GST Delay is present.",
+      "EPF Delay is present.",
+      "Relatively small employee count (Upto 100) for a company with international operations."
+    ],
+    "opportunities": [
+      "Continued demand for APIs globally, positioning the company as a key supplier for pharmaceutical formulations.",
+      "Expansion of product categories through ongoing R&D and pipeline development.",
+      "Leveraging existing international network in over 35 countries to further penetrate global markets."
+    ],
+    "threats": [
+      "Significant financial losses and negative net margin pose a severe threat to long-term viability.",
+      "Bureau Defaults, Pending Cases, GST Delay, and EPF Delay indicate potential operational and regulatory compliance risks.",
+      "Intense competition within the global API market from other established players.",
+      "Potential for further financial deterioration if losses continue."
+    ],
+    "generatedAt": "2026-04-09T08:23:26.427Z"
+  },
+  "ai_astro": {
+    "sign": "Sagittarius",
+    "tagline": "UNIMARK REMEDIES LIMITED (Incorporated December 1993)",
+    "insight": "As a Sagittarius, UNIMARK REMEDIES has a natural inclination for adventure, even with their finances! While defaults suggest a few detours on the journey, their fiery spirit means they're always ready to explore new revenue horizons – perhaps with a map this time!",
+    "generatedAt": "2026-04-09T08:23:50.897Z"
+  },
+  "company": {
+    "cin": "U23200MH1993PLC075373",
+    "legal_name": "UNIMARK REMEDIES LIMITED",
+    "efiling_status": "Active",
+    "incorporation_date": "1993-12-01",
+    "paid_up_capital": 100000000,
+    "sum_of_charges": 10646450266,
+    "authorized_capital": 570100000,
+    "active_compliance": "ACTIVE compliant",
+    "cirp_status": null,
+    "lei": {
+      "number": "335800Y9LU75NAVDNE04",
+      "status": "ISSUED",
+      "registration_date": "2025-03-05",
+      "last_updated_date": "2026-01-05",
+      "next_renewal_date": "2027-03-05"
+    },
+    "registered_address": {
+      "full_address": "Plot -83C, Ground Floor, Motor Cycle Building, Laxminarsingh, Papan Marg, Off. Dr. E Moses Road, Gandhi Nagar, Worli , Worli, Mumbai, Mumbai, Maharashtra - 400018",
+      "address_line1": "Plot -83C, Ground Floor, Motor Cycle Building, Laxminarsingh",
+      "address_line2": "Papan Marg, Off. Dr. E Moses Road, Gandhi Nagar, Worli , Worli",
+      "city": "Mumbai",
+      "pincode": "400018",
+      "state": "Maharashtra"
+    },
+    "business_address": {
+      "address_line1": "83C, Ground Floor, Motor Cycle Building, Gandhi Nagar, Laxminarsingh Papan Marg,",
+      "address_line2": "Off Dr E Moses Road, Worli",
+      "city": "Mumbai",
+      "pincode": 400018,
+      "state": "Maharashtra"
+    },
+    "pan": "AAACU0589R",
+    "website": "http://unimarkremedies.com/",
+    "classification": "Public Limited Indian Non-Government Company",
+    "status": "Unlisted",
+    "next_cin": null,
+    "last_agm_date": "2025-12-29",
+    "last_filing_date": "2018-03-31",
+    "email": "legal@unimarkremedies.com"
+  },
+  "indicative_price": {
+    "price": 123,
+    "currency": "INR",
+    "source": "admin_manual",
+    "sourceLabel": "Admin Override",
+    "fetchedAt": "2026-04-09T08:25:21.943Z",
+    "note": "Manually set by admin"
+  }
+}

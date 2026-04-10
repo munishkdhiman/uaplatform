@@ -5231,17 +5231,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "lavour inspector circle 14",
-        "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
-        "court": "Chief Judicial Magistrate, Gurugram",
-        "date": "2024-07-06",
-        "case_status": "Pending",
-        "case_number": "SUMM/122/2024",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
         "petitioner": "Rekha Jain",
         "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
         "court": "City Civil Court, Chennai",
@@ -5358,6 +5347,17 @@
         "date": "2025-11-18",
         "case_status": "Pending",
         "case_number": "Summary case/1131/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "M/s Thats Wow Store",
+        "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
+        "court": "Civil Court, Dindoshi",
+        "date": "2026-01-19",
+        "case_status": "Pending",
+        "case_number": "Civil Suit/2256/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -5979,10 +5979,10 @@
         "severity": "medium"
       },
       {
-        "petitioner": "JOY MOULIK  Advocate:  - RAHUL PAUL, JOY MOULIK",
+        "petitioner": "JOY MOULIK",
         "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
         "court": "Chief Judicial Magistrate, Alipur, South 24 Parganas",
-        "date": "2025-05-15",
+        "date": "2026-02-27",
         "case_status": "Pending",
         "case_number": "Complaint Case/3749/2024",
         "case_type": "Cases Filed Against This Corporate",
@@ -6056,17 +6056,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "BUREAU OF INDIAN STANDARDS  Advocate:  - Shakti singh, BUREAU OF INDIAN STANDARDS",
-        "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
-        "court": "District and Sessions Court, Gurgram",
-        "date": "2025-03-25",
-        "case_status": "Pending",
-        "case_number": "COMA/102/2025",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "NI Act / Company Offences",
-        "severity": "medium"
-      },
-      {
         "petitioner": "ISHAN TRIVEDI JOINT DIRECTOR OF BUREAU OF INDIAN STANDARDS",
         "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
         "court": "TALUKA COURT, BAVLA",
@@ -6106,6 +6095,17 @@
         "date": "2026-04-03",
         "case_status": "Pending",
         "case_number": "Com.O.S. /1553/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "lavour inspector circle 14",
+        "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
+        "court": "Chief Judicial Magistrate, Gurugram",
+        "date": "2025-10-30",
+        "case_status": "Pending",
+        "case_number": "SUMM /122/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -6172,6 +6172,17 @@
         "date": "2022-11-12",
         "case_status": "Pending",
         "case_number": "Warrant or Summons Criminal Case/47804/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "BUREAU OF INDIAN STANDARDS",
+        "respondent": "AMAZON SELLER SERVICES PRIVATE LIMITED",
+        "court": "Chief Judicial Magistrate, Gurugram",
+        "date": "2026-01-15",
+        "case_status": "Pending",
+        "case_number": "COMA /102/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -9967,17 +9978,17 @@
             "trade_payable_days": 47.82,
             "cash_conversion_cycle": -30.67,
             "debt_by_equity": 0,
-            "median_revenue": 2620.80025,
-            "median_revenue_growth": 16.81,
+            "median_revenue": 2823.395,
+            "median_revenue_growth": 15.9,
             "median_net_margin": -0.215,
             "median_ebitda_margin": 0.02,
             "median_return_on_equity": 12.84,
             "median_sales_by_net_fixed_assets": 86.81,
-            "median_inventory_holding_period": 15.625,
+            "median_inventory_holding_period": 16.075,
             "median_debtor_days_outstanding": 10.815,
             "median_trade_payable_days": 41.43,
             "median_cash_conversion_cycle": -5,
-            "median_debt_by_equity": 0.22
+            "median_debt_by_equity": 0.19
           },
           {
             "year": "2024",
@@ -9993,8 +10004,8 @@
             "trade_payable_days": 43.26,
             "cash_conversion_cycle": -25.86,
             "debt_by_equity": 0,
-            "median_revenue": 1876.4208,
-            "median_revenue_growth": 14.58,
+            "median_revenue": 2434.84,
+            "median_revenue_growth": 12.94,
             "median_net_margin": 0.02,
             "median_ebitda_margin": 0.11,
             "median_return_on_equity": 2.93,
@@ -10003,7 +10014,7 @@
             "median_debtor_days_outstanding": 7.24,
             "median_trade_payable_days": 36.62,
             "median_cash_conversion_cycle": -6.319999999999997,
-            "median_debt_by_equity": 0.24
+            "median_debt_by_equity": 0.2
           },
           {
             "year": "2023",
@@ -10019,8 +10030,8 @@
             "trade_payable_days": 49.62,
             "cash_conversion_cycle": -33.349999999999994,
             "debt_by_equity": 0,
-            "median_revenue": 1970.495,
-            "median_revenue_growth": 35.87,
+            "median_revenue": 2572.034,
+            "median_revenue_growth": 29.805,
             "median_net_margin": -1.575,
             "median_ebitda_margin": -0.7150000000000001,
             "median_return_on_equity": -0.9950000000000001,
@@ -10029,7 +10040,7 @@
             "median_debtor_days_outstanding": 13.41,
             "median_trade_payable_days": 50.584999999999994,
             "median_cash_conversion_cycle": -8.434999999999999,
-            "median_debt_by_equity": 0.175
+            "median_debt_by_equity": 0.1
           },
           {
             "year": "2022",
@@ -10045,17 +10056,17 @@
             "trade_payable_days": 49.95,
             "cash_conversion_cycle": -34.11,
             "debt_by_equity": 0.02,
-            "median_revenue": 1693.16,
-            "median_revenue_growth": 45.43,
+            "median_revenue": 1912.8095,
+            "median_revenue_growth": 36.04,
             "median_net_margin": -2.31,
             "median_ebitda_margin": -1.775,
             "median_return_on_equity": -0.4650000000000001,
             "median_sales_by_net_fixed_assets": 30.33,
             "median_inventory_holding_period": 21.78,
-            "median_debtor_days_outstanding": 16.535,
+            "median_debtor_days_outstanding": 14.01,
             "median_trade_payable_days": 56.96,
             "median_cash_conversion_cycle": -8.279999999999998,
-            "median_debt_by_equity": 0.04
+            "median_debt_by_equity": 0.015
           }
         ]
       }

@@ -8,11 +8,14 @@ interface CDPSidebarProps {
 export function CDPSidebar({ data }: CDPSidebarProps) {
   const ki = data?.key_indicators;
   const scores = data?.probe_financial_score?.[0];
+  const ip = data?.indicative_price;
+  const astro = data?.ai_astro;
 
   return (
     <aside className={styles.sidebar}>
 
-      {/* Astro Insights Card */}
+
+      {/* ── Astro Insights Card ── */}
       <div className={`${styles.card} ${styles.astroCard}`}>
         <div className={styles.astroHeader}>
           <span className={styles.astroIcon}>🔮</span>
@@ -20,15 +23,19 @@ export function CDPSidebar({ data }: CDPSidebarProps) {
           <span className={styles.funBadge}>FUN</span>
         </div>
         <p className={styles.astroText}>
-          <strong>Libra (Incorporated Oct 2011)</strong><br />
-          With Saturn transiting your business sector in 2026, it is a period of strict financial reckoning. The scales of Libra demand balance—which your heavily over-leveraged balance sheet desperately needs right now. Time to tighten the belt!
+          {astro ? (
+            <><strong>{astro.tagline}</strong><br />{astro.insight}</>
+          ) : (
+            <><strong>Libra (Incorporated Oct 2011)</strong><br />
+            With Saturn transiting your business sector in 2026, it is a period of strict financial reckoning. The scales of Libra demand balance—which your heavily over-leveraged balance sheet desperately needs right now. Time to tighten the belt!</>
+          )}
         </p>
         <div className={styles.disclaimer}>
           Entertainment only — not financial advice.
         </div>
       </div>
 
-      {/* Probe Financial Score */}
+      {/* ── Probe Financial Score ── */}
       <div className={styles.card}>
         <div className={styles.scoreHeader}>
           <h3 className={styles.scoreTitle}>Probe Financial Score</h3>
@@ -46,14 +53,12 @@ export function CDPSidebar({ data }: CDPSidebarProps) {
         )}
       </div>
 
-      {/* Key Indicators */}
+      {/* ── Key Indicators ── */}
       {ki && (
         <div className={`${styles.card} ${styles.indicatorsCard}`}>
           <h3 className={styles.indicatorsTitle}>Key Indicators</h3>
           <div className={styles.indicatorsList}>
-            {ki.revenue && (
-              <IndicatorRow label="Revenue Band" value={ki.revenue} />
-            )}
+            {ki.revenue && <IndicatorRow label="Revenue Band" value={ki.revenue} />}
             {ki.profit && (
               <IndicatorRow
                 label="Profitability"
@@ -61,9 +66,7 @@ export function CDPSidebar({ data }: CDPSidebarProps) {
                 sentiment={ki.profit.toLowerCase().includes('loss') ? 'negative' : 'positive'}
               />
             )}
-            {ki.employee_count && (
-              <IndicatorRow label="Employee Count" value={ki.employee_count} />
-            )}
+            {ki.employee_count && <IndicatorRow label="Employee Count" value={ki.employee_count} />}
             <IndicatorRow
               label="Pending Cases"
               value={ki.pending_cases_filed_against_this_corporate ? 'Yes' : 'No'}

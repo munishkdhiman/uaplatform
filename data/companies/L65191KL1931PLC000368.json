@@ -2462,7 +2462,7 @@
               "legal_name": "KOTAK MAHINDRA BANK LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "1985-11-21",
-              "paid_up_capital": 9946457005,
+              "paid_up_capital": 9946464950,
               "sum_of_charges": 21667870812,
               "city": "Mumbai",
               "active_compliance": "ACTIVE compliant",
@@ -8251,7 +8251,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -10793,6 +10793,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Koppula Suresh Babu",
+        "respondent": "THE FEDERAL BANK LTD",
+        "court": "Jr. Civil Court, Gajuwaka",
+        "date": "2026-03-30",
+        "case_status": "Pending",
+        "case_number": "OS /431/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "Mr.Arunkumar ",
         "respondent": "THE FEDERAL BANK LTD",
         "court": "National Company Law Appellate Tribunal",
@@ -11893,6 +11904,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "Dr. Varghese Mundakkal @ Varkey",
+        "respondent": "THE FEDERAL BANK LTD",
+        "court": "Sub Court Ernakulam",
+        "date": "2026-03-31",
+        "case_status": "Pending",
+        "case_number": "OS /200846/2011",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "Anish B. Nair",
         "respondent": "THE FEDERAL BANK LTD",
         "court": "Sub Court Ernakulam",
@@ -11992,6 +12014,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "Prabha Thomas",
+        "respondent": "THE FEDERAL BANK LTD",
+        "court": "Sub Court, Pathanamthitta",
+        "date": "2026-03-16",
+        "case_status": "Pending",
+        "case_number": "OP(Insolvency) /6/2020",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "DEVI, NISHANTH KUMAR, NISHA, NISHILA",
         "respondent": "THE FEDERAL BANK LTD",
         "court": "Munsiff Court, Vadakara",
@@ -12053,6 +12086,17 @@
         "date": "2025-11-04",
         "case_status": "Pending",
         "case_number": "Crl.RP /52/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Nadeera.L, Sheeba, SREELEKSHMI N, DHANANJAYAN. N.S",
+        "respondent": "THE FEDERAL BANK LTD",
+        "court": "Sub Court, Punalur",
+        "date": "2026-03-04",
+        "case_status": "Pending",
+        "case_number": "AS /23/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -17075,6 +17119,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "RAJIV RANJAN RAY, SABITRI RAY",
+        "court": "City Civil Court, Calcutta",
+        "date": "2026-04-05",
+        "case_status": "Pending",
+        "case_number": "MS /9088/2014",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "AJAY KR. JAISWAL,SHILENDRA JAISWAL",
         "court": "City Civil Court, Calcutta",
         "date": "2014-02-19",
@@ -17592,6 +17647,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "TUSHAR JANA,MALATI JANA",
+        "court": "City Civil Court, Calcutta",
+        "date": "2025-10-31",
+        "case_status": "Pending",
+        "case_number": "MS /2277/2014",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Rajat Jain and Others",
         "court": "City Civil Court, Calcutta",
         "date": "2025-07-03",
@@ -17751,6 +17817,17 @@
         "date": "2011-09-05",
         "case_status": "Pending",
         "case_number": "MS /4788/2014",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ajay Kanhaiyalal Gupta Alias Ajai Kanhaiyalal Gupta",
+        "court": "City Civil Court, Mumbai",
+        "date": "2026-04-01",
+        "case_status": "Pending",
+        "case_number": "SUIT /101177/2020",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -19781,6 +19858,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "NIREN PAUL,SASWATI PAUL",
+        "court": "City Civil Court, Calcutta",
+        "date": "2025-10-31",
+        "case_status": "Pending",
+        "case_number": "MS /8702/2014",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "PALASH NAG, ARPITA NAG",
         "court": "City Civil Court, Calcutta",
         "date": "2012-01-20",
@@ -19957,6 +20045,127 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Prem Kumar, Prem Kumar",
+        "court": "Civil Judge Junior Division",
+        "date": "2026-01-15",
+        "case_status": "Pending",
+        "case_number": "ORIGINAL SUIT/447/2020",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sarita Sharma, Nancy Sharma",
+        "court": "Civil Judge Senior Division Courts, Jamshedpur",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "ORIGINAL SUIT/152/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "CHELLURU YASHODHAMMA, RAMESHA",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2026-02-24",
+        "case_status": "Pending",
+        "case_number": "FDP /11/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "VEERENDRAPPA, J. SUVARNAMMA",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "FDP /13/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "MAHENDRA KUMAR A., ANANTHAREDDY, ARUN KUMAR",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "FDP /12/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "LOKESH, PUTTALINGAMMA",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "FDP /14/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sunil Ashok Wandekar, Avinash Ashok Wandekar, Ashok Rajaram Wandekar",
+        "court": "Civil Court Senior Division , Ahmednagar",
+        "date": "2026-03-17",
+        "case_status": "Pending",
+        "case_number": "Sum.Civ.Suit /48/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Smt Jaynanda Sharad Gajbhiye and Others, Miss Alisha Sharad Gajbhiye, Miss Vaishnavi Sharad Gajbhiye, Miss Anushka Sharad Gajbhiye, Gunwanta Chudamanji Gajbhiye, Mr Prakash Chudaman Gajbhiye",
+        "court": "Civil Court Junior Division , Saoner",
+        "date": "2026-03-04",
+        "case_status": "Pending",
+        "case_number": "Spl.C.S. /33/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ms Antioch Educational Trust, Stephen Raj.D, Prabhu.D, Vijaya Rani.J",
+        "court": "SENIOR CIVIL JUDGE AND JMFC ,HOSKOTE",
+        "date": "2026-02-17",
+        "case_status": "Pending",
+        "case_number": "O.S. /2121/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ajay Kanhaiyalal Gupta Alias Ajai Kanhaiyalal Gupta",
+        "court": "City Civil Court, Mumbai",
+        "date": "2026-04-01",
+        "case_status": "Pending",
+        "case_number": "NOTICE OF MOTION/102628/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "MRS. SHABANA ABDI",
+        "court": "Civil Judge Senior Division",
+        "date": "2026-01-09",
+        "case_status": "Pending",
+        "case_number": "Civil Suit/977/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": " Care IT solutions pvt ltd",
         "court": "National Company Law Tribunal",
         "date": null,
@@ -20100,6 +20309,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Hasan Alis Afsar Pirjade etc.5, Abdulkadar Mohammad Attar, Rajekhan Dastgir Mujawar, Nasir Hasanso Pirjade, Firoz Hasanso Pirjade",
+        "court": "Civil Court Senior Division ,Sangli",
+        "date": "2026-03-17",
+        "case_status": "Pending",
+        "case_number": "Spl .Dkst /200129/2004",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Balasaheb Palsule Prop. Hotel Arunodya etc.4, Arun Palsule, Sudhir Palsule, Chhaya Kagwade",
         "court": "Civil Court Senior Division ,Sangli",
         "date": "2012-04-12",
@@ -20188,6 +20408,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "N.J.Babu",
+        "court": "Munsiff Court, Ranni",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "EP /300027/2020",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Thomas Joseph, Jose Joseph, Molly, Jessy, Michael Joseph, Mathew Joseph, Babu Joseph",
         "court": "Munsiff Court, Ranni",
         "date": "2020-08-14",
@@ -20259,6 +20490,17 @@
         "date": "2023-01-02",
         "case_status": "Pending",
         "case_number": "EX /12/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Jose K J",
+        "court": "Sub Court Thodupuzha",
+        "date": "2026-03-25",
+        "case_status": "Pending",
+        "case_number": "EP /200020/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -21183,6 +21425,72 @@
         "date": "2026-04-01",
         "case_status": "Pending",
         "case_number": "EP /300036/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Josmy Jose",
+        "court": "Sub Court Thodupuzha",
+        "date": "2026-03-25",
+        "case_status": "Pending",
+        "case_number": "EP /200019/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Vimal. M, Muthusamy.U",
+        "court": "Munsiff Court, Devikulam",
+        "date": "2026-03-07",
+        "case_status": "Pending",
+        "case_number": "EP /1900020/2021",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Maya B, Syamala L",
+        "court": "Prl. Munsiff Court Kollam",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "EP /100019/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Kalikavu Village Rubber Ulpadaka Sangam and others, Mohammed @ Manu, Peerthambara Menokky",
+        "court": "Munsiff Magistrate Court Nilambur",
+        "date": "2026-02-26",
+        "case_status": "Pending",
+        "case_number": "EP /100209/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Anju M",
+        "court": "Prl. Munsiff Court Kollam",
+        "date": "2026-03-19",
+        "case_status": "Pending",
+        "case_number": "EP /100076/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sandhya K. S @ Sandhya Prabha",
+        "court": "Munsiff Court, Pathanamthitta",
+        "date": "2026-03-17",
+        "case_status": "Pending",
+        "case_number": "EP /300030/2018",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -25402,6 +25710,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Jaysing Jagannath Dere Other, Parvatibai Jagannath Dere, Hanumant Jaysing Dere",
+        "court": "Civil Court Senior Division, Baramati",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "Spl.C.S. /51/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Padmakar Bhanudas Tapare",
         "court": "Civil Judge Senior Division, Indapur",
         "date": "2025-06-17",
@@ -25495,6 +25814,17 @@
         "date": "2025-06-17",
         "case_status": "Pending",
         "case_number": "Spl.C.S. /987/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Rupali Dattatraya Kajale, Dattatraya Sundarlal Kajale",
+        "court": "Civil Court Senior Division, Baramati",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "Spl.C.S. /55/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -29736,11 +30066,198 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "VINCY JOHN",
+        "court": "District and Sessions Judge, South-East , Saket",
+        "date": "2026-03-09",
+        "case_status": "Pending",
+        "case_number": "CS (COMM) /794/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sabitha Surendran",
+        "court": "Munsiff Court Alappuzha",
+        "date": "2026-02-24",
+        "case_status": "Pending",
+        "case_number": "OS /300834/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sajikumar, Rakhi C R, Soman Pilla C.N, Retnamma.K",
+        "court": "Sub Court, Chengannur",
+        "date": "2026-03-31",
+        "case_status": "Pending",
+        "case_number": "OS /100025/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Jyothi Jayakumar",
+        "court": "Munsiff Court, Muvattupuzha",
+        "date": "2026-02-18",
+        "case_status": "Pending",
+        "case_number": "OS /300354/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Bhagin N.G, Gopalakrishnan N.V",
+        "court": "Munsiff court Kothamangalam",
+        "date": "2026-04-01",
+        "case_status": "Pending",
+        "case_number": "OS /173/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sheeba. S",
+        "court": "Munsiffs Court, Neyyattinkara",
+        "date": "2026-03-30",
+        "case_status": "Pending",
+        "case_number": "OS /3000164/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Saneev T R",
+        "court": "CJM Court Thrissur",
+        "date": "2026-03-02",
+        "case_status": "Pending",
+        "case_number": "Crl MP /406550/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ayyappankutty V.T, Devaky Ayyappankutty",
+        "court": "Munsiff Court, Perumbavoor",
+        "date": "2026-04-08",
+        "case_status": "Pending",
+        "case_number": "OS /250/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Tessy Thomas",
+        "court": "Munsiff Court, Perumbavoor",
+        "date": "2026-02-24",
+        "case_status": "Pending",
+        "case_number": "OS /300147/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "DEVO DEVI",
+        "court": "Civil Judge Senior Division, Taluka Court, Kharar",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "CS /460/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Tineesh K B, Babu K",
+        "court": "ACJM Spl.Court For Cases Related to MPs MLAs",
+        "date": "2026-02-24",
+        "case_status": "Pending",
+        "case_number": "MC /880/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Jithmon Mathew",
+        "court": "Munsiff Court, North Paravur",
+        "date": "2026-02-23",
+        "case_status": "Pending",
+        "case_number": "OS /400129/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ayisha K.C, Abdulla Koya V, Shenas V",
+        "court": "Chief Judicial Magistrate Court, Kozhikode",
+        "date": "2026-01-17",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /2742/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Vasantha",
+        "court": "Commercial Court, Vatakara",
+        "date": "2026-03-30",
+        "case_status": "Pending",
+        "case_number": "EP(Com) /19/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ajay Kanhaiyalal Gupta Alias Ajai Kanhaiyalal Gupta",
+        "court": "City Civil Court, Mumbai",
+        "date": "2026-04-01",
+        "case_status": "Pending",
+        "case_number": "MISC APPLICATION/100111/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "DINABANDHU RANA, SMT. TILOTTAMA RANA",
+        "court": "Civil Judge Sr. Div. , Balasore",
+        "date": "2026-03-09",
+        "case_status": "Pending",
+        "case_number": "MONEY SUIT/69/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Sun Power Metalics Pvt Ltd, Jyoti Agarwal, Priyambda Realcomm Pvt Ltd, Vickaash Agarwal, Inesh Hometexx Llp",
         "court": "Chief Metropolitan Magistrate, Esplanade Court, Mumbai",
         "date": "2024-01-30",
         "case_status": "Pending",
         "case_number": "Secu. Case/101133/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Sarfaesi",
+        "severity": "high"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Aslam Karim Mujawar, Sakina Bano Mo Husain Shaikh",
+        "court": "Chief Metropolitan Magistrate, Esplanade Court, Mumbai",
+        "date": "2026-04-07",
+        "case_status": "Pending",
+        "case_number": "Secu. Case/267/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Sarfaesi",
         "severity": "high"
@@ -30638,6 +31155,50 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "N. MALLAIAH, GOWRAMMA, KAMEGOWDA N.",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2025-12-13",
+        "case_status": "Disposed",
+        "case_number": "FDP /10/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "R. RANGASWAMY, R. SHAKUNI RANGAPPA, BHAGYAMMA, BAILAMMA, R. RANGANATHA, R. BASAVARAJA",
+        "court": "PRL.SENIOR CIVIL JUDGE, CHALLAKERE",
+        "date": "2025-10-30",
+        "case_status": "Disposed",
+        "case_number": "FDP /15/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "RIMPAL SINGH, PARMINDER KAUR, GURMEET SINGH",
+        "court": "Civil Judge Senior Division, Barnala",
+        "date": "2026-01-14",
+        "case_status": "Disposed",
+        "case_number": "CS /959/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "AKSHAY KUMAR U",
+        "court": "PRL. CITY CIVIL AND SESSIONS JUDGE",
+        "date": "2025-11-24",
+        "case_status": "Disposed",
+        "case_number": "O.S. /7419/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Ruben George Joseph The Liquidator Platino Classic Motors Pvt Ltd",
         "court": "National Company Law Appellate Tribunal",
         "date": "2023-11-30",
@@ -31325,6 +31886,105 @@
         "date": "2025-10-29",
         "case_status": "Disposed",
         "case_number": "EP /300043/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Asha Shaji, Asha Shaji, Asha Shaji",
+        "court": "Munsiff Court Alappuzha",
+        "date": "2025-12-11",
+        "case_status": "Disposed",
+        "case_number": "EP /300064/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Pinkey Jayababu",
+        "court": "Munsiff Court Attingal",
+        "date": "2026-02-12",
+        "case_status": "Disposed",
+        "case_number": "EP /300060/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Maheen, Nazima Beevi, Ossan Kunju, Maheen.A",
+        "court": "Sub Court Nedumangadu",
+        "date": "2026-02-27",
+        "case_status": "Disposed",
+        "case_number": "EP /200045/2015",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "PARAMJIT SINGH",
+        "court": "Civil Judge Senior Divison, Ludhiana",
+        "date": "2026-02-06",
+        "case_status": "Disposed",
+        "case_number": "EXE /745/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "ROHIT KUMAR",
+        "court": "Civil Judge Senior Divison, Ludhiana",
+        "date": "2026-02-06",
+        "case_status": "Disposed",
+        "case_number": "EXE /748/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "MONIKA",
+        "court": "Civil Judge Senior Divison, Ludhiana",
+        "date": "2026-02-06",
+        "case_status": "Disposed",
+        "case_number": "EXE /749/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "MEENA",
+        "court": "Civil Judge Senior Divison, Ludhiana",
+        "date": "2026-02-06",
+        "case_status": "Disposed",
+        "case_number": "EXE /746/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "PINTU KUMAR",
+        "court": "Civil Judge Senior Divison, Ludhiana",
+        "date": "2026-03-09",
+        "case_status": "Disposed",
+        "case_number": "EXE /747/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Rajesh V Raja, Vilasini V G",
+        "court": "Munsiffs Court, Neyyattinkara",
+        "date": "2026-03-28",
+        "case_status": "Disposed",
+        "case_number": "EP /300229/2024",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -32706,6 +33366,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Blue Sky Bags And Chappals",
+        "court": "Commercial Court, Thrissur",
+        "date": "2025-10-31",
+        "case_status": "Disposed",
+        "case_number": "CS /3800033/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Aranya Products, V K Jabir @ Jabir V K, Sajida TK @ Sajidha T K, V K Mymoona Jaleel @ Mymoona Jaleel V K, Aranya Ayurveda Vaidyasala, Aboobacker Abdul Jaleel C, Javeed Abdul Jaleel C, Jasim Abdul Jaleel C, Jumair Abdul Jaleel C1, Jumana Abdul Jaleel C",
         "court": "Chief Judicial Magistrate Court, Kozhikode",
         "date": "2025-01-17",
@@ -33168,6 +33839,17 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Lourde Maria Gregory",
+        "court": "Munsiff Court Alappuzha",
+        "date": "2026-01-29",
+        "case_status": "Disposed",
+        "case_number": "OS /300140/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "Mr. Haridas Kuniyil, Mr. K. Pavithran, Mr. Juneesh",
         "court": "Sub Court Ernakulam",
         "date": "2013-11-08",
@@ -33239,6 +33921,17 @@
         "date": "2014-10-17",
         "case_status": "Disposed",
         "case_number": "OS /200412/2011",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Sreena. A, P.V Baburaj, P.V. Raveendran, P.V. Narayanan",
+        "court": "Sub Court, Payyannur",
+        "date": "2025-11-18",
+        "case_status": "Disposed",
+        "case_number": "OS /13/2020",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -35060,6 +35753,105 @@
       },
       {
         "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Rajesh C, Sulabha.P.G",
+        "court": "CJM Court Alappuzha",
+        "date": "2026-02-10",
+        "case_status": "Disposed",
+        "case_number": "MC /596/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Noorjahan Najumudheen",
+        "court": "ACJM Spl.Court For Cases Related to MPs MLAs",
+        "date": "2025-10-30",
+        "case_status": "Disposed",
+        "case_number": "MC /1500336/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Aneesh Ayyappan",
+        "court": "Munsiff Court Thodupuzha",
+        "date": "2026-01-17",
+        "case_status": "Disposed",
+        "case_number": "OS /300120/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Paulachan V P",
+        "court": "CJM Court Thrissur",
+        "date": "2025-10-30",
+        "case_status": "Disposed",
+        "case_number": "Crl MP /408788/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "BOBBY KHAN, 2. BHIM KHAN",
+        "court": "Civil Judge Senior Division, Taluka Court, Kharar",
+        "date": "2026-03-14",
+        "case_status": "Disposed",
+        "case_number": "CS /1044/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Prabhakaran, Dinesh.P",
+        "court": "CJM Court Alappuzha",
+        "date": "2025-10-31",
+        "case_status": "Disposed",
+        "case_number": "MC /400019/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Vinod Thekkumthara Kunjumon",
+        "court": "ACJM Spl.Court For Cases Related to MPs MLAs",
+        "date": "2025-11-29",
+        "case_status": "Disposed",
+        "case_number": "MC /1500381/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "Ajay Kumar I A",
+        "court": "ACJM Spl.Court For Cases Related to MPs MLAs",
+        "date": "2025-12-22",
+        "case_status": "Disposed",
+        "case_number": "MC /1500447/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
+        "respondent": "SUBRATA MONDAL AND ORS",
+        "court": "Chief Judicial Magistrate, Howrah",
+        "date": "2025-10-31",
+        "case_status": "Disposed",
+        "case_number": "Misc Crl Case /362/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "THE FEDERAL BANK LTD",
         "respondent": "MS S B AND T INTERNATIONAL LTD AND ANR",
         "court": "Chief Metropolitan Magistrate, Esplanade Court, Mumbai",
         "date": "2013-01-07",
@@ -35476,7 +36268,7 @@
         ],
         "type_of_loan": "Tier II Bonds",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 2000000000
       },
       {
         "rating_date": "2025-10-17",
@@ -35508,7 +36300,7 @@
         ],
         "type_of_loan": "Tier II Bonds",
         "currency": "INR",
-        "amount": 2000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-10-21",
@@ -35556,22 +36348,6 @@
         ],
         "type_of_loan": "Tier II Bonds",
         "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-10-21",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Tier II Bonds",
-        "currency": "INR",
         "amount": 5000000000
       },
       {
@@ -35589,6 +36365,22 @@
         "type_of_loan": "Tier II Bonds",
         "currency": "INR",
         "amount": 2000000000
+      },
+      {
+        "rating_date": "2024-10-21",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Tier II Bonds",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-08-05",

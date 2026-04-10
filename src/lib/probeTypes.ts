@@ -43,7 +43,25 @@ export interface ProbeCompany {
 
 export interface ProbeDescription {
   desc_thousand_char: string | null;
+  desc_hundred_char?: string | null;
+  desc_five_hundred_char?: string | null;
 }
+
+export interface ProbeAISWOT {
+  strengths: string[];
+  weaknesses: string[];
+  opportunities: string[];
+  threats: string[];
+  generatedAt?: string;
+}
+
+export interface ProbeAIAstro {
+  sign: string;
+  tagline: string;
+  insight: string;
+  generatedAt?: string;
+}
+
 
 export interface ProbeAssociationHistory {
   event: string | null;
@@ -349,6 +367,72 @@ export interface ProbeIndustrySegment {
   segments: string[];
 }
 
+export interface ProbeLegalHistory {
+  petitioner: string | null;
+  respondent: string | null;
+  court: string | null;
+  date: string | null;
+  case_status: string | null;
+  case_number: string | null;
+  case_type: string | null;
+  case_category: string | null;
+  severity: string | null;
+}
+
+export interface ProbeLegalCase {
+  type_of_financial_dispute: string | null;
+  currency: string | null;
+  amount_under_default: number | null;
+  verdict: string | null;
+  court: string | null;
+  litigant: string | null;
+  case_no: string | null;
+  default_date: string | null;
+  date_of_judgement: string | null;
+}
+
+export interface ProbePeer {
+  cin: string;
+  legalName: string;
+  revenue: number | null;
+  city: string | null;
+}
+
+export interface ProbePeerBenchmark {
+  year: string;
+  no_of_peers_in_sample: number;
+  revenue: number | null;
+  revenue_growth: number | null;
+  net_margin: number | null;
+  ebitda_margin: number | null;
+  return_on_equity: number | null;
+  sales_by_net_fixed_assets: number | null;
+  inventory_holding_period: number | null;
+  debtor_days_outstanding: number | null;
+  trade_payable_days: number | null;
+  cash_conversion_cycle: number | null;
+  debt_by_equity: number | null;
+  median_revenue: number | null;
+  median_revenue_growth: number | null;
+  median_net_margin: number | null;
+  median_ebitda_margin: number | null;
+  median_return_on_equity: number | null;
+  median_sales_by_net_fixed_assets: number | null;
+  median_inventory_holding_period: number | null;
+  median_debtor_days_outstanding: number | null;
+  median_trade_payable_days: number | null;
+  median_cash_conversion_cycle: number | null;
+  median_debt_by_equity: number | null;
+}
+
+export interface ProbePeerComparison {
+  bizIndustry: string | null;
+  bizSegment: string | null;
+  refYear: string | null;
+  peers: ProbePeer[];
+  benchMarks: ProbePeerBenchmark[];
+}
+
 export interface ProbeData {
   company: ProbeCompany;
   description: ProbeDescription;
@@ -389,7 +473,7 @@ export interface ProbeData {
   bifr_history: unknown[];
   cdr_history: unknown[];
   defaulter_list: unknown[];
-  legal_history: unknown[];
+  legal_history: ProbeLegalHistory[];
   credit_ratings: unknown[];
   credit_rating_rationale: unknown[];
   unaccepted_rating: unknown | null;
@@ -397,15 +481,15 @@ export interface ProbeData {
   subsidiary_entities: unknown | null;
   associate_entities: unknown | null;
   joint_ventures: unknown | null;
-  securities_allotment: unknown[];
-  peer_comparison: unknown[];
+  securities_allotment: SecuritiesAllotment[];
+  peer_comparison: ProbePeerComparison[];
   gst_details: unknown[];
   struckoff248_details: {
     struck_off_status: string | null;
     restored_status: string | null;
   };
   msme_supplier_payment_delays: unknown[];
-  legal_cases_of_financial_disputes: unknown[];
+  legal_cases_of_financial_disputes: { payable?: ProbeLegalCase[]; receivable?: ProbeLegalCase[] };
   probe_financial_score: {
     overall_financial_score: number;
     growth_score: number;
@@ -416,7 +500,37 @@ export interface ProbeData {
   }[];
   key_indicators: ProbeKeyIndicators;
   filing_dates: ProbeFilingDates;
+  // AI-enriched fields (populated via admin override system)
+  ai_swot?: ProbeAISWOT;
+  ai_astro?: ProbeAIAstro;
+  ai_news?: { title: string; link: string; publishedAt: string; sentiment: string }[];
+  indicative_price?: IndicativePrice;
 }
+
+export interface SecuritiesAllotment {
+  date: string | null;
+  no_of_shares: number | null;
+  face_value: number | null;
+  price_per_share: number | null;
+  nature: string | null;
+  premium: number | null;
+}
+
+export type IndicativePriceSource =
+  | 'admin_manual'      // admin entered in edit form
+  | 'inhouse_trade'     // latest in-house trade price
+  | 'gemini_scrape'     // Gemini-scraped from Unlistedzone / Planify
+  | 'allotment_proxy';  // computed from securities_allotment premium
+
+export interface IndicativePrice {
+  price: number | null;
+  currency: string;         // 'INR'
+  source: IndicativePriceSource;
+  sourceLabel: string;      // human-readable
+  fetchedAt: string;
+  note?: string;
+}
+
 
 export interface ProbeRoot {
   metadata: {

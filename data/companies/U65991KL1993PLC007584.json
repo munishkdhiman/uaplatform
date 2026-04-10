@@ -1475,7 +1475,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2007-08-29",
               "paid_up_capital": 3326363120,
-              "sum_of_charges": 140248217252,
+              "sum_of_charges": 138498217252,
               "city": "Egmore Nungambakka",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -7445,6 +7445,17 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Jisha, Shiju",
+        "court": "District And Sessions Court / Rent Control Appellate Authority, Palakkad",
+        "date": "2025-10-31",
+        "case_status": "Pending",
+        "case_number": "EP /100375/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Aneesa.K.P, Muhammad Musthafa, Muhammad Kutty",
         "court": "District And Sessions Court / Rent Control Appellate Authority, Palakkad",
         "date": "2021-02-04",
@@ -7835,28 +7846,6 @@
         "date": "2025-08-14",
         "case_status": "Pending",
         "case_number": "EP /100281/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Enforcement of Orders",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "MABEN NIDHI LIMITED",
-        "respondent": "Biju K Abraham, Leema Ansa Skaria",
-        "court": "Addl. District Court, North Paravur/Rent Control Appellate Authority",
-        "date": "2025-05-23",
-        "case_status": "Pending",
-        "case_number": "EP /100060/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Enforcement of Orders",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "MABEN NIDHI LIMITED",
-        "respondent": "Shinitha P S, Mr Shaji M.K., Shibin P S",
-        "court": "Addl. District Court, North Paravur/Rent Control Appellate Authority",
-        "date": "2025-05-23",
-        "case_status": "Pending",
-        "case_number": "EP /100059/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -8259,6 +8248,17 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Vineeth Viswanathan, Arathy Suseelan, Vineesh Viswanathan P N, Mr Viiswanathan P N, Kunjukunju T K",
+        "court": "Principal District & Sessions Court / Rent Control Appellate Authority, Kottayam",
+        "date": "2026-03-13",
+        "case_status": "Pending",
+        "case_number": "EP(Arb) /20/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Gokul Raju, P K Raju, Nirmala",
         "court": "Principal District & Sessions Court / Rent Control Appellate Authority, Kottayam",
         "date": "2025-06-18",
@@ -8325,11 +8325,33 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Sumitha B, Dileep S, Salini B",
+        "court": "Additional District Court / Rent Control Appellate Authority, Neyyattinkara",
+        "date": "2026-03-13",
+        "case_status": "Pending",
+        "case_number": "E.P.(Com) /100261/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Ajithakumari, Nandhu B A, Binu @ Binukumar",
         "court": "District Court / Rent Control Appellate Authority, Thiruvananthapuram",
         "date": "2026-03-18",
         "case_status": "Pending",
         "case_number": "EP(Com) /100271/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Biju K Abraham, Leema Ansa Skaria",
+        "court": "Addl. District Court, North Paravur/Rent Control Appellate Authority",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "EP(Arb) /60/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -8517,6 +8539,83 @@
         "date": "2026-01-28",
         "case_status": "Pending",
         "case_number": "EP(Arb) /37/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Babysalini A G",
+        "court": "JFCM 2 Thrissur",
+        "date": "2026-02-18",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /601753/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Latha K M",
+        "court": "JFCM 2 Thrissur",
+        "date": "2023-11-20",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /601220/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Kavitha Saju",
+        "court": "JFCM 2 Thrissur",
+        "date": "2023-11-20",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /601221/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Shibu K P",
+        "court": "JFCM 2 Thrissur",
+        "date": "2023-09-23",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /602099/2023",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Salmanul Faris V",
+        "court": "JFCM 2 Thrissur",
+        "date": "2024-02-12",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /600542/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Leela",
+        "court": "JFCM 2 Thrissur",
+        "date": "2026-03-31",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /600949/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Bijisha",
+        "court": "JFCM 2 Thrissur",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "Crl.MP /600948/2024",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -8809,6 +8908,17 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Vinu P S",
+        "court": "District And Sessions Court / Rent Control Appellate Authority, Palakkad",
+        "date": "2025-11-03",
+        "case_status": "Disposed",
+        "case_number": "EP /100270/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Suseela K K, Vijayan P R, Vineeth  P vijayan, Vishnu P Vijayan",
         "court": "District Court, Pathanamthitta",
         "date": "2024-03-02",
@@ -8831,11 +8941,55 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Assaiyinar K N, Ramla Assaiyinar",
+        "court": "Additional District and Sessions Court-III, Kozhikode",
+        "date": "2025-12-04",
+        "case_status": "Disposed",
+        "case_number": "EP /793/2017",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Assaiyinar K N, Ramla Assaiyinar",
+        "court": "Additional District and Sessions Court-III, Kozhikode",
+        "date": "2025-12-04",
+        "case_status": "Disposed",
+        "case_number": "EP /795/2017",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Muhammed Shafeer C",
+        "court": "Additional District and Sessions Court-III, Kozhikode",
+        "date": "2025-11-03",
+        "case_status": "Disposed",
+        "case_number": "EP /109/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Radha M K",
         "court": "District Court Kozhikode",
         "date": "2024-02-24",
         "case_status": "Disposed",
         "case_number": "EP/16/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Muhammed Shafeer C",
+        "court": "Additional District and Sessions Court-III, Kozhikode",
+        "date": "2025-11-03",
+        "case_status": "Disposed",
+        "case_number": "EP /110/2018",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -9216,6 +9370,28 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Archana K V, Vishnu Prasad K V, Sajesh T V, Sumathy K V, Mohanan K",
+        "court": "District Court/Rent Control Appellate Authority, Kasaragod",
+        "date": "2025-12-09",
+        "case_status": "Disposed",
+        "case_number": "EP /100013/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Beena Davis, Desto Davis",
+        "court": "District Court/Rent Control Appellate Authority, Kasaragod",
+        "date": "2025-11-03",
+        "case_status": "Disposed",
+        "case_number": "EP /1000011/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Sijikumar, Vilasini, Ajini",
         "court": "District and Sessions Court Ernakulam",
         "date": "2016-10-07",
@@ -9238,6 +9414,17 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Sithara. R, Thankappan. V, Manikuttan. T",
+        "court": "District and Sessions Court / Rent Control Appellate Authority, Kollam",
+        "date": "2026-02-10",
+        "case_status": "Disposed",
+        "case_number": "EP /100085/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Anitha Anoop, Anoop, Molamma.K.",
         "court": "District and Sessions Court / Rent Control Appellate Authority, Kollam",
         "date": "2026-01-17",
@@ -9254,6 +9441,17 @@
         "date": "2022-11-16",
         "case_status": "Disposed",
         "case_number": "EP/100077/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Abdul Latheef A, Sajna",
+        "court": "District and Sessions Court, Manjeri / Rent Control Appellate Authority,",
+        "date": "2025-12-02",
+        "case_status": "Disposed",
+        "case_number": "EP /100262/2021",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -9469,6 +9667,17 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Bindu",
+        "court": "District and Sessions Court, Manjeri / Rent Control Appellate Authority,",
+        "date": "2026-01-20",
+        "case_status": "Disposed",
+        "case_number": "EP /100158/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "Mohanan P",
         "court": "JFCM 2 Thrissur",
         "date": "2017-12-19",
@@ -9645,6 +9854,28 @@
       },
       {
         "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Shinitha P S, Mr Shaji M.K., Shibin P S",
+        "court": "Addl. District Court, North Paravur/Rent Control Appellate Authority",
+        "date": "2026-04-08",
+        "case_status": "Disposed",
+        "case_number": "EP(Arb) /59/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
+        "respondent": "Rijohn C P",
+        "court": "JFCM 2 Thrissur",
+        "date": "2026-01-15",
+        "case_status": "Disposed",
+        "case_number": "Crl.MP /600543/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "MABEN NIDHI LIMITED",
         "respondent": "STATE OF KERALA",
         "court": "High Court of Kerala",
         "date": "2018-04-10",
@@ -9711,6 +9942,22 @@
       }
     ],
     "credit_ratings": [
+      {
+        "rating_date": "2026-04-02",
+        "rating_agency": "care",
+        "rating": "BBB (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "BBB",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Issuer Rating",
+        "currency": "INR",
+        "amount": 0
+      },
       {
         "rating_date": "2025-04-03",
         "rating_agency": "care",
@@ -9792,38 +10039,6 @@
         "amount": 0
       },
       {
-        "rating_date": "2021-03-24",
-        "rating_agency": "care",
-        "rating": "BBB (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "BBB",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 950000000
-      },
-      {
-        "rating_date": "2021-03-16",
-        "rating_agency": "care",
-        "rating": "BBB (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "BBB",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 850000000
-      },
-      {
         "rating_date": "2022-06-29",
         "rating_agency": "icra",
         "rating": "Withdrawn (BBB/Stable)",
@@ -9838,38 +10053,6 @@
         "type_of_loan": "Cash Credit (Long Term)",
         "currency": "INR",
         "amount": 0
-      },
-      {
-        "rating_date": "2021-05-28",
-        "rating_agency": "icra",
-        "rating": "BBB (Stable/Upgraded from BBB-)",
-        "rating_details": [
-          {
-            "rating": "BBB",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit (Long Term)",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2021-04-19",
-        "rating_agency": "brickwork",
-        "rating": "Withdrawn (BB+/Stable/Issuer Not Cooperating)",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": "Issuer Not Cooperating"
-          }
-        ],
-        "type_of_loan": "Long Term Fund Based Facility",
-        "currency": "INR",
-        "amount": 100000000
       }
     ],
     "credit_rating_rationale": [
@@ -9877,11 +10060,6 @@
         "rating_agency": "icra",
         "financial_year": "2022-06-29",
         "doc_id": "492/U65991KL1993PLN007584/icra/16938087457485-1656441000.pdf"
-      },
-      {
-        "rating_agency": "brickwork",
-        "financial_year": "2021-04-19",
-        "doc_id": "492/U65991KL1993PLN007584/brickwork/16938099369222-1618770600.pdf"
       }
     ],
     "unaccepted_rating": null,
@@ -11132,16 +11310,16 @@
             "cash_conversion_cycle": -7.44,
             "debt_by_equity": 2.45,
             "median_revenue": 66.359955,
-            "median_revenue_growth": 19.384999999999998,
-            "median_net_margin": 4.075,
-            "median_ebitda_margin": 6.48,
-            "median_return_on_equity": 14.335,
-            "median_sales_by_net_fixed_assets": 15.600000000000001,
+            "median_revenue_growth": 21.27,
+            "median_net_margin": 2.705,
+            "median_ebitda_margin": 6.17,
+            "median_return_on_equity": 12.615,
+            "median_sales_by_net_fixed_assets": 15.84,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 15.21,
-            "median_trade_payable_days": 7.4,
-            "median_cash_conversion_cycle": 5.430000000000001,
-            "median_debt_by_equity": 0.06
+            "median_debtor_days_outstanding": 12.055,
+            "median_trade_payable_days": 7.220000000000001,
+            "median_cash_conversion_cycle": 1.25,
+            "median_debt_by_equity": 0.07
           },
           {
             "year": "2024",
@@ -11157,21 +11335,21 @@
             "trade_payable_days": 4.28,
             "cash_conversion_cycle": -4.28,
             "debt_by_equity": 2.62,
-            "median_revenue": 54.82345895,
-            "median_revenue_growth": 27.34,
+            "median_revenue": 53.17044825,
+            "median_revenue_growth": 28.32,
             "median_net_margin": 4.645,
             "median_ebitda_margin": 7.119999999999999,
-            "median_return_on_equity": 17.47,
+            "median_return_on_equity": 17.45,
             "median_sales_by_net_fixed_assets": 14.504999999999999,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 11.1,
+            "median_debtor_days_outstanding": 9.805,
             "median_trade_payable_days": 12.8,
-            "median_cash_conversion_cycle": 4.214999999999999,
-            "median_debt_by_equity": 0.06
+            "median_cash_conversion_cycle": 3.24,
+            "median_debt_by_equity": 0.07
           },
           {
             "year": "2023",
-            "no_of_peers_in_sample": 28,
+            "no_of_peers_in_sample": 27,
             "revenue": 56.765,
             "revenue_growth": -14.47,
             "net_margin": 15.83,
@@ -11183,21 +11361,21 @@
             "trade_payable_days": 7.64,
             "cash_conversion_cycle": -7.64,
             "debt_by_equity": 2.69,
-            "median_revenue": 43.5870017,
-            "median_revenue_growth": 17.54,
-            "median_net_margin": 4.205,
-            "median_ebitda_margin": 7.869999999999999,
-            "median_return_on_equity": 12.635000000000002,
-            "median_sales_by_net_fixed_assets": 24.52,
+            "median_revenue": 42.629,
+            "median_revenue_growth": 17.259999999999998,
+            "median_net_margin": 4,
+            "median_ebitda_margin": 7.05,
+            "median_return_on_equity": 12.46,
+            "median_sales_by_net_fixed_assets": 28.729999999999997,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 18.835,
-            "median_trade_payable_days": 13.195,
-            "median_cash_conversion_cycle": 5.98,
-            "median_debt_by_equity": 0.145
+            "median_debtor_days_outstanding": 14.26,
+            "median_trade_payable_days": 13.87,
+            "median_cash_conversion_cycle": 0.45999999999999996,
+            "median_debt_by_equity": 0.18
           },
           {
             "year": "2022",
-            "no_of_peers_in_sample": 27,
+            "no_of_peers_in_sample": 26,
             "revenue": 66.3703,
             "revenue_growth": 1.79,
             "net_margin": 26.29,
@@ -11209,17 +11387,17 @@
             "trade_payable_days": 9.28,
             "cash_conversion_cycle": -9.28,
             "debt_by_equity": 2.21,
-            "median_revenue": 39.7356558,
-            "median_revenue_growth": 19.89,
-            "median_net_margin": 3.11,
-            "median_ebitda_margin": 4.43,
-            "median_return_on_equity": 21.93,
-            "median_sales_by_net_fixed_assets": 24.57,
+            "median_revenue": 38.5603279,
+            "median_revenue_growth": 18.29,
+            "median_net_margin": 2.95,
+            "median_ebitda_margin": 4.359999999999999,
+            "median_return_on_equity": 20.485,
+            "median_sales_by_net_fixed_assets": 31.84,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 28.21,
-            "median_trade_payable_days": 14.54,
-            "median_cash_conversion_cycle": 7.000000000000001,
-            "median_debt_by_equity": 0.21
+            "median_debtor_days_outstanding": 26.17,
+            "median_trade_payable_days": 15.045,
+            "median_cash_conversion_cycle": 3.6250000000000004,
+            "median_debt_by_equity": 0.22999999999999998
           }
         ]
       }

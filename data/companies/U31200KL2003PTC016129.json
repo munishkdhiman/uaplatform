@@ -3806,16 +3806,16 @@
             "city": "Ernakulam"
           },
           {
+            "cin": "U31401GJ2012PTC072048",
+            "legalName": "WESTERN ELECTROTRANS PRIVATE LIMITED",
+            "revenue": 1861917957,
+            "city": "VADODARA"
+          },
+          {
             "cin": "U29110DL2008PTC176008",
             "legalName": "PERFECT GENERATOR TECHNOLOGIES PRIVATE LIMITED",
             "revenue": 1852450445,
             "city": "NEW DELHI"
-          },
-          {
-            "cin": "U51100GJ1986PTC008611",
-            "legalName": "NAVKAR TRANSCORE PRIVATE LIMITED",
-            "revenue": 1852087802,
-            "city": "AHMEDABAD"
           }
         ],
         "benchMarks": [
@@ -3840,9 +3840,9 @@
             "median_return_on_equity": 20.13,
             "median_sales_by_net_fixed_assets": 11.09,
             "median_inventory_holding_period": 51.33,
-            "median_debtor_days_outstanding": 69.65,
+            "median_debtor_days_outstanding": 65.64500000000001,
             "median_trade_payable_days": 47.03,
-            "median_cash_conversion_cycle": 79.875,
+            "median_cash_conversion_cycle": 71.83500000000001,
             "median_debt_by_equity": 0.475
           },
           {
@@ -3859,16 +3859,16 @@
             "trade_payable_days": 8.43,
             "cash_conversion_cycle": 24.33,
             "debt_by_equity": 0.01,
-            "median_revenue": 149.0876399,
-            "median_revenue_growth": 31.33,
+            "median_revenue": 147.9859,
+            "median_revenue_growth": 27.68,
             "median_net_margin": 4.84,
             "median_ebitda_margin": 8.71,
             "median_return_on_equity": 20.31,
-            "median_sales_by_net_fixed_assets": 12.81,
-            "median_inventory_holding_period": 43.59,
-            "median_debtor_days_outstanding": 75.37,
-            "median_trade_payable_days": 58.9,
-            "median_cash_conversion_cycle": 76.66999999999999,
+            "median_sales_by_net_fixed_assets": 11.88,
+            "median_inventory_holding_period": 43.74,
+            "median_debtor_days_outstanding": 67.27,
+            "median_trade_payable_days": 59.24,
+            "median_cash_conversion_cycle": 67.66000000000001,
             "median_debt_by_equity": 0.5
           },
           {
@@ -3887,14 +3887,14 @@
             "debt_by_equity": 0.05,
             "median_revenue": 129.3103203,
             "median_revenue_growth": 51.405,
-            "median_net_margin": 3.62,
+            "median_net_margin": 2.79,
             "median_ebitda_margin": 5.84,
             "median_return_on_equity": 17.82,
             "median_sales_by_net_fixed_assets": 11.62,
             "median_inventory_holding_period": 61.11,
-            "median_debtor_days_outstanding": 69.03,
-            "median_trade_payable_days": 56.17,
-            "median_cash_conversion_cycle": 74.34,
+            "median_debtor_days_outstanding": 67.89,
+            "median_trade_payable_days": 54.79,
+            "median_cash_conversion_cycle": 73.4,
             "median_debt_by_equity": 0.56
           },
           {
@@ -3918,9 +3918,9 @@
             "median_return_on_equity": 10.3,
             "median_sales_by_net_fixed_assets": 8.27,
             "median_inventory_holding_period": 55.39,
-            "median_debtor_days_outstanding": 88.315,
+            "median_debtor_days_outstanding": 75.7,
             "median_trade_payable_days": 66.62,
-            "median_cash_conversion_cycle": 75.475,
+            "median_cash_conversion_cycle": 72.69,
             "median_debt_by_equity": 0.85
           }
         ]

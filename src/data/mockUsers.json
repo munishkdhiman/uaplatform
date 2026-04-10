@@ -21,13 +21,14 @@
     "emailVerified": true,
     "phone": "9876543210",
     "twoFactorEnabled": false,
-    "createdAt": "2026-01-01T00:00:00Z"
+    "createdAt": "2026-01-01T00:00:00Z",
+    "suspended": false
   },
   {
     "id": "usr_admin",
     "email": "assetsunlisted@gmail.com",
     "name": "UA Admin",
-    "passwordHash": "$2b$10$1wWdiCDvmXaxp8g8ybW3yeKLQjEc5HiTtlnUI6GM/WyUszk09uZqq",
+    "passwordHash": "$2b$10$0H8MK09TCBmBMBJgMJph6OWGEclU5.xt5s7G1.vbmMCqo9PQ6DnK6",
     "tier": "premium",
     "role": "admin",
     "emailVerified": true,

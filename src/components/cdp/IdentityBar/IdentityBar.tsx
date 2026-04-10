@@ -2,12 +2,15 @@ import styles from './IdentityBar.module.css';
 import { Badge } from '@/components/ui/Badge/Badge';
 import { PremiumGate } from '@/components/ui/PremiumGate/PremiumGate';
 import { WatchlistButton } from './WatchlistButton';
+import { ExpressInterestBtn } from './ExpressInterestBtn';
 import type { IdentityBarData } from '@/lib/probeMapper';
 import type { UserTier } from '@/lib/auth-types';
+import type { IndicativePrice } from '@/lib/probeTypes';
 
 interface IdentityBarProps {
   data: IdentityBarData;
   userTier: UserTier;
+  indicativePrice?: IndicativePrice;
 }
 
 function getInitials(name: string): string {
@@ -22,7 +25,7 @@ function getComplianceVariant(compliance: string | null): 'success' | 'warning' 
   return 'warning';
 }
 
-export function IdentityBar({ data, userTier }: IdentityBarProps) {
+export function IdentityBar({ data, userTier, indicativePrice }: IdentityBarProps) {
   const initials = getInitials(data.legalName);
   const complianceVariant = getComplianceVariant(data.activeCompliance);
 
@@ -65,8 +68,16 @@ export function IdentityBar({ data, userTier }: IdentityBarProps) {
         {/* Indicative Price */}
         <div className={styles.pricePanel}>
           <span className={styles.priceLabel}>INDICATIVE PRICE</span>
-          <span className={styles.priceValue}>₹ —</span>
-          <span className={styles.priceNote}>Last allotment: {data.lastAgmDate}</span>
+          <span className={styles.priceValue}>
+            {indicativePrice?.price != null
+              ? `₹${indicativePrice.price.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`
+              : '₹ —'}
+          </span>
+          <span className={styles.priceNote}>
+            {indicativePrice?.price != null && indicativePrice.fetchedAt
+              ? `Last updated ${new Date(indicativePrice.fetchedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}`
+              : `Last allotment: ${data.lastAgmDate}`}
+          </span>
         </div>
 
         {/* Action buttons */}
@@ -78,6 +89,10 @@ export function IdentityBar({ data, userTier }: IdentityBarProps) {
             paidUpCapital={data.paidUpCapital}
             activeCompliance={data.activeCompliance}
           />
+          <a href={`/chat?cin=${data.cin}`} className={styles.actionBtn} id="btn-ask-ai" style={{ textDecoration: 'none' }}>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Ask AI
+          </a>
           <button className={styles.actionBtn} id="btn-alert">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0" /></svg>
             Alert
@@ -86,9 +101,11 @@ export function IdentityBar({ data, userTier }: IdentityBarProps) {
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" y1="15" x2="12" y2="3" /></svg>
             Report
           </button>
-          <button className={styles.expressBtn} id="btn-express-interest">
-            ⚡ Express Interest
-          </button>
+          <ExpressInterestBtn 
+             userTier={userTier} 
+             cin={data.cin} 
+             legalName={data.legalName} 
+          />
         </div>
       </div>
 

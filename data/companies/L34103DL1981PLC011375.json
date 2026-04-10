@@ -2358,7 +2358,7 @@
               "legal_name": "HDFC BANK LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "1994-08-30",
-              "paid_up_capital": 15390352080,
+              "paid_up_capital": 15393368328,
               "sum_of_charges": 500000000,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
@@ -5744,7 +5744,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -19939,12 +19939,12 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Vishal Saini, Vishal Saini  Advocate:  - Gaurav Bansal",
+        "petitioner": "Vishal Saini",
         "respondent": "MARUTI SUZUKI INDIA LIMITED",
-        "court": "District and Sessions Court, Kurukshetra",
-        "date": "2025-05-01",
+        "court": "Civil Judge Senior Division, Kurukshetra",
+        "date": "2026-03-12",
         "case_status": "Pending",
-        "case_number": "CS/1193/2018",
+        "case_number": "CS /1193/2018",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -20814,6 +20814,17 @@
         "date": "2022-11-04",
         "case_status": "Pending",
         "case_number": "CS CJ /1943/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SHARWAN KUMAR BARAR",
+        "respondent": "MARUTI SUZUKI INDIA LIMITED",
+        "court": "Civil Judge Senior Division, Chandigarh",
+        "date": "2026-03-11",
+        "case_status": "Pending",
+        "case_number": "CS CJ /507/2022",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -22079,6 +22090,17 @@
         "date": "2023-05-06",
         "case_status": "Disposed",
         "case_number": "SPCS /22/2019",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "M/S IDEAS AND INNOVATIONS",
+        "respondent": "MARUTI SUZUKI INDIA LIMITED",
+        "court": "Civil Judge Senior Division, Chandigarh",
+        "date": "2025-11-01",
+        "case_status": "Disposed",
+        "case_number": "CIVIL MISC /457/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -44921,7 +44943,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2025-11-19",
@@ -44937,7 +44959,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 5000000000
       },
       {
         "rating_date": "2025-11-19",
@@ -45001,6 +45023,118 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
+        "amount": 1020000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 130000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 6000000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 1500000000
+      },
+      {
+        "rating_date": "2025-01-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
         "amount": 50000000
       },
       {
@@ -45081,119 +45215,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 1500000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
         "amount": 5000000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 130000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-01-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 1020000000
       },
       {
         "rating_date": "2025-01-09",
@@ -45241,55 +45263,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 50000000
-      },
-      {
-        "rating_date": "2023-12-05",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2023-12-05",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 130000000
-      },
-      {
-        "rating_date": "2023-12-05",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
+        "amount": 5000000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45321,7 +45295,55 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 1020000000
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-12-05",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-12-05",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-12-05",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45353,7 +45375,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 1020000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45385,7 +45407,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45401,7 +45423,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 130000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45417,7 +45439,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 6000000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45433,7 +45455,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 50000000
       },
       {
         "rating_date": "2023-12-05",
@@ -45513,71 +45535,7 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Limits",
         "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-08-11",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-08-11",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2023-08-11",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 130000000
-      },
-      {
-        "rating_date": "2023-08-11",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 1000000000
+        "amount": 1500000000
       },
       {
         "rating_date": "2023-08-11",
@@ -45609,7 +45567,71 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Limits",
         "currency": "INR",
-        "amount": 1500000000
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2023-08-11",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 130000000
+      },
+      {
+        "rating_date": "2023-08-11",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 6000000000
+      },
+      {
+        "rating_date": "2023-08-11",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-08-11",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2023-08-11",
@@ -45721,134 +45743,6 @@
         ],
         "type_of_loan": "Fund and Non Fund Based Limits",
         "currency": "INR",
-        "amount": 50000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 130000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 1020000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 1500000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-03-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": null,
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund and Non Fund Based Limits",
-        "currency": "INR",
         "amount": 5000000000
       },
       {
@@ -45914,6 +45808,134 @@
         "type_of_loan": "Fund and Non Fund Based Limits",
         "currency": "INR",
         "amount": 6000000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 1500000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 1020000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 130000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 50000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-03-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": null,
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund and Non Fund Based Limits",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2023-03-30",

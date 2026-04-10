@@ -1,7 +1,7 @@
 {
   "metadata": {
     "api_version": "1.3",
-    "last_updated": "2026-04-08",
+    "last_updated": "2026-04-09",
     "identifier_changed": false
   },
   "data": {
@@ -14427,12 +14427,75 @@
         "exemption_status_edli": "EXEMPTED",
         "exemption_status_pension": "UNEXEMPTED",
         "exemption_status_pf": "EXEMPTED",
-        "latest_wage_month": "AUG-25",
+        "latest_wage_month": "MAR-26",
         "latest_date_of_credit": null,
-        "no_of_employees": 15286,
-        "amount": 16804352,
+        "no_of_employees": 3,
+        "amount": 2644,
         "payment_timeliness": "Payment After Due Date in last 12 Months.",
         "filing_details": [
+          {
+            "wage_month": "MAR-26",
+            "trrn": "2603318148304",
+            "date_of_credit": "2026-03-20",
+            "payment_due_date": "2026-04-15",
+            "no_of_employees": 3,
+            "amount": 2644,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "FEB-26",
+            "trrn": "2603318139922",
+            "date_of_credit": "2026-03-13",
+            "payment_due_date": "2026-03-15",
+            "no_of_employees": 15581,
+            "amount": 16985535,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2602318114318",
+            "date_of_credit": "2026-02-13",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 15623,
+            "amount": 17137152,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-25",
+            "trrn": "2601318090996",
+            "date_of_credit": "2026-01-14",
+            "payment_due_date": "2026-01-15",
+            "no_of_employees": 15498,
+            "amount": 16916202,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-25",
+            "trrn": "2512318067014",
+            "date_of_credit": "2025-12-15",
+            "payment_due_date": "2025-12-15",
+            "no_of_employees": 15388,
+            "amount": 16758609,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2511318040407",
+            "date_of_credit": "2025-11-14",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 15318,
+            "amount": 16844264,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510318021467",
+            "date_of_credit": "2025-10-17",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 15421,
+            "amount": 16874743,
+            "payment_timeliness": "Payment After Due Date"
+          },
           {
             "wage_month": "AUG-25",
             "trrn": "3182509015267",
@@ -14657,186 +14720,6 @@
             "no_of_employees": 14520,
             "amount": 16216295,
             "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "MAR-24",
-            "trrn": "3182506007414",
-            "date_of_credit": "2025-07-23",
-            "payment_due_date": "2024-04-15",
-            "no_of_employees": 1,
-            "amount": 1301,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "MAR-24",
-            "trrn": "3182407016550",
-            "date_of_credit": "2024-07-16",
-            "payment_due_date": "2024-04-15",
-            "no_of_employees": 1,
-            "amount": 180,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "MAR-24",
-            "trrn": "3182404014534",
-            "date_of_credit": "2024-04-16",
-            "payment_due_date": "2024-04-15",
-            "no_of_employees": 14465,
-            "amount": 16412955,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "3182506007409",
-            "date_of_credit": "2025-07-23",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 1301,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "3182403017110",
-            "date_of_credit": "2024-03-15",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 14542,
-            "amount": 16463559,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "3182506007405",
-            "date_of_credit": "2025-07-23",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 2,
-            "amount": 2001,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "3182409019034",
-            "date_of_credit": "2024-09-20",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 1551,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "3182402013200",
-            "date_of_credit": "2024-02-15",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 14512,
-            "amount": 16403067,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "3182506005921",
-            "date_of_credit": "2025-07-23",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 1299,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "3182409019027",
-            "date_of_credit": "2024-09-20",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 1551,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "3182401015627",
-            "date_of_credit": "2024-01-15",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 14439,
-            "amount": 16220345,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "3182506005896",
-            "date_of_credit": "2025-07-22",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 1298,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "3182409019023",
-            "date_of_credit": "2024-09-20",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 1551,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "3182312014197",
-            "date_of_credit": "2023-12-14",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 14423,
-            "amount": 16255317,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "3182506005872",
-            "date_of_credit": "2025-07-22",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 1,
-            "amount": 1301,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "3182409019016",
-            "date_of_credit": "2024-09-20",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 1,
-            "amount": 1551,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "3182311015533",
-            "date_of_credit": "2023-11-13",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 14439,
-            "amount": 16377603,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "3182506005844",
-            "date_of_credit": "2025-07-22",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 1,
-            "amount": 1301,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "3182409019012",
-            "date_of_credit": "2024-09-20",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 2864,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "3182310014169",
-            "date_of_credit": "2023-10-14",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 14291,
-            "amount": 16193781,
-            "payment_timeliness": "Paid on Time"
           }
         ]
       },
@@ -14851,12 +14734,66 @@
         "exemption_status_edli": "UNEXEMPTED",
         "exemption_status_pension": "UNEXEMPTED",
         "exemption_status_pf": "UNEXEMPTED",
-        "latest_wage_month": "AUG-25",
+        "latest_wage_month": "FEB-26",
         "latest_date_of_credit": null,
-        "no_of_employees": 287,
-        "amount": 1266810,
+        "no_of_employees": 260,
+        "amount": 1396885,
         "payment_timeliness": "Paid on Time",
         "filing_details": [
+          {
+            "wage_month": "FEB-26",
+            "trrn": "2603380062315",
+            "date_of_credit": "2026-03-10",
+            "payment_due_date": "2026-03-15",
+            "no_of_employees": 260,
+            "amount": 1396885,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2602380051022",
+            "date_of_credit": "2026-02-11",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 260,
+            "amount": 1533068,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-25",
+            "trrn": "2601380039611",
+            "date_of_credit": "2026-01-12",
+            "payment_due_date": "2026-01-15",
+            "no_of_employees": 261,
+            "amount": 1497585,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-25",
+            "trrn": "2512380029384",
+            "date_of_credit": "2025-12-12",
+            "payment_due_date": "2025-12-15",
+            "no_of_employees": 261,
+            "amount": 1408860,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2511380017636",
+            "date_of_credit": "2025-11-13",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 261,
+            "amount": 1258759,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510380005586",
+            "date_of_credit": "2025-10-13",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 261,
+            "amount": 1293478,
+            "payment_timeliness": "Paid on Time"
+          },
           {
             "wage_month": "AUG-25",
             "trrn": "3802509007005",
@@ -15179,114 +15116,6 @@
             "payment_due_date": "2024-04-15",
             "no_of_employees": 266,
             "amount": 1176208,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "3802403006104",
-            "date_of_credit": "2024-03-12",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 21,
-            "amount": 69769,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "3802403006078",
-            "date_of_credit": "2024-03-12",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 266,
-            "amount": 1069942,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "3802402005708",
-            "date_of_credit": "2024-02-13",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 19,
-            "amount": 61732,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "3802402005701",
-            "date_of_credit": "2024-02-13",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 267,
-            "amount": 1154218,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "3802401006701",
-            "date_of_credit": "2024-01-15",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 19,
-            "amount": 59581,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "3802401006697",
-            "date_of_credit": "2024-01-15",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 269,
-            "amount": 1089450,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "3802312006131",
-            "date_of_credit": "2023-12-14",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 19,
-            "amount": 59608,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "3802312006118",
-            "date_of_credit": "2023-12-14",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 269,
-            "amount": 1072448,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "3802311005067",
-            "date_of_credit": "2023-11-10",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 19,
-            "amount": 59608,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "3802311005061",
-            "date_of_credit": "2023-11-10",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 268,
-            "amount": 1100324,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "3802310006043",
-            "date_of_credit": "2023-10-13",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 18,
-            "amount": 58468,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "3802310006034",
-            "date_of_credit": "2023-10-13",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 267,
-            "amount": 1024898,
             "payment_timeliness": "Paid on Time"
           }
         ]
@@ -15786,17 +15615,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "The Transworld Technologies Ltd., through Archana R. Dadhich",
-        "respondent": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
-        "court": "Civil Court Senior Division ,Pune",
-        "date": "2024-07-16",
-        "case_status": "Pending",
-        "case_number": "Reg.Sum.Suit/131/2016",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
         "petitioner": "SHIV REFRIGERTION REWARI",
         "respondent": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
         "court": "District and Sessions Court, Faridabad",
@@ -16133,6 +15951,17 @@
         "date": "2025-09-09",
         "case_status": "Pending",
         "case_number": "STC /1523/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "The Transworld Technologies Ltd., through Archana R. Dadhich",
+        "respondent": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "court": "Civil Court Senior Division ,Pune",
+        "date": "2026-03-14",
+        "case_status": "Pending",
+        "case_number": "Reg.Sum.Suit /131/2016",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -19318,22 +19147,11 @@
       },
       {
         "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
-        "respondent": "M/s VALUE DESIGNBUILD PVT LTD",
-        "court": "COMMERCIAL COURT,BENGALURU",
-        "date": "2024-10-29",
-        "case_status": "Pending",
-        "case_number": "Com.O.S./351/2020",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
-        "respondent": "mr haroun alim a  r yusuf and 8 ors",
+        "respondent": "1.Haroun Alim A.R. Yusuf 2. A.R. Rashid A.R. Yusuf and Ors, 3. Zaibunnissa H. Mitha 4. Faruq A.R. Yusuf, 5. M. Khaleel S. Sulaiman, 6. A Hamied S. Sulaiman, 7. Sir Mohamed Yusuf Trust, 8. Yusuf Building Tenants Association",
         "court": "City Civil Court, Mumbai",
-        "date": "2020-05-05",
+        "date": "2026-01-05",
         "case_status": "Pending",
-        "case_number": "SUIT/104358/2007",
+        "case_number": "SUIT /104358/2007",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -19417,11 +19235,11 @@
       },
       {
         "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
-        "respondent": "Naam Thamizhar Thozhirsanga peravai Rep.by its Mr.K.Bhupesh",
-        "court": "District Munsif Court, Ambattur",
-        "date": "2024-08-29",
+        "respondent": "Naam Thamizhar Thozhirsanga peravai Rep.by its Mr.K.Bhupesh, K.Bhupesh constituency secretary",
+        "court": "Sub Court, Ambattur",
+        "date": "2026-02-09",
         "case_status": "Pending",
-        "case_number": "OS/12/2022",
+        "case_number": "OS /12/2022",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -19802,6 +19620,17 @@
       },
       {
         "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "A-ONE GLASS PVT LTD",
+        "court": "Commercial Court Gautam Buddha Nagar",
+        "date": "2026-03-11",
+        "case_status": "Pending",
+        "case_number": "Execution./10/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
         "respondent": "SURYA LANDMARK DEVELOPERS PVT LTD",
         "court": "National Company Law Tribunal",
         "date": null,
@@ -20104,6 +19933,17 @@
         "date": "2018-05-19",
         "case_status": "Pending",
         "case_number": "Ct Cases /10045/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "PRASHANT KALRA",
+        "court": "Chief Metropolitan Magistrate, New Delhi, PHC",
+        "date": "2026-03-12",
+        "case_status": "Pending",
+        "case_number": "Ct Cases /4269/2019",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -20484,6 +20324,17 @@
       },
       {
         "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "M/s VALUE DESIGNBUILD PVT LTD",
+        "court": "COMMERCIAL COURT,BENGALURU",
+        "date": "2026-04-07",
+        "case_status": "Pending",
+        "case_number": "Com.O.S. /351/2020",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
         "respondent": "M/S HARI OM HANDICRAFTS, SH HARSH VARDHAN JAIN",
         "court": "Chief Judicial Magistrate, Chandigarh",
         "date": "2025-07-25",
@@ -20841,6 +20692,17 @@
         "date": "2025-06-20",
         "case_status": "Pending",
         "case_number": "MS (Com) /18/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "M/s. Pratyankara Electronics Pvt. Ltd., A. Mahesh Raju",
+        "court": "Commercial Court, Hyderabad - CCC",
+        "date": "2026-03-26",
+        "case_status": "Pending",
+        "case_number": "COS /26/2017",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -25379,6 +25241,17 @@
       },
       {
         "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "Sangita Kishore, M/s Dynamic Enterprises",
+        "court": "Chief judicial Magistrate",
+        "date": "2025-12-09",
+        "case_status": "Disposed",
+        "case_number": "Complaint Case/1789/2019",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
         "respondent": "Ankush Kamble",
         "court": "Criminal Court, Cantonment, Pune",
         "date": "2015-11-07",
@@ -26495,6 +26368,17 @@
         "date": "2018-08-14",
         "case_status": "Disposed",
         "case_number": "Exe.Appln. /81/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "GODREJ AND BOYCE MANUFACTURING COMPANY LIMITED",
+        "respondent": "M/S HANUMATE ENTERPRISES THROUGH ANIL KUMAR SHUKLA AND OTHER",
+        "court": "Chief Judicial Magistrate",
+        "date": "2025-11-12",
+        "case_status": "Disposed",
+        "case_number": "Warrant or Summons Criminal Case/117220/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -27651,22 +27535,6 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 3200000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
         "amount": 5550000000
       },
       {
@@ -27704,18 +27572,18 @@
       {
         "rating_date": "2026-03-25",
         "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AA",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Cash Credit",
+        "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 800000000
+        "amount": 3200000000
       },
       {
         "rating_date": "2026-03-25",
@@ -27731,23 +27599,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 330000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 330000000
+        "amount": 500000000
       },
       {
         "rating_date": "2026-03-25",
@@ -27827,6 +27679,54 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
+        "amount": 330000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 330000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 800000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
         "amount": 700000000
       },
       {
@@ -27876,22 +27776,6 @@
         "type_of_loan": "Cash Credit",
         "currency": "INR",
         "amount": 1200000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 500000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28003,6 +27887,22 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
         "amount": 50000000
       },
       {
@@ -28040,22 +27940,6 @@
       {
         "rating_date": "2026-03-25",
         "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
         "rating": "AA (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -28083,7 +27967,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 350000000
+        "amount": 2050000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28099,7 +27983,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 400000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28147,7 +28031,87 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
+        "amount": 350000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
         "amount": 6000000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 4000000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 3000000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 600000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28195,87 +28159,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 600000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 400000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 2050000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
         "amount": 500000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 3000000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28355,7 +28239,7 @@
         ],
         "type_of_loan": "Post Shipment Credit",
         "currency": "INR",
-        "amount": 1750000000
+        "amount": 250000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28387,23 +28271,7 @@
         ],
         "type_of_loan": "Post Shipment Credit",
         "currency": "INR",
-        "amount": 250000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Pre Shipment Credit",
-        "currency": "INR",
-        "amount": 6500000000
+        "amount": 1750000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28420,6 +28288,22 @@
         "type_of_loan": "Pre Shipment Credit",
         "currency": "INR",
         "amount": 5500000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Pre Shipment Credit",
+        "currency": "INR",
+        "amount": 6500000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28451,22 +28335,6 @@
         ],
         "type_of_loan": "Standby Letter of Credit",
         "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Standby Letter of Credit",
-        "currency": "INR",
         "amount": 1000000000
       },
       {
@@ -28515,7 +28383,55 @@
         ],
         "type_of_loan": "Standby Letter of Credit",
         "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Standby Letter of Credit",
+        "currency": "INR",
         "amount": 1000000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2026-03-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28536,34 +28452,18 @@
       {
         "rating_date": "2026-03-25",
         "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AA",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Term Loan",
+        "type_of_loan": "Working Capital Demand Loan",
         "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Term Loan",
-        "currency": "INR",
-        "amount": 5000000000
+        "amount": 2450000000
       },
       {
         "rating_date": "2026-03-25",
@@ -28582,22 +28482,6 @@
         "amount": 250000000
       },
       {
-        "rating_date": "2026-03-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Working Capital Demand Loan",
-        "currency": "INR",
-        "amount": 2450000000
-      },
-      {
         "rating_date": "2025-06-26",
         "rating_agency": "crisil",
         "rating": "A1+ (Reaffirmed)",
@@ -28611,7 +28495,7 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 1900000000
+        "amount": 8000000000
       },
       {
         "rating_date": "2025-06-26",
@@ -28707,6 +28591,22 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
+        "amount": 1900000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
         "amount": 17450000000
       },
       {
@@ -28728,18 +28628,82 @@
       {
         "rating_date": "2025-06-26",
         "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
+        "rating": "AA (Stable/Reaffirmed)",
         "rating_details": [
           {
-            "rating": "A1+",
+            "rating": "AA",
             "action": "Reaffirmed",
-            "outlook": null,
+            "outlook": "Stable",
             "remarks": null
           }
         ],
-        "type_of_loan": "Bank Guarantee",
+        "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 8000000000
+        "amount": 800000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 1200000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 800000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 330000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 800000000
       },
       {
         "rating_date": "2025-06-26",
@@ -28851,22 +28815,6 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 330000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
         "amount": 2550000000
       },
       {
@@ -28883,7 +28831,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 800000000
+        "amount": 330000000
       },
       {
         "rating_date": "2025-06-26",
@@ -28936,70 +28884,6 @@
       {
         "rating_date": "2025-06-26",
         "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 330000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 1200000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 800000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 800000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
         "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
@@ -29012,38 +28896,6 @@
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
         "amount": 12000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 750000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29096,6 +28948,38 @@
       {
         "rating_date": "2025-06-26",
         "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
+        "amount": 750000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
         "rating": "AA (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -29108,6 +28992,166 @@
         "type_of_loan": "Fixed Deposit",
         "currency": "INR",
         "amount": 18000000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 900000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 6000000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 350000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 4000000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 3000000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 600000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 500000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29155,183 +29199,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 350000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 900000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 3000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
         "amount": 400000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 600000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit/Bank Guarantee",
-        "currency": "INR",
-        "amount": 3400000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29348,6 +29216,22 @@
         "type_of_loan": "Letter of Credit/Bank Guarantee",
         "currency": "INR",
         "amount": 1600000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit/Bank Guarantee",
+        "currency": "INR",
+        "amount": 3400000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29443,7 +29327,7 @@
         ],
         "type_of_loan": "Pre Shipment Credit",
         "currency": "INR",
-        "amount": 6500000000
+        "amount": 5500000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29459,23 +29343,7 @@
         ],
         "type_of_loan": "Pre Shipment Credit",
         "currency": "INR",
-        "amount": 5500000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Proposed Short Term Bank Loan Facility",
-        "currency": "INR",
-        "amount": 2450000000
+        "amount": 6500000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29492,6 +29360,22 @@
         "type_of_loan": "Proposed Short Term Bank Loan Facility",
         "currency": "INR",
         "amount": 250000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Proposed Short Term Bank Loan Facility",
+        "currency": "INR",
+        "amount": 2450000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29555,39 +29439,39 @@
         ],
         "type_of_loan": "Standby Letter of Credit",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Standby Letter of Credit",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-06-26",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Standby Letter of Credit",
-        "currency": "INR",
         "amount": 500000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Standby Letter of Credit",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-06-26",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Standby Letter of Credit",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2025-06-26",
@@ -29636,54 +29520,6 @@
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
         "amount": 3200000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 8000000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 1200000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 2600000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29763,6 +29599,54 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
+        "amount": 2600000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
+        "amount": 1200000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
+        "amount": 8000000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
         "amount": 3200000000
       },
       {
@@ -29795,7 +29679,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 6100000000
+        "amount": 500000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29811,7 +29695,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 800000000
+        "amount": 330000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29827,23 +29711,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 700000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 800000000
+        "amount": 330000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29907,7 +29775,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 330000000
+        "amount": 800000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29923,7 +29791,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 300000000
+        "amount": 6100000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29939,7 +29807,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 330000000
+        "amount": 700000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29955,7 +29823,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 330000000
+        "amount": 800000000
       },
       {
         "rating_date": "2025-05-22",
@@ -29987,7 +29855,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 330000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30004,6 +29872,22 @@
         "type_of_loan": "Cash Credit",
         "currency": "INR",
         "amount": 330000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 300000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30067,7 +29951,7 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
-        "amount": 750000000
+        "amount": 50000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30099,7 +29983,7 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
-        "amount": 50000000
+        "amount": 750000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30147,7 +30031,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 1350000000
+        "amount": 2050000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30163,39 +30047,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 600000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 400000000
+        "amount": 6000000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30227,7 +30079,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 1350000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30275,7 +30127,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 6000000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30292,6 +30144,38 @@
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
         "amount": 500000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 400000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30323,7 +30207,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 2050000000
+        "amount": 600000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30355,7 +30239,7 @@
         ],
         "type_of_loan": "Letter of Credit and Bank Guarantee",
         "currency": "INR",
-        "amount": 3400000000
+        "amount": 1600000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30371,7 +30255,7 @@
         ],
         "type_of_loan": "Letter of Credit and Bank Guarantee",
         "currency": "INR",
-        "amount": 1600000000
+        "amount": 3400000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30419,7 +30303,7 @@
         ],
         "type_of_loan": "Post Shipment Credit",
         "currency": "INR",
-        "amount": 1750000000
+        "amount": 250000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30451,23 +30335,7 @@
         ],
         "type_of_loan": "Post Shipment Credit",
         "currency": "INR",
-        "amount": 250000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Pre Shipment Credit",
-        "currency": "INR",
-        "amount": 6500000000
+        "amount": 1750000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30497,9 +30365,9 @@
             "remarks": null
           }
         ],
-        "type_of_loan": "Proposed Short Term Bank Loan Facility",
+        "type_of_loan": "Pre Shipment Credit",
         "currency": "INR",
-        "amount": 250000000
+        "amount": 6500000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30516,6 +30384,22 @@
         "type_of_loan": "Proposed Short Term Bank Loan Facility",
         "currency": "INR",
         "amount": 2450000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Proposed Short Term Bank Loan Facility",
+        "currency": "INR",
+        "amount": 250000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30563,22 +30447,6 @@
         ],
         "type_of_loan": "Standby Letter of Credit",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-05-22",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Standby Letter of Credit",
-        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -30612,6 +30480,54 @@
         "type_of_loan": "Standby Letter of Credit",
         "currency": "INR",
         "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Standby Letter of Credit",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "Withdrawn (AA/Stable)",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 50000000
+      },
+      {
+        "rating_date": "2025-05-22",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 1250000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30643,7 +30559,7 @@
         ],
         "type_of_loan": "Term Loan",
         "currency": "INR",
-        "amount": 50000000
+        "amount": 2450000000
       },
       {
         "rating_date": "2025-05-22",
@@ -30662,36 +30578,52 @@
         "amount": 750000000
       },
       {
-        "rating_date": "2025-05-22",
+        "rating_date": "2024-06-25",
         "rating_agency": "crisil",
-        "rating": "Withdrawn (AA/Stable)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": null,
-            "action": "Withdrawn",
+            "rating": "A1+",
+            "action": "Reaffirmed",
             "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Term Loan",
+        "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 2450000000
+        "amount": 2600000000
       },
       {
-        "rating_date": "2025-05-22",
+        "rating_date": "2024-06-25",
         "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AA",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Term Loan",
+        "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 1250000000
+        "amount": 5550000000
+      },
+      {
+        "rating_date": "2024-06-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
+        "amount": 3200000000
       },
       {
         "rating_date": "2024-06-25",
@@ -30724,54 +30656,6 @@
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
         "amount": 3200000000
-      },
-      {
-        "rating_date": "2024-06-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 3200000000
-      },
-      {
-        "rating_date": "2024-06-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 5550000000
-      },
-      {
-        "rating_date": "2024-06-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 2600000000
       },
       {
         "rating_date": "2024-06-25",
@@ -30947,7 +30831,7 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
-        "amount": 50000000
+        "amount": 250000000
       },
       {
         "rating_date": "2024-06-25",
@@ -30963,7 +30847,7 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
-        "amount": 250000000
+        "amount": 50000000
       },
       {
         "rating_date": "2024-06-25",
@@ -30995,7 +30879,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2024-06-25",
@@ -31011,7 +30895,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2024-06-25",
@@ -31235,39 +31119,7 @@
         ],
         "type_of_loan": "Term Loan",
         "currency": "INR",
-        "amount": 332500000
-      },
-      {
-        "rating_date": "2024-06-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Term Loan",
-        "currency": "INR",
-        "amount": 750000000
-      },
-      {
-        "rating_date": "2024-06-25",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Term Loan",
-        "currency": "INR",
-        "amount": 3750000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-06-25",
@@ -31288,6 +31140,38 @@
       {
         "rating_date": "2024-06-25",
         "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 3750000000
+      },
+      {
+        "rating_date": "2024-06-25",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 750000000
+      },
+      {
+        "rating_date": "2024-06-25",
+        "rating_agency": "crisil",
         "rating": "Withdrawn (AA/Stable)",
         "rating_details": [
           {
@@ -31299,23 +31183,7 @@
         ],
         "type_of_loan": "Term Loan",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 3200000000
+        "amount": 332500000
       },
       {
         "rating_date": "2023-06-27",
@@ -31347,7 +31215,23 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 2600000000
+        "amount": 3200000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
+        "amount": 3200000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31379,23 +31263,7 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 3200000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 800000000
+        "amount": 2600000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31512,6 +31380,22 @@
       {
         "rating_date": "2023-06-27",
         "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 800000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
         "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
@@ -31539,39 +31423,39 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
         "amount": 50000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31603,39 +31487,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2023-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 500000000
+        "amount": 600000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31667,7 +31519,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 600000000
+        "amount": 500000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31700,6 +31552,38 @@
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
         "amount": 2050000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 6000000000
+      },
+      {
+        "rating_date": "2023-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 4000000000
       },
       {
         "rating_date": "2023-06-27",
@@ -31987,7 +31871,23 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 700000000
+        "amount": 6100000000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 1200000000
       },
       {
         "rating_date": "2023-06-14",
@@ -32019,23 +31919,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 6100000000
-      },
-      {
-        "rating_date": "2023-06-14",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 1200000000
+        "amount": 700000000
       },
       {
         "rating_date": "2023-06-14",
@@ -32179,70 +32063,6 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2023-06-14",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2023-06-14",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2023-06-14",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 2050000000
-      },
-      {
-        "rating_date": "2023-06-14",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
         "amount": 4000000000
       },
       {
@@ -32275,7 +32095,71 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
+        "amount": 2050000000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
         "amount": 600000000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 500000000
       },
       {
         "rating_date": "2023-06-14",
@@ -32424,6 +32308,22 @@
       {
         "rating_date": "2023-06-14",
         "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Term Loan",
+        "currency": "INR",
+        "amount": 332500000
+      },
+      {
+        "rating_date": "2023-06-14",
+        "rating_agency": "crisil",
         "rating": "Withdrawn (AA/Stable)",
         "rating_details": [
           {
@@ -32470,20 +32370,20 @@
         "amount": 1750000000
       },
       {
-        "rating_date": "2023-06-14",
+        "rating_date": "2022-07-05",
         "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
+        "rating": "A1+",
         "rating_details": [
           {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Term Loan",
+        "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 332500000
+        "amount": 17450000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32499,7 +32399,23 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 5550000000
+        "amount": 3200000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Bank Guarantee",
+        "currency": "INR",
+        "amount": 3200000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32531,39 +32447,7 @@
         ],
         "type_of_loan": "Bank Guarantee",
         "currency": "INR",
-        "amount": 3200000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 3200000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Bank Guarantee",
-        "currency": "INR",
-        "amount": 17450000000
+        "amount": 5550000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32579,7 +32463,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 6100000000
+        "amount": 800000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32595,7 +32479,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 1200000000
+        "amount": 800000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32659,7 +32543,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 800000000
+        "amount": 1200000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32675,7 +32559,7 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
-        "amount": 800000000
+        "amount": 6100000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32723,39 +32607,39 @@
         ],
         "type_of_loan": "Export Bill Purchase Discounting",
         "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
+        "amount": 250000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Export Bill Purchase Discounting",
+        "currency": "INR",
         "amount": 50000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Export Bill Purchase Discounting",
-        "currency": "INR",
-        "amount": 250000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32787,55 +32671,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 1350000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 600000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2022-07-05",
-        "rating_agency": "crisil",
-        "rating": "A1+",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": null,
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 2050000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2022-07-05",
@@ -32867,7 +32703,55 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 2050000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 600000000
+      },
+      {
+        "rating_date": "2022-07-05",
+        "rating_agency": "crisil",
+        "rating": "A1+",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": null,
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 1350000000
       },
       {
         "rating_date": "2022-07-05",
@@ -33171,6 +33055,54 @@
         ],
         "type_of_loan": "Cash Credit",
         "currency": "INR",
+        "amount": 6100000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 1200000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
+        "amount": 800000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Cash Credit",
+        "currency": "INR",
         "amount": 700000000
       },
       {
@@ -33220,54 +33152,6 @@
         "type_of_loan": "Cash Credit",
         "currency": "INR",
         "amount": 800000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 800000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 1200000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Cash Credit",
-        "currency": "INR",
-        "amount": 6100000000
       },
       {
         "rating_date": "2022-06-27",
@@ -33363,55 +33247,7 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
-        "amount": 6000000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 2050000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
         "amount": 500000000
-      },
-      {
-        "rating_date": "2022-06-27",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Letter of Credit",
-        "currency": "INR",
-        "amount": 600000000
       },
       {
         "rating_date": "2022-06-27",
@@ -33443,7 +33279,55 @@
         ],
         "type_of_loan": "Letter of Credit",
         "currency": "INR",
+        "amount": 600000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
         "amount": 500000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 2050000000
+      },
+      {
+        "rating_date": "2022-06-27",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Letter of Credit",
+        "currency": "INR",
+        "amount": 6000000000
       },
       {
         "rating_date": "2022-06-27",
@@ -34261,14 +34145,14 @@
             "median_revenue": 271.77275,
             "median_revenue_growth": 16.08,
             "median_net_margin": 8.175,
-            "median_ebitda_margin": 9.785,
-            "median_return_on_equity": 23.505000000000003,
-            "median_sales_by_net_fixed_assets": 9.705,
-            "median_inventory_holding_period": 67.75,
+            "median_ebitda_margin": 9.435,
+            "median_return_on_equity": 21.9,
+            "median_sales_by_net_fixed_assets": 10.535,
+            "median_inventory_holding_period": 65.025,
             "median_debtor_days_outstanding": 69.445,
             "median_trade_payable_days": 41.57,
             "median_cash_conversion_cycle": 79.55000000000001,
-            "median_debt_by_equity": 0.165
+            "median_debt_by_equity": 0.155
           },
           {
             "year": "2024",
@@ -34287,14 +34171,14 @@
             "median_revenue": 222.7475,
             "median_revenue_growth": 21.19,
             "median_net_margin": 8.73,
-            "median_ebitda_margin": 11.35,
-            "median_return_on_equity": 24.49,
-            "median_sales_by_net_fixed_assets": 10.63,
+            "median_ebitda_margin": 10.83,
+            "median_return_on_equity": 23.82,
+            "median_sales_by_net_fixed_assets": 11.98,
             "median_inventory_holding_period": 59.52,
             "median_debtor_days_outstanding": 65.31,
             "median_trade_payable_days": 38.62,
             "median_cash_conversion_cycle": 70.37,
-            "median_debt_by_equity": 0.19
+            "median_debt_by_equity": 0.1
           },
           {
             "year": "2023",
@@ -34314,13 +34198,13 @@
             "median_revenue_growth": 19.755000000000003,
             "median_net_margin": 6.67,
             "median_ebitda_margin": 9.7,
-            "median_return_on_equity": 19.725,
-            "median_sales_by_net_fixed_assets": 8.68,
+            "median_return_on_equity": 19.5,
+            "median_sales_by_net_fixed_assets": 9.43,
             "median_inventory_holding_period": 70.69,
             "median_debtor_days_outstanding": 58.18,
             "median_trade_payable_days": 45.61,
-            "median_cash_conversion_cycle": 64.28999999999999,
-            "median_debt_by_equity": 0.2
+            "median_cash_conversion_cycle": 68.03999999999999,
+            "median_debt_by_equity": 0.19
           },
           {
             "year": "2022",
@@ -34337,16 +34221,16 @@
             "cash_conversion_cycle": 90.12000000000002,
             "debt_by_equity": 0.27,
             "median_revenue": 216.82595,
-            "median_revenue_growth": 27.869999999999997,
+            "median_revenue_growth": 30.1,
             "median_net_margin": 6.705,
             "median_ebitda_margin": 9.98,
             "median_return_on_equity": 19.42,
-            "median_sales_by_net_fixed_assets": 9.91,
-            "median_inventory_holding_period": 59.07,
+            "median_sales_by_net_fixed_assets": 10.115,
+            "median_inventory_holding_period": 62.870000000000005,
             "median_debtor_days_outstanding": 62.925,
             "median_trade_payable_days": 50.230000000000004,
-            "median_cash_conversion_cycle": 63.134999999999984,
-            "median_debt_by_equity": 0.15
+            "median_cash_conversion_cycle": 74.83999999999999,
+            "median_debt_by_equity": 0.11
           }
         ]
       }
@@ -35783,6 +35667,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -36206,7 +36099,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-26",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -36215,7 +36108,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-26",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -36438,33 +36331,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-15",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -36481,6 +36347,15 @@
         "nature_of_business_activities": "Office / Sale Office | Recipient of Goods or Services | Retail Business | Warehouse / Depot | Wholesale Business | Works Contract | Others",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
@@ -36878,15 +36753,6 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2025-01-21",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "December",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
             "return_type": "GSTR3B",
             "date_of_filing": "2025-01-21",
             "filing_due_date": "2025-01-22",
@@ -36894,6 +36760,15 @@
             "tax_period": "December",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
+          },
+          {
+            "return_type": "GSTR2X",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
           },
           {
             "return_type": "GSTR1",
@@ -36905,7 +36780,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-24",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -36914,7 +36789,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-24",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -37137,33 +37012,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-16",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -37194,6 +37042,15 @@
         "nature_of_business_activities": "Office / Sale Office | Retail Business | Supplier of Services | Warehouse / Depot | Works Contract",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR2X",
             "date_of_filing": "2026-03-26",
@@ -37877,24 +37734,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -37925,6 +37764,15 @@
         "nature_of_business_activities": "Recipient of Goods or Services | Supplier of Services | Warehouse / Depot | Works Contract",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-18",
@@ -38372,24 +38220,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-18",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-10",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -39098,6 +38928,174 @@
             "filing_due_date": null,
             "financial_year": "2023-2024",
             "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          }
+        ]
+      },
+      {
+        "gstin": "30AAACG1395D1DG",
+        "status": "Active",
+        "company_name": "GODREJ AND BOYCE MANUFACTURING CO LTD",
+        "trade_name": null,
+        "state": "Goa",
+        "state_jurisdiction": "State - Goa,Headquarter - North Goa,Ward - Panaji (Jurisdictional Office)",
+        "centre_jurisdiction": "State - CBIC,Zone - PUNE,Commissionerate - GOA,Division - DIVISION-II,Range - RANGE-II",
+        "date_of_registration": "2024-11-05",
+        "taxpayer_type": "Tax Deductor",
+        "nature_of_business_activities": null,
+        "filing_timeliness": "Filed on Time",
+        "filings": [
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2026-04-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2026-03-07",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2026-02-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2026-01-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-12-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "November",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-11-08",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "October",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-10-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "September",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-09-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-08-05",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "July",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-07-05",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "June",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-06-06",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "May",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-05-09",
+            "filing_due_date": null,
+            "financial_year": "2025-2026",
+            "tax_period": "April",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-04-09",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-03-07",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "February",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-02-07",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "January",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2025-01-09",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR7",
+            "date_of_filing": "2024-12-10",
+            "filing_due_date": null,
+            "financial_year": "2024-2025",
+            "tax_period": "November",
             "status": "Filed",
             "filing_timeliness": "Filed"
           }
@@ -39898,165 +39896,6 @@
             "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          }
-        ]
-      },
-      {
-        "gstin": "30AAACG1395D1DG",
-        "status": "Active",
-        "company_name": "GODREJ AND BOYCE MANUFACTURING CO LTD",
-        "trade_name": null,
-        "state": "Goa",
-        "state_jurisdiction": "State - Goa,Headquarter - North Goa,Ward - Panaji (Jurisdictional Office)",
-        "centre_jurisdiction": "State - CBIC,Zone - PUNE,Commissionerate - GOA,Division - DIVISION-II,Range - RANGE-II",
-        "date_of_registration": "2024-11-05",
-        "taxpayer_type": "Tax Deductor",
-        "nature_of_business_activities": null,
-        "filing_timeliness": "Filed on Time",
-        "filings": [
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2026-03-07",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "February",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2026-02-09",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "January",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2026-01-08",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "December",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-12-09",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "November",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-11-08",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "October",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-10-09",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "September",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-09-09",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "August",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-08-05",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "July",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-07-05",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "June",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-06-06",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "May",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-05-09",
-            "filing_due_date": null,
-            "financial_year": "2025-2026",
-            "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-04-09",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-03-07",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "February",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-02-07",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "January",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2025-01-09",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "December",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR7",
-            "date_of_filing": "2024-12-10",
-            "filing_due_date": null,
-            "financial_year": "2024-2025",
-            "tax_period": "November",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
           }
         ]
       },
@@ -41973,6 +41812,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -42054,7 +41902,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2025-12-21",
             "filing_due_date": null,
             "financial_year": "2024-2025",
@@ -42063,7 +41911,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2025-12-21",
             "filing_due_date": null,
             "financial_year": "2024-2025",
@@ -42637,33 +42485,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-16",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -42680,6 +42501,15 @@
         "nature_of_business_activities": "Office / Sale Office | Recipient of Goods or Services | Warehouse / Depot | Works Contract",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
@@ -42762,7 +42592,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2025-12-21",
             "filing_due_date": null,
             "financial_year": "2024-2025",
@@ -42771,7 +42601,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2025-12-21",
             "filing_due_date": null,
             "financial_year": "2024-2025",
@@ -43077,15 +42907,6 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2025-01-21",
-            "filing_due_date": "2025-01-22",
-            "financial_year": "2024-2025",
-            "tax_period": "December",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
             "return_type": "GSTR2X",
             "date_of_filing": "2025-01-21",
             "filing_due_date": null,
@@ -43093,6 +42914,15 @@
             "tax_period": "December",
             "status": "Filed",
             "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR3B",
+            "date_of_filing": "2025-01-21",
+            "filing_due_date": "2025-01-22",
+            "financial_year": "2024-2025",
+            "tax_period": "December",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
           },
           {
             "return_type": "GSTR1",
@@ -43334,33 +43164,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-16",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -44792,6 +44595,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-08",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -45215,7 +45027,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-25",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -45224,7 +45036,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-25",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -45445,33 +45257,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-19",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -49120,6 +48905,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR2X",
             "date_of_filing": "2026-03-29",
             "filing_due_date": null,
@@ -49547,7 +49341,7 @@
             "date_of_filing": "2024-12-30",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "October",
+            "tax_period": "November",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -49556,7 +49350,7 @@
             "date_of_filing": "2024-12-30",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "November",
+            "tax_period": "October",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -49660,15 +49454,6 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-09-09",
-            "filing_due_date": "2024-09-11",
-            "financial_year": "2024-2025",
-            "tax_period": "August",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
             "return_type": "GSTR2X",
             "date_of_filing": "2024-09-09",
             "filing_due_date": null,
@@ -49676,6 +49461,15 @@
             "tax_period": "July",
             "status": "Filed",
             "filing_timeliness": "Filed"
+          },
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2024-09-09",
+            "filing_due_date": "2024-09-11",
+            "financial_year": "2024-2025",
+            "tax_period": "August",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
           },
           {
             "return_type": "GSTR3B",
@@ -49775,33 +49569,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-16",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-10",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -49818,6 +49585,15 @@
         "nature_of_business_activities": "Bonded Warehouse | Factory / Manufacturing | Office / Sale Office | Recipient of Goods or Services | Retail Business | Supplier of Services | Warehouse / Depot | Wholesale Business | Works Contract | Others",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
@@ -50474,33 +50250,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-16",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-10",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -50517,6 +50266,15 @@
         "nature_of_business_activities": "Bonded Warehouse | Office / Sale Office | Recipient of Goods or Services | Retail Business | Warehouse / Depot | Others",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
@@ -50927,7 +50685,7 @@
             "date_of_filing": "2025-01-13",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "December",
+            "tax_period": "November",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -50936,7 +50694,7 @@
             "date_of_filing": "2025-01-13",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "November",
+            "tax_period": "December",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -50950,7 +50708,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-27",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -50959,7 +50717,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-27",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -51171,33 +50929,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-12",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-10",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -51898,6 +51629,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -52213,7 +51953,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-23",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -52222,7 +51962,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-23",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -52371,24 +52111,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -53213,6 +52935,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -53636,7 +53367,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-24",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -53645,7 +53376,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-24",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -53866,33 +53597,6 @@
             "filing_due_date": "2024-05-11",
             "financial_year": "2024-2025",
             "tax_period": "April",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-18",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-10",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
           }
@@ -54557,6 +54261,15 @@
         "filing_timeliness": "Filed on Time",
         "filings": [
           {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
+          {
             "return_type": "GSTR3B",
             "date_of_filing": "2026-03-20",
             "filing_due_date": "2026-03-20",
@@ -54980,7 +54693,7 @@
             "filing_timeliness": "Filed on Time"
           },
           {
-            "return_type": "GSTR9",
+            "return_type": "GSTR9C",
             "date_of_filing": "2024-12-30",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -54989,7 +54702,7 @@
             "filing_timeliness": "Filed"
           },
           {
-            "return_type": "GSTR9C",
+            "return_type": "GSTR9",
             "date_of_filing": "2024-12-30",
             "filing_due_date": null,
             "financial_year": "2023-2024",
@@ -55212,33 +54925,6 @@
             "tax_period": "April",
             "status": "Filed",
             "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR3B",
-            "date_of_filing": "2024-04-20",
-            "filing_due_date": "2024-04-20",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
-          },
-          {
-            "return_type": "GSTR2X",
-            "date_of_filing": "2024-04-12",
-            "filing_due_date": null,
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed"
-          },
-          {
-            "return_type": "GSTR1",
-            "date_of_filing": "2024-04-09",
-            "filing_due_date": "2024-04-11",
-            "financial_year": "2023-2024",
-            "tax_period": "March",
-            "status": "Filed",
-            "filing_timeliness": "Filed on Time"
           }
         ]
       },
@@ -55283,6 +54969,15 @@
         "nature_of_business_activities": "Factory / Manufacturing | Warehouse / Depot",
         "filing_timeliness": "Filed on Time",
         "filings": [
+          {
+            "return_type": "GSTR1",
+            "date_of_filing": "2026-04-09",
+            "filing_due_date": "2026-04-11",
+            "financial_year": "2025-2026",
+            "tax_period": "March",
+            "status": "Filed",
+            "filing_timeliness": "Filed on Time"
+          },
           {
             "return_type": "GSTR2X",
             "date_of_filing": "2026-04-07",
@@ -55351,7 +55046,7 @@
             "date_of_filing": "2026-01-19",
             "filing_due_date": null,
             "financial_year": "2025-2026",
-            "tax_period": "August",
+            "tax_period": "September",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -55360,7 +55055,7 @@
             "date_of_filing": "2026-01-19",
             "filing_due_date": null,
             "financial_year": "2025-2026",
-            "tax_period": "September",
+            "tax_period": "August",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -55567,7 +55262,7 @@
             "date_of_filing": "2025-04-25",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "August",
+            "tax_period": "October",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -55603,7 +55298,7 @@
             "date_of_filing": "2025-04-25",
             "filing_due_date": null,
             "financial_year": "2024-2025",
-            "tax_period": "October",
+            "tax_period": "August",
             "status": "Filed",
             "filing_timeliness": "Filed"
           },
@@ -57399,7 +57094,7 @@
     "key_indicators": {
       "revenue": "More than 1000 cr.",
       "profit": "More than 5 cr.",
-      "employee_count": "More than 5000",
+      "employee_count": "Upto 100",
       "pending_cases_filed_against_this_corporate": true,
       "bureau_defaults": false,
       "gst_filing_delay": false,

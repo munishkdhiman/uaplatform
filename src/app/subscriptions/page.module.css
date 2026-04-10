@@ -44,9 +44,12 @@
 /* Plans grid */
 .plansGrid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-5);
-  align-items: start;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  align-items: stretch;
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .planCard {
@@ -189,7 +192,7 @@
 }
 
 /* Responsive */
-@media (max-width: 900px) {
-  .plansGrid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .plansGrid { grid-template-columns: 1fr; }
   .testimonialGrid { grid-template-columns: 1fr; }
 }

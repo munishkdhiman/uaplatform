@@ -1,0 +1,36 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "monthlyPrice": 0,
+    "annualPrice": 0,
+    "description": "Explore unlisted companies with basic access",
+    "features": [
+      "Basic company profiles",
+      "1 detailed company view / day",
+      "3 price alerts",
+      "Limited screener access",
+      "5 AI chat messages / session"
+    ],
+    "cta": "Current Plan",
+    "popular": false,
+    "isActive": true
+  },
+  {
+    "id": "premium",
+    "name": "Pro",
+    "monthlyPrice": 300,
+    "annualPrice": 3000,
+    "description": "Full financial access for serious investors",
+    "features": [
+      "Complete financials & ratios",
+      "Governance & cap table access",
+      "IPO readiness scoring",
+      "Peer comparison tool",
+      "Unlimited AI chat"
+    ],
+    "cta": "Start Pro Trial",
+    "popular": true,
+    "isActive": true
+  }
+]

@@ -5361,7 +5361,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1926-09-16",
               "paid_up_capital": 25000000,
-              "sum_of_charges": 3873556000,
+              "sum_of_charges": 3913556000,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -14278,17 +14278,6 @@
         "severity": "medium"
       },
       {
-        "petitioner": "Hema mansharam Mulchandani Represented by Power Of Attorney - Sheetal Tejwani, Hema mansharam Mulchandani",
-        "respondent": "GODREJ PROPERTIES LIMITED",
-        "court": "Civil Court Senior Division ,Pune",
-        "date": "2025-04-23",
-        "case_status": "Pending",
-        "case_number": "R.C.S./887/2017",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
         "petitioner": "Shantaram Kashinath Bharti, Tanaji Shantaram Bharti, Sambhaji Shantaram Bharti, Shivaji Shantaram Bharti, Lilavati Shantaram Bharti",
         "respondent": "GODREJ PROPERTIES LIMITED",
         "court": "Civil Court Senior Division ,Pune",
@@ -14955,6 +14944,17 @@
         "date": "2017-04-27",
         "case_status": "Pending",
         "case_number": "Civil M.A. /387/2017",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Hema mansharam Mulchandani, Represented by Power of Attorney - Sheetal Tejwani",
+        "respondent": "GODREJ PROPERTIES LIMITED",
+        "court": "Civil Court Senior Division ,Pune",
+        "date": "2026-03-27",
+        "case_status": "Pending",
+        "case_number": "R.C.S. /887/2017",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -19734,7 +19734,7 @@
         ],
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 20000000000
       },
       {
         "rating_date": "2024-11-21",
@@ -19750,7 +19750,7 @@
         ],
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
-        "amount": 20000000000
+        "amount": 5000000000
       },
       {
         "rating_date": "2024-11-21",
@@ -19782,7 +19782,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 26600000000
+        "amount": 13400000000
       },
       {
         "rating_date": "2024-11-21",
@@ -19798,7 +19798,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 13400000000
+        "amount": 26600000000
       },
       {
         "rating_date": "2024-11-21",
@@ -19841,22 +19841,6 @@
       {
         "rating_date": "2024-06-26",
         "rating_agency": "icra",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Commercial Paper",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2024-06-26",
-        "rating_agency": "icra",
         "rating": "A1+ (Assigned)",
         "rating_details": [
           {
@@ -19869,6 +19853,22 @@
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
         "amount": 5000000000
+      },
+      {
+        "rating_date": "2024-06-26",
+        "rating_agency": "icra",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Commercial Paper",
+        "currency": "INR",
+        "amount": 20000000000
       },
       {
         "rating_date": "2024-06-26",
@@ -19900,7 +19900,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 13400000000
+        "amount": 26600000000
       },
       {
         "rating_date": "2024-06-26",
@@ -19916,7 +19916,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 26600000000
+        "amount": 13400000000
       },
       {
         "rating_date": "2024-06-26",
@@ -19991,22 +19991,6 @@
       {
         "rating_date": "2024-02-16",
         "rating_agency": "icra",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture Programme",
-        "currency": "INR",
-        "amount": 40000000000
-      },
-      {
-        "rating_date": "2024-02-16",
-        "rating_agency": "icra",
         "rating": "Withdrawn (AA+/Stable)",
         "rating_details": [
           {
@@ -20019,6 +20003,22 @@
         "type_of_loan": "Non Convertible Debenture Programme",
         "currency": "INR",
         "amount": 0
+      },
+      {
+        "rating_date": "2024-02-16",
+        "rating_agency": "icra",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture Programme",
+        "currency": "INR",
+        "amount": 40000000000
       },
       {
         "rating_date": "2024-02-16",
@@ -20104,7 +20104,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture Programme",
         "currency": "INR",
-        "amount": 20000000000
+        "amount": 30000000000
       },
       {
         "rating_date": "2024-01-10",
@@ -20120,7 +20120,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture Programme",
         "currency": "INR",
-        "amount": 30000000000
+        "amount": 20000000000
       },
       {
         "rating_date": "2024-01-10",
@@ -20961,22 +20961,6 @@
       {
         "rating_date": "2021-04-06",
         "rating_agency": "icra",
-        "rating": "Withdrawn (AA/Positive)",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture Programme",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2021-04-06",
-        "rating_agency": "icra",
         "rating": "AA (Positive/Reaffirmed)",
         "rating_details": [
           {
@@ -20989,6 +20973,22 @@
         "type_of_loan": "Non Convertible Debenture Programme",
         "currency": "INR",
         "amount": 10000000000
+      },
+      {
+        "rating_date": "2021-04-06",
+        "rating_agency": "icra",
+        "rating": "Withdrawn (AA/Positive)",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture Programme",
+        "currency": "INR",
+        "amount": 0
       },
       {
         "rating_date": "2021-04-06",

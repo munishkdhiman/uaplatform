@@ -2367,7 +2367,7 @@
               "paid_up_capital": 0,
               "sum_of_charges": 0,
               "city": "Mumbai",
-              "active_compliance": "ACTIVE compliant",
+              "active_compliance": null,
               "cirp_status": null,
               "designation": "Director",
               "date_of_appointment": "2023-08-11",
@@ -15994,6 +15994,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "MOHAMMED SHAKEEL",
+        "respondent": "RELIANCE COMMUNICATIONS LIMITED",
+        "court": "PRL. CITY CIVIL AND SESSIONS JUDGE",
+        "date": "2026-04-04",
+        "case_status": "Pending",
+        "case_number": "O.S. /7653/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "Mohasin Ali Khan Abid Ali Khan and others, Idris Ahmad Khan Abid Ali Khan, Owais Ahmad Khan Abid Ali Khan",
         "respondent": "RELIANCE COMMUNICATIONS LIMITED",
         "court": "Civil Court Junior Division, Bhatkuli",
@@ -16396,6 +16407,17 @@
         "date": "2026-03-18",
         "case_status": "Pending",
         "case_number": "Execution/100/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "BRIJMOHAN",
+        "respondent": "RELIANCE COMMUNICATIONS LIMITED",
+        "court": "CJ JD Itawa Taluka",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "Execution/6/2022",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -17518,6 +17540,17 @@
         "date": "2014-06-19",
         "case_status": "Pending",
         "case_number": "C.s /1604/2014",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "GTPL Kolkata Cable and Broadband Pariseva Ltd.",
+        "respondent": "RELIANCE COMMUNICATIONS LIMITED",
+        "court": "Commercial Court Rajarhat",
+        "date": "2026-03-06",
+        "case_status": "Pending",
+        "case_number": "TS (Com) /63/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -23933,6 +23966,17 @@
         "case_number": "Telecom Petition/43/2022",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Broadcasting / Telecom Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "RELIANCE COMMUNICATIONS LIMITED",
+        "respondent": "MR. M.K.VENU, AUTHOR/EDITOR, THE WIRE, RADHAKRISHNA MURALIDHAR, MANAGER OF WEBSITE WWW.THEWIRE.IN, FOUNDATION OF INDEPENDENT JOURNALISM (FIJ), PUBLISHER, THE WIRE",
+        "court": "CITY CIVIL AND SESSIONS COURT, AHMEDABAD",
+        "date": "2026-02-19",
+        "case_status": "Pending",
+        "case_number": "CS CCC /252/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
         "severity": "medium"
       },
       {

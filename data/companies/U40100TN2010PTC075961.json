@@ -1,7 +1,7 @@
 {
   "metadata": {
     "api_version": "1.3",
-    "last_updated": "2026-04-01",
+    "last_updated": "2026-04-09",
     "identifier_changed": false
   },
   "data": {
@@ -1493,9 +1493,180 @@
     ],
     "financials": [
       {
+        "year": "2025-03-31",
+        "nature": "STANDALONE",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 16.5,
+          "gross_profit_margin": 99.96,
+          "net_margin": 30.24,
+          "ebitda_margin": 34.79,
+          "return_on_equity": 17.38,
+          "return_on_capital_employed": 22.67,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 2157.1,
+          "current_ratio": 0.81,
+          "quick_ratio": 0.81,
+          "inventory_by_sales_days": 0,
+          "debtors_by_sales_days": 62.84,
+          "payables_by_sales_days": 11.56,
+          "cash_conversion_cycle": 51.28,
+          "sales_by_net_fixed_assets": 10.32
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 7262882000,
+            "producing_properties": null,
+            "intangible_assets": 1458412000,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 3027779000,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 146064844000,
+            "deferred_tax_assets_net": 274065000,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 8689642000,
+            "other_noncurrent_assets": 1985017000,
+            "current_investments": 3701906000,
+            "inventories": 0,
+            "trade_receivables": 15498788000,
+            "cash_and_bank_balances": 5213148000,
+            "short_term_loans_and_advances": 2484390000,
+            "other_current_assets": 4030485000,
+            "given_assets_total": 199691358000
+          },
+          "liabilities": {
+            "share_capital": 52460000,
+            "reserves_and_surplus": 156624686000,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": null,
+            "deferred_government_grants": null,
+            "minority_interest": 0,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": null,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 3786578000,
+            "long_term_provisions": 926176000,
+            "short_term_borrowings": 0,
+            "trade_payables": 2851585000,
+            "other_current_liabilities": 34325926000,
+            "short_term_provisions": 1123947000,
+            "given_liabilities_total": 199691358000
+          },
+          "subTotals": {
+            "total_equity": 156677146000,
+            "total_non_current_liabilities": 4712754000,
+            "total_current_liabilities": 38301458000,
+            "net_fixed_assets": 8721294000,
+            "total_current_assets": 30928717000,
+            "capital_wip": 3027779000,
+            "total_debt": 0,
+            "total_other_non_current_assets": 157013568000
+          },
+          "metadata": {
+            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 24350008000,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 90020034000,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": 34547000,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 34857526000,
+            "total_other_expenses": 23811899000,
+            "operating_profit": 31316062000,
+            "other_income": 7822978000,
+            "depreciation": 3620284000,
+            "profit_before_interest_and_tax": 35518756000,
+            "interest": 16466000,
+            "profit_before_tax_and_exceptional_items_before_tax": 35502290000,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 35502290000,
+            "income_tax": 8277825000,
+            "profit_for_period_from_continuing_operations": 27224465000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": null,
+            "profit_after_tax": 27224465000
+          },
+          "subTotals": {
+            "total_operating_cost": 58703972000
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": 90020034000,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": null,
+            "revenue_from_sale_of_services": null,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 3620284000,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 35502290000,
+          "adjustment_for_finance_cost_and_depreciation": 3629901000,
+          "adjustment_for_current_and_non_current_assets": -11243185000,
+          "adjustment_for_current_and_non_current_liabilities": 8450905000,
+          "other_adjustments_in_operating_activities": -15834865000,
+          "cash_flows_from_used_in_operating_activities": 20505046000,
+          "cash_outflow_from_purchase_of_assets": 20162706000,
+          "cash_inflow_from_sale_of_assets": 108951000,
+          "income_from_assets": 6581038000,
+          "other_adjustments_in_investing_activities": null,
+          "cash_flows_from_used_in_investing_activities": -13472717000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": 27803000,
+          "cash_inflow_from_raisng_capital_and_borrowings": null,
+          "interest_and_dividends_paid": 3000000000,
+          "other_adjustments_in_financing_activities": null,
+          "cash_flows_from_used_in_financing_activities": -3027803000,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 4004526000,
+          "adjustments_to_cash_and_cash_equivalents": -43561000,
+          "incr_decr_in_cash_cash_equv": 3960965000,
+          "cash_flow_statement_at_end_of_period": 5213148000
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 4551000,
+          "insurance_expenses": 31300000,
+          "power_and_fuel": 350961000
+        },
+        "auditor": {
+          "auditor_name": "AMUL S K",
+          "auditor_firm_name": "AMUL & ASSOCIATES",
+          "pan": "AABFA3266B",
+          "membership_number": "026665",
+          "firm_registration_number": "000105S",
+          "address": "PLOT NO.2207, 7TH\nSTREET, 11TH MAIN\nROAD, ANNA\nNAGAR WEST\nCHENNAI 600040"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
         "year": "2024-03-31",
         "nature": "STANDALONE",
-        "stated_on": "2024-03-31",
+        "stated_on": "2025-03-31",
         "filing_type": "XBRL",
         "filing_standard": "Schedule III",
         "ratios": {
@@ -1508,8 +1679,8 @@
           "debt_ratio": 0,
           "debt_by_equity": 0,
           "interest_coverage_ratio": 2020.94,
-          "current_ratio": 3.05,
-          "quick_ratio": 3.05,
+          "current_ratio": 1.7,
+          "quick_ratio": 1.7,
           "inventory_by_sales_days": 0,
           "debtors_by_sales_days": 32.87,
           "payables_by_sales_days": 10.93,
@@ -1524,17 +1695,17 @@
             "preproducing_properties": null,
             "tangible_assets_capital_work_in_progress": 1945950000,
             "intangible_assets_under_development": null,
-            "noncurrent_investments": 45604518000,
+            "noncurrent_investments": 95338808000,
             "deferred_tax_assets_net": 32338000,
             "foreign_curr_monetary_item_trans_diff_asset_account": null,
-            "long_term_loans_and_advances": 6022746000,
-            "other_noncurrent_assets": 2383937000,
-            "current_investments": 87963037000,
+            "long_term_loans_and_advances": 6022745000,
+            "other_noncurrent_assets": 2418935000,
+            "current_investments": 38228748000,
             "inventories": 0,
             "trade_receivables": 6959583000,
             "cash_and_bank_balances": 1252183000,
-            "short_term_loans_and_advances": 2768872000,
-            "other_current_assets": 3205876000,
+            "short_term_loans_and_advances": 2740782000,
+            "other_current_assets": 3198968000,
             "given_assets_total": 166327532000
           },
           "liabilities": {
@@ -1547,27 +1718,27 @@
             "long_term_borrowings": 0,
             "deferred_tax_liabilities_net": null,
             "foreign_curr_monetary_item_trans_diff_liability_account": null,
-            "other_long_term_liabilities": 0,
+            "other_long_term_liabilities": 2710402000,
             "long_term_provisions": 741679000,
             "short_term_borrowings": 0,
             "trade_payables": 2313780000,
-            "other_current_liabilities": 29201154000,
+            "other_current_liabilities": 26490752000,
             "short_term_provisions": 2002174000,
             "given_liabilities_total": 166327532000
           },
           "subTotals": {
             "total_equity": 132068745000,
-            "total_non_current_liabilities": 741679000,
-            "total_current_liabilities": 33517108000,
+            "total_non_current_liabilities": 3452081000,
+            "total_current_liabilities": 30806706000,
             "net_fixed_assets": 8188492000,
-            "total_current_assets": 102149551000,
+            "total_current_assets": 52380264000,
             "capital_wip": 1945950000,
             "total_debt": 0,
-            "total_other_non_current_assets": 54043539000
+            "total_other_non_current_assets": 103812826000
           },
           "metadata": {
-            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1_XBRL075961Consolidated-ZCPL-2023-24-2.pdf"
+            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
           },
           "notes": {
             "gross_fixed_assets": 20383986000,
@@ -1578,12 +1749,12 @@
           "lineItems": {
             "net_revenue": 77271816000,
             "total_cost_of_materials_consumed": 0,
-            "total_purchases_of_stock_in_trade": null,
+            "total_purchases_of_stock_in_trade": 0,
             "total_changes_in_inventories_or_finished_goods": 0,
             "total_employee_benefit_expense": 27296423000,
-            "total_other_expenses": 18915404000,
-            "operating_profit": 31059989000,
-            "other_income": 6189312000,
+            "total_other_expenses": 18915405000,
+            "operating_profit": 31059988000,
+            "other_income": 6189313000,
             "depreciation": 2763994000,
             "profit_before_interest_and_tax": 34485307000,
             "interest": 17064000,
@@ -1597,7 +1768,7 @@
             "profit_after_tax": 27990272000
           },
           "subTotals": {
-            "total_operating_cost": 46211827000
+            "total_operating_cost": 46211828000
           },
           "revenue_breakup": {
             "revenue_from_operations": 77271816000,
@@ -1616,27 +1787,27 @@
             "depletion": null
           },
           "metadata": {
-            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1_XBRL075961Consolidated-ZCPL-2023-24-2.pdf"
+            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
           }
         },
         "cash_flow": {
           "profit_before_tax": 34468243000,
           "adjustment_for_finance_cost_and_depreciation": 2769810000,
-          "adjustment_for_current_and_non_current_assets": -4315846000,
+          "adjustment_for_current_and_non_current_assets": -7155389000,
           "adjustment_for_current_and_non_current_liabilities": 4661534000,
-          "other_adjustments_in_operating_activities": -14369260000,
-          "cash_flows_from_used_in_operating_activities": 23214481000,
+          "other_adjustments_in_operating_activities": -11529716000,
+          "cash_flows_from_used_in_operating_activities": 23214482000,
           "cash_outflow_from_purchase_of_assets": 27848982000,
           "cash_inflow_from_sale_of_assets": 52461000,
           "income_from_assets": 5625838000,
-          "other_adjustments_in_investing_activities": 0,
+          "other_adjustments_in_investing_activities": null,
           "cash_flows_from_used_in_investing_activities": -22170683000,
-          "cash_outflow_from_repayment_of_capital_and_borrowings": 17181000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": 17182000,
           "cash_inflow_from_raisng_capital_and_borrowings": null,
           "interest_and_dividends_paid": 2500000000,
           "other_adjustments_in_financing_activities": null,
-          "cash_flows_from_used_in_financing_activities": -2517181000,
+          "cash_flows_from_used_in_financing_activities": -2517182000,
           "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": -1473383000,
           "adjustments_to_cash_and_cash_equivalents": -2494000,
           "incr_decr_in_cash_cash_equv": -1475877000,
@@ -1908,8 +2079,8 @@
             "total_other_non_current_assets": 36525639000
           },
           "metadata": {
-            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1_ZCPL-XBRL075961Consolidated-2.pdf"
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
           },
           "notes": {
             "gross_fixed_assets": 11016196000,
@@ -1958,8 +2129,8 @@
             "depletion": null
           },
           "metadata": {
-            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1_ZCPL-XBRL075961Consolidated-2.pdf"
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
           }
         },
         "cash_flow": {
@@ -3311,9 +3482,180 @@
         "auditor_additional": null
       },
       {
+        "year": "2025-03-31",
+        "nature": "CONSOLIDATED",
+        "stated_on": "2025-03-31",
+        "filing_type": "XBRL",
+        "filing_standard": "Schedule III",
+        "ratios": {
+          "revenue_growth": 17.76,
+          "gross_profit_margin": null,
+          "net_margin": 25.92,
+          "ebitda_margin": 31.27,
+          "return_on_equity": 18.23,
+          "return_on_capital_employed": 24.79,
+          "debt_ratio": 0,
+          "debt_by_equity": 0,
+          "interest_coverage_ratio": 325.41,
+          "current_ratio": 1.11,
+          "quick_ratio": 1.11,
+          "inventory_by_sales_days": 0.23,
+          "debtors_by_sales_days": 53.64,
+          "payables_by_sales_days": 22.9,
+          "cash_conversion_cycle": 30.97,
+          "sales_by_net_fixed_assets": 2.81
+        },
+        "bs": {
+          "assets": {
+            "tangible_assets": 40595039000,
+            "producing_properties": null,
+            "intangible_assets": 3210795000,
+            "preproducing_properties": null,
+            "tangible_assets_capital_work_in_progress": 17038422000,
+            "intangible_assets_under_development": null,
+            "noncurrent_investments": 100075892000,
+            "deferred_tax_assets_net": 1114691000,
+            "foreign_curr_monetary_item_trans_diff_asset_account": null,
+            "long_term_loans_and_advances": 11784924000,
+            "other_noncurrent_assets": 4507322000,
+            "current_investments": 6297677000,
+            "inventories": 79203000,
+            "trade_receivables": 18093356000,
+            "cash_and_bank_balances": 18801527000,
+            "short_term_loans_and_advances": 7139115000,
+            "other_current_assets": 9686609000,
+            "given_assets_total": 238424572000
+          },
+          "liabilities": {
+            "share_capital": 52460000,
+            "reserves_and_surplus": 175032393000,
+            "money_received_against_share_warrants": null,
+            "share_application_money_pending_allotment": null,
+            "deferred_government_grants": null,
+            "minority_interest": 4257000,
+            "long_term_borrowings": 0,
+            "deferred_tax_liabilities_net": 2075921000,
+            "foreign_curr_monetary_item_trans_diff_liability_account": null,
+            "other_long_term_liabilities": 6308703000,
+            "long_term_provisions": 1001898000,
+            "short_term_borrowings": 0,
+            "trade_payables": 7726059000,
+            "other_current_liabilities": 44290387000,
+            "short_term_provisions": 1932494000,
+            "given_liabilities_total": 238424572000
+          },
+          "subTotals": {
+            "total_equity": 175089110000,
+            "total_non_current_liabilities": 9386522000,
+            "total_current_liabilities": 53948940000,
+            "net_fixed_assets": 43805834000,
+            "total_current_assets": 60097487000,
+            "capital_wip": 17038422000,
+            "total_debt": 0,
+            "total_other_non_current_assets": 117482829000
+          },
+          "metadata": {
+            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
+          },
+          "notes": {
+            "gross_fixed_assets": 80420585000,
+            "trade_receivable_exceeding_six_months": null
+          }
+        },
+        "pnl": {
+          "lineItems": {
+            "net_revenue": 123129573000,
+            "total_cost_of_materials_consumed": 0,
+            "total_purchases_of_stock_in_trade": null,
+            "total_changes_in_inventories_or_finished_goods": 0,
+            "total_employee_benefit_expense": 43471928000,
+            "total_other_expenses": 41149353000,
+            "operating_profit": 38508292000,
+            "other_income": 12309890000,
+            "depreciation": 7410969000,
+            "profit_before_interest_and_tax": 43407213000,
+            "interest": 133393000,
+            "profit_before_tax_and_exceptional_items_before_tax": 43273820000,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 43273820000,
+            "income_tax": 11120407000,
+            "profit_for_period_from_continuing_operations": 32153413000,
+            "profit_from_discontinuing_operation_after_tax": 0,
+            "minority_interest_and_profit_from_associates_and_joint_ventures": -237608000,
+            "profit_after_tax": 31915805000
+          },
+          "subTotals": {
+            "total_operating_cost": 84621281000
+          },
+          "revenue_breakup": {
+            "revenue_from_operations": 123129573000,
+            "revenue_from_interest": null,
+            "revenue_from_other_financial_services": null,
+            "revenue_from_sale_of_products": null,
+            "revenue_from_sale_of_services": null,
+            "other_operating_revenues": null,
+            "excise_duty": null,
+            "service_tax_collected": null,
+            "other_duties_taxes_collected": null
+          },
+          "depreciation_breakup": {
+            "depreciation": 7410969000,
+            "amortisation": null,
+            "depletion": null
+          },
+          "metadata": {
+            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
+          }
+        },
+        "cash_flow": {
+          "profit_before_tax": 43273820000,
+          "adjustment_for_finance_cost_and_depreciation": 7494334000,
+          "adjustment_for_current_and_non_current_assets": -9647736000,
+          "adjustment_for_current_and_non_current_liabilities": 11858000000,
+          "other_adjustments_in_operating_activities": -21636597000,
+          "cash_flows_from_used_in_operating_activities": 31341821000,
+          "cash_outflow_from_purchase_of_assets": 23596791000,
+          "cash_inflow_from_sale_of_assets": 306243000,
+          "income_from_assets": 6984846000,
+          "other_adjustments_in_investing_activities": 50133000,
+          "cash_flows_from_used_in_investing_activities": -16255569000,
+          "cash_outflow_from_repayment_of_capital_and_borrowings": 362803000,
+          "cash_inflow_from_raisng_capital_and_borrowings": null,
+          "interest_and_dividends_paid": 3000000000,
+          "other_adjustments_in_financing_activities": -853000,
+          "cash_flows_from_used_in_financing_activities": -3363656000,
+          "incr_decr_in_cash_cash_equv_before_effect_of_excg_rate_changes": 11722596000,
+          "adjustments_to_cash_and_cash_equivalents": -43561000,
+          "incr_decr_in_cash_cash_equv": 11679035000,
+          "cash_flow_statement_at_end_of_period": 18788953000
+        },
+        "pnl_key_schedule": {
+          "managerial_remuneration": 0,
+          "payment_to_auditors": 93920000,
+          "insurance_expenses": 80642000,
+          "power_and_fuel": 390638000
+        },
+        "auditor": {
+          "auditor_name": "AMUL S K",
+          "auditor_firm_name": "AMUL & ASSOCIATES",
+          "pan": "AABFA3266B",
+          "membership_number": "026665",
+          "firm_registration_number": "000105S",
+          "address": "PLOT NO.2207, 7TH\nSTREET, 11TH MAIN\nROAD, ANNA\nNAGAR WEST\nCHENNAI 600040"
+        },
+        "auditor_comments": {
+          "report_has_adverse_remarks": false,
+          "disclosures_auditor_report": [],
+          "disclosures_director_report": []
+        },
+        "auditor_additional": null
+      },
+      {
         "year": "2024-03-31",
         "nature": "CONSOLIDATED",
-        "stated_on": "2024-03-31",
+        "stated_on": "2025-03-31",
         "filing_type": "XBRL",
         "filing_standard": "Schedule III",
         "ratios": {
@@ -3326,8 +3668,8 @@
           "debt_ratio": 0,
           "debt_by_equity": 0,
           "interest_coverage_ratio": 691.46,
-          "current_ratio": 2.69,
-          "quick_ratio": 2.69,
+          "current_ratio": 1.6,
+          "quick_ratio": 1.6,
           "inventory_by_sales_days": 0.76,
           "debtors_by_sales_days": 45.06,
           "payables_by_sales_days": 13,
@@ -3338,22 +3680,22 @@
           "assets": {
             "tangible_assets": 33898918000,
             "producing_properties": null,
-            "intangible_assets": 3108420000,
+            "intangible_assets": 3108421000,
             "preproducing_properties": null,
             "tangible_assets_capital_work_in_progress": 11035711000,
             "intangible_assets_under_development": null,
-            "noncurrent_investments": 7238127000,
+            "noncurrent_investments": 56972417000,
             "deferred_tax_assets_net": 99297000,
             "foreign_curr_monetary_item_trans_diff_asset_account": null,
             "long_term_loans_and_advances": 10595073000,
             "other_noncurrent_assets": 4994314000,
-            "current_investments": 92363209000,
+            "current_investments": 42628920000,
             "inventories": 218815000,
             "trade_receivables": 12909413000,
             "cash_and_bank_balances": 7155255000,
             "short_term_loans_and_advances": 1695247000,
             "other_current_assets": 8622403000,
-            "given_assets_total": 193934202000
+            "given_assets_total": 193934204000
           },
           "liabilities": {
             "share_capital": 52460000,
@@ -3363,29 +3705,29 @@
             "deferred_government_grants": null,
             "minority_interest": 5111000,
             "long_term_borrowings": 0,
-            "deferred_tax_liabilities_net": 99250000,
+            "deferred_tax_liabilities_net": 99251000,
             "foreign_curr_monetary_item_trans_diff_liability_account": null,
             "other_long_term_liabilities": 884365000,
             "long_term_provisions": 1883631000,
             "short_term_borrowings": 0,
-            "trade_payables": 3723373000,
+            "trade_payables": 3723374000,
             "other_current_liabilities": 40664617000,
             "short_term_provisions": 1249384000,
-            "given_liabilities_total": 193934202000
+            "given_liabilities_total": 193934204000
           },
           "subTotals": {
             "total_equity": 145429582000,
-            "total_non_current_liabilities": 2867246000,
-            "total_current_liabilities": 45637374000,
-            "net_fixed_assets": 37007338000,
-            "total_current_assets": 122964342000,
+            "total_non_current_liabilities": 2867247000,
+            "total_current_liabilities": 45637375000,
+            "net_fixed_assets": 37007339000,
+            "total_current_assets": 73230053000,
             "capital_wip": 11035711000,
             "total_debt": 0,
-            "total_other_non_current_assets": 22926811000
+            "total_other_non_current_assets": 72661101000
           },
           "metadata": {
-            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1_XBRL075961Consolidated-ZCPL-2023-24-2.pdf"
+            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
           },
           "notes": {
             "gross_fixed_assets": 66169706000,
@@ -3399,23 +3741,23 @@
             "total_purchases_of_stock_in_trade": null,
             "total_changes_in_inventories_or_finished_goods": 0,
             "total_employee_benefit_expense": 33721977000,
-            "total_other_expenses": 31692471000,
-            "operating_profit": 39145968000,
+            "total_other_expenses": 31692980000,
+            "operating_profit": 39145459000,
             "other_income": 7373355000,
             "depreciation": 5141434000,
-            "profit_before_interest_and_tax": 41377889000,
+            "profit_before_interest_and_tax": 41377380000,
             "interest": 59841000,
-            "profit_before_tax_and_exceptional_items_before_tax": 41318048000,
-            "exceptional_items_before_tax": -510000,
-            "profit_before_tax": 41317538000,
-            "income_tax": 8196408000,
+            "profit_before_tax_and_exceptional_items_before_tax": 41317539000,
+            "exceptional_items_before_tax": null,
+            "profit_before_tax": 41317539000,
+            "income_tax": 8196409000,
             "profit_for_period_from_continuing_operations": 33121130000,
             "profit_from_discontinuing_operation_after_tax": 0,
             "minority_interest_and_profit_from_associates_and_joint_ventures": -126939000,
             "profit_after_tax": 32994191000
           },
           "subTotals": {
-            "total_operating_cost": 65414448000
+            "total_operating_cost": 65414957000
           },
           "revenue_breakup": {
             "revenue_from_operations": 104560416000,
@@ -3434,16 +3776,16 @@
             "depletion": null
           },
           "metadata": {
-            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/ca80fff9418333aa9962263b04a21b21v1_XBRL075961Consolidated-ZCPL-2023-24-2.pdf"
+            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1.pdf",
+            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/a5227f97d7e24e66ccf3861dd7f34ab5v1_620490688-ZCPL-XBRL075961Standalone-2024-25-3.pdf"
           }
         },
         "cash_flow": {
-          "profit_before_tax": 41317538000,
+          "profit_before_tax": 41317539000,
           "adjustment_for_finance_cost_and_depreciation": 5220338000,
           "adjustment_for_current_and_non_current_assets": -7710076000,
           "adjustment_for_current_and_non_current_liabilities": 8700823000,
-          "other_adjustments_in_operating_activities": -12925278000,
+          "other_adjustments_in_operating_activities": -12925279000,
           "cash_flows_from_used_in_operating_activities": 34603345000,
           "cash_outflow_from_purchase_of_assets": 37262492000,
           "cash_inflow_from_sale_of_assets": 89666000,
@@ -3726,8 +4068,8 @@
             "total_other_non_current_assets": 17849767000
           },
           "metadata": {
-            "doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1_ZCPL-XBRL075961Consolidated-2.pdf"
+            "doc_id": null,
+            "xml_to_pdf_converted_doc_id": null
           },
           "notes": {
             "gross_fixed_assets": 41657427000,
@@ -3776,8 +4118,8 @@
             "depletion": null
           },
           "metadata": {
-            "docId": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1.pdf",
-            "xml_to_pdf_converted_doc_id": "942/U40100TN2010PTC075961/mca/AnnualReturnsEform/0f553b3fe10cf6db3811bb1a2278b383v1_ZCPL-XBRL075961Consolidated-2.pdf"
+            "docId": null,
+            "xml_to_pdf_converted_doc_id": null
           }
         },
         "cash_flow": {
@@ -5194,6 +5536,20 @@
     "nbfc_financials": [],
     "financial_parameters": [
       {
+        "year": "2025",
+        "nature": "STANDALONE",
+        "earning_fc": 78964151000,
+        "expenditure_fc": null,
+        "transaction_related_parties_as_18": 76009724000,
+        "employee_benefit_expense": 34857526000,
+        "number_of_employees": null,
+        "prescribed_csr_expenditure": 652171000,
+        "total_amount_csr_spent_for_financial_year": 652171000,
+        "gross_fixed_assets": 24350008000,
+        "trade_receivable_exceeding_six_months": null,
+        "proposed_dividend": "Yes"
+      },
+      {
         "year": "2024",
         "nature": "STANDALONE",
         "earning_fc": 69675652000,
@@ -5367,6 +5723,760 @@
       }
     ],
     "related_party_transactions": [
+      {
+        "financial_year": "2025-03-31",
+        "company": [
+          {
+            "name": "AADAI PRIVATE LIMITED",
+            "legal_name": "AADAI PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 653000,
+            "cin": "U17309TN2022PTC157308"
+          },
+          {
+            "name": "AARDHRAA TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "AARDHRAA TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 17582000,
+            "cin": "U72900TN2022PTC154384"
+          },
+          {
+            "name": "AARDHRAA TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "AARDHRAA TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 617000,
+            "cin": "U72900TN2022PTC154384"
+          },
+          {
+            "name": "ARATTAI TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+            "legal_name": "ARATTAI TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 90000000,
+            "cin": "U62013TN2024PTC170737"
+          },
+          {
+            "name": "ARATTAI TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+            "legal_name": "ARATTAI TECHNOLOGY SOLUTIONS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 691000,
+            "cin": "U62013TN2024PTC170737"
+          },
+          {
+            "name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "legal_name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 1234205000,
+            "cin": "U45203TN2006PTC059591"
+          },
+          {
+            "name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "legal_name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 3250004000,
+            "cin": "U45203TN2006PTC059591"
+          },
+          {
+            "name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "legal_name": "ESTANCIA IT PARK PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 65262000,
+            "cin": "U45203TN2006PTC059591"
+          },
+          {
+            "name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "legal_name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 217199000,
+            "cin": "U45400TN2012PTC085508"
+          },
+          {
+            "name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "legal_name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 2100000000,
+            "cin": "U45400TN2012PTC085508"
+          },
+          {
+            "name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "legal_name": "HIGHLAND VALLEY CORPORATION PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 24007000,
+            "cin": "U45400TN2012PTC085508"
+          },
+          {
+            "name": "ILAKKU INDUSTRIAL PARK PRIVATE LIMITED",
+            "legal_name": "ILAKKU INDUSTRIAL PARK PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 2000,
+            "cin": "U41000TN1981PTC008926"
+          },
+          {
+            "name": "ILAKKU INDUSTRIAL PARK PRIVATE LIMITED",
+            "legal_name": "ILAKKU INDUSTRIAL PARK PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 277000,
+            "cin": "U41000TN1981PTC008926"
+          },
+          {
+            "name": "JEEVAMRUTHAM HOSPITALITY PRIVATE LIMITED",
+            "legal_name": "JEEVAMRUTHAM HOSPITALITY PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 122078000,
+            "cin": "U55101TN2012PTC088939"
+          },
+          {
+            "name": "SIGNALCHIP INNOVATIONS PRIVATE LIMITED",
+            "legal_name": "SIGNALCHIP INNOVATIONS PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Others",
+            "amount": 110000000,
+            "cin": "U32100KA2010PTC054471"
+          },
+          {
+            "name": "SIGNALCHIP INNOVATIONS PRIVATE LIMITED",
+            "legal_name": "SIGNALCHIP INNOVATIONS PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Revenue",
+            "amount": 31359000,
+            "cin": "U32100KA2010PTC054471"
+          },
+          {
+            "name": "SILECTRIC SEMICONDUCTOR MANUFACTURING PRIVATE LIMITED",
+            "legal_name": "SILECTRIC SEMICONDUCTOR MANUFACTURING PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 140000,
+            "cin": "U26101TN2024PTC168756"
+          },
+          {
+            "name": "SILECTRIC SEMICONDUCTOR MANUFACTURING PRIVATE LIMITED",
+            "legal_name": "SILECTRIC SEMICONDUCTOR MANUFACTURING PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 19111000,
+            "cin": "U26101TN2024PTC168756"
+          },
+          {
+            "name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "legal_name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Expense",
+            "amount": 48941000,
+            "cin": "U85310TN2017OPC119807"
+          },
+          {
+            "name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "legal_name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Others",
+            "amount": 1514000,
+            "cin": "U85310TN2017OPC119807"
+          },
+          {
+            "name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "legal_name": "SUGAH HEALTHCORP (OPC) PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Revenue",
+            "amount": 274000,
+            "cin": "U85310TN2017OPC119807"
+          },
+          {
+            "name": "VIDYA GREEN FARMS PRIVATE LIMITED",
+            "legal_name": "VIDYA GREEN FARMS PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Expense",
+            "amount": 8508000,
+            "cin": "U52100TN2012PTC088949"
+          },
+          {
+            "name": "VIPUS ADVANCED MATERIALS PRIVATE LIMITED",
+            "legal_name": "VIPUS ADVANCED MATERIALS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 85000000,
+            "cin": "U30305TZ2023PTC029174"
+          },
+          {
+            "name": "VIPUS ADVANCED MATERIALS PRIVATE LIMITED",
+            "legal_name": "VIPUS ADVANCED MATERIALS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1631000,
+            "cin": "U30305TZ2023PTC029174"
+          },
+          {
+            "name": "VOXELGRIDS INNOVATIONS PRIVATE LIMITED",
+            "legal_name": "VOXELGRIDS INNOVATIONS PRIVATE LIMITED",
+            "relationship": "Associate",
+            "type_of_transaction": "Others",
+            "amount": 90000000,
+            "cin": "U29100KA2017PTC101502"
+          },
+          {
+            "name": "VOXELGRIDS INNOVATIONS PRIVATE LIMITED",
+            "legal_name": "VOXELGRIDS INNOVATIONS PRIVATE LIMITED",
+            "relationship": "Associate",
+            "type_of_transaction": "Revenue",
+            "amount": 4991000,
+            "cin": "U29100KA2017PTC101502"
+          },
+          {
+            "name": "ZAPPYWORKS SOFTWARE SOLUTIONS PRIVATE LIMITED",
+            "legal_name": "ZAPPYWORKS SOFTWARE SOLUTIONS PRIVATE LIMITED",
+            "relationship": "We could not Identify the Relationship Category",
+            "type_of_transaction": "Expense",
+            "amount": 109393000,
+            "cin": "U72900TN2017PTC116002"
+          },
+          {
+            "name": "ZENTRON LABS PRIVATE LIMITED",
+            "legal_name": "ZENTRON LABS PRIVATE LIMITED",
+            "relationship": "Associate",
+            "type_of_transaction": "Others",
+            "amount": 299999000,
+            "cin": "U72200KA2012PTC064501"
+          },
+          {
+            "name": "ZENTRON LABS PRIVATE LIMITED",
+            "legal_name": "ZENTRON LABS PRIVATE LIMITED",
+            "relationship": "Associate",
+            "type_of_transaction": "Revenue",
+            "amount": 2198000,
+            "cin": "U72200KA2012PTC064501"
+          },
+          {
+            "name": "ZOHO COMMERCE TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "ZOHO COMMERCE TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 495000,
+            "cin": "U62011TN2023PTC165602"
+          },
+          {
+            "name": "ZOHO COMMUNICATIONS PRIVATE LIMITED",
+            "legal_name": "ZOHO COMMUNICATIONS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 30000000,
+            "cin": "U64200TN2021PTC148689"
+          },
+          {
+            "name": "ZOHO COMMUNICATIONS PRIVATE LIMITED",
+            "legal_name": "ZOHO COMMUNICATIONS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 871000,
+            "cin": "U64200TN2021PTC148689"
+          },
+          {
+            "name": "ZOHO FINANCE PRIVATE LIMITED",
+            "legal_name": "ZOHO FINANCE PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 755000,
+            "cin": "U65991TN2022PTC152892"
+          },
+          {
+            "name": "ZOHO FINANCE PRIVATE LIMITED",
+            "legal_name": "ZOHO FINANCE PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 1500000000,
+            "cin": "U65991TN2022PTC152892"
+          },
+          {
+            "name": "ZOHO FINANCE PRIVATE LIMITED",
+            "legal_name": "ZOHO FINANCE PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 3091000,
+            "cin": "U65991TN2022PTC152892"
+          },
+          {
+            "name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 34547000,
+            "cin": "U72900TN2021PTC141945"
+          },
+          {
+            "name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 265000000,
+            "cin": "U72900TN2021PTC141945"
+          },
+          {
+            "name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "legal_name": "ZOHO PAYMENT TECHNOLOGIES PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 19045000,
+            "cin": "U72900TN2021PTC141945"
+          },
+          {
+            "name": "ZOHO POWER PROJECTS PRIVATE LIMITED",
+            "legal_name": "ZOHO POWER PROJECTS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 300000000,
+            "cin": "U40106TN2022PTC149062"
+          },
+          {
+            "name": "ZOHO POWER PROJECTS PRIVATE LIMITED",
+            "legal_name": "ZOHO POWER PROJECTS PRIVATE LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 541000,
+            "cin": "U40106TN2022PTC149062"
+          }
+        ],
+        "llp": [
+          {
+            "name": "ZOHO BUSINESS SERVICES LLP",
+            "legal_name": "ZOHO BUSINESS SERVICES LLP",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 110048000,
+            "llpin": "AAP-1990"
+          },
+          {
+            "name": "ZOHO BUSINESS SERVICES LLP",
+            "legal_name": "ZOHO BUSINESS SERVICES LLP",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 386000,
+            "llpin": "AAP-1990"
+          }
+        ],
+        "individual": [
+          {
+            "name": "DANDAPANI\nRAJENDRAN",
+            "legal_name": "DANDAPANI\nRAJENDRAN",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "03066550"
+          },
+          {
+            "name": "LOGESWARI",
+            "legal_name": "LOGESWARI",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": null
+          },
+          {
+            "name": "MANI VEMBU",
+            "legal_name": "MANI VEMBU",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "01715764"
+          },
+          {
+            "name": "NAVANEETHAN\nJAI ANAND",
+            "legal_name": "NAVANEETHAN\nJAI ANAND",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "01756238"
+          },
+          {
+            "name": "RADHA VEMBU",
+            "legal_name": "RADHA VEMBU",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "01743610"
+          },
+          {
+            "name": "SRIDHAR VEMBU",
+            "legal_name": "SRIDHAR VEMBU",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "02973524"
+          },
+          {
+            "name": "SRIDHAR VEMBU",
+            "legal_name": "SRIDHAR VEMBU",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Others",
+            "amount": "****",
+            "din": "02973524"
+          },
+          {
+            "name": "Shailesk Kumar",
+            "legal_name": "Shailesk Kumar",
+            "relationship": "Key Management Personnel and Their Relatives",
+            "type_of_transaction": "Expense",
+            "amount": "****",
+            "din": "02161152"
+          }
+        ],
+        "others": [
+          {
+            "name": "NAVA FARMS INC",
+            "legal_name": "NAVA FARMS INC",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 240000
+          },
+          {
+            "name": "PT ZOHO TECHNOLOGIES INDONESIA",
+            "legal_name": "PT ZOHO TECHNOLOGIES INDONESIA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 366000
+          },
+          {
+            "name": "PT ZOHO TECHNOLOGIES INDONESIA",
+            "legal_name": "PT ZOHO TECHNOLOGIES INDONESIA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 121382000
+          },
+          {
+            "name": "ZOHO BUSINESS SERVICES INC",
+            "legal_name": "ZOHO BUSINESS SERVICES INC",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 240000
+          },
+          {
+            "name": "ZOHO CANADA CORPORATION",
+            "legal_name": "ZOHO CANADA CORPORATION",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 4949000
+          },
+          {
+            "name": "ZOHO CANADA CORPORATION",
+            "legal_name": "ZOHO CANADA CORPORATION",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 4327310000
+          },
+          {
+            "name": "ZOHO CHARITABLE TRUST",
+            "legal_name": "ZOHO CHARITABLE TRUST",
+            "relationship": "Companies KMP or Their Relatives have Significant Influence",
+            "type_of_transaction": "Expense",
+            "amount": 65500000
+          },
+          {
+            "name": "ZOHO CORPORATION B.V,NETHERLAND",
+            "legal_name": "ZOHO CORPORATION B.V,NETHERLAND",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 163739000
+          },
+          {
+            "name": "ZOHO CORPORATION B.V,NETHERLAND",
+            "legal_name": "ZOHO CORPORATION B.V,NETHERLAND",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 12481284000
+          },
+          {
+            "name": "ZOHO CORPORATION BRASIL TECHNOLOGIA LTDA",
+            "legal_name": "ZOHO CORPORATION BRASIL TECHNOLOGIA LTDA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 350490000
+          },
+          {
+            "name": "ZOHO CORPORATION BRASIL TECHNOLOGIA LTDA",
+            "legal_name": "ZOHO CORPORATION BRASIL TECHNOLOGIA LTDA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 29593000
+          },
+          {
+            "name": "ZOHO CORPORATION COLOMBIA S.A.S",
+            "legal_name": "ZOHO CORPORATION COLOMBIA S.A.S",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 155200000
+          },
+          {
+            "name": "ZOHO CORPORATION COLOMBIA S.A.S",
+            "legal_name": "ZOHO CORPORATION COLOMBIA S.A.S",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 3607000
+          },
+          {
+            "name": "ZOHO CORPORATION FRANCE SAS",
+            "legal_name": "ZOHO CORPORATION FRANCE SAS",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1032000
+          },
+          {
+            "name": "ZOHO CORPORATION GMBH",
+            "legal_name": "ZOHO CORPORATION GMBH",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 36384000
+          },
+          {
+            "name": "ZOHO CORPORATION GMBH",
+            "legal_name": "ZOHO CORPORATION GMBH",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 3703982000
+          },
+          {
+            "name": "ZOHO CORPORATION LIMITED",
+            "legal_name": "ZOHO CORPORATION LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 40749000
+          },
+          {
+            "name": "ZOHO CORPORATION LIMITED",
+            "legal_name": "ZOHO CORPORATION LIMITED",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 6872650000
+          },
+          {
+            "name": "ZOHO CORPORATION PTE LTD., SINGAPORE",
+            "legal_name": "ZOHO CORPORATION PTE LTD., SINGAPORE",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 316057000
+          },
+          {
+            "name": "ZOHO CORPORATION PTE LTD., SINGAPORE",
+            "legal_name": "ZOHO CORPORATION PTE LTD., SINGAPORE",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 10190864000
+          },
+          {
+            "name": "ZOHO CORPORATION PTY LTD",
+            "legal_name": "ZOHO CORPORATION PTY LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 1120000
+          },
+          {
+            "name": "ZOHO CORPORATION PTY LTD",
+            "legal_name": "ZOHO CORPORATION PTY LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 3576848000
+          },
+          {
+            "name": "ZOHO CORPORATION SOUTH AFRICA PTY LTD",
+            "legal_name": "ZOHO CORPORATION SOUTH AFRICA PTY LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 20977000
+          },
+          {
+            "name": "ZOHO CORPORATION SOUTH AFRICA PTY LTD",
+            "legal_name": "ZOHO CORPORATION SOUTH AFRICA PTY LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 405590000
+          },
+          {
+            "name": "ZOHO CORPORATION VIETNAM CO., LTD",
+            "legal_name": "ZOHO CORPORATION VIETNAM CO., LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 240000
+          },
+          {
+            "name": "ZOHO EGYPT",
+            "legal_name": "ZOHO EGYPT",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 13795000
+          },
+          {
+            "name": "ZOHO JAPAN CORPORATION",
+            "legal_name": "ZOHO JAPAN CORPORATION",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 20051000
+          },
+          {
+            "name": "ZOHO JAPAN CORPORATION",
+            "legal_name": "ZOHO JAPAN CORPORATION",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 553372000
+          },
+          {
+            "name": "ZOHO SOFTWARE TRADING L.L.C DUBAI",
+            "legal_name": "ZOHO SOFTWARE TRADING L.L.C DUBAI",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 1079000
+          },
+          {
+            "name": "ZOHO SOFTWARE TRADING L.L.C DUBAI",
+            "legal_name": "ZOHO SOFTWARE TRADING L.L.C DUBAI",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1505816000
+          },
+          {
+            "name": "ZOHO SPAIN",
+            "legal_name": "ZOHO SPAIN",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1435000
+          },
+          {
+            "name": "ZOHO TECHNOLOGIES LIMITED-NIGERIA",
+            "legal_name": "ZOHO TECHNOLOGIES LIMITED-NIGERIA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 6718000
+          },
+          {
+            "name": "ZOHO TECHNOLOGIES LIMITED-NIGERIA",
+            "legal_name": "ZOHO TECHNOLOGIES LIMITED-NIGERIA",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1167000
+          },
+          {
+            "name": "ZOHO(BEIJING) TECHNOLIGY CO., LTD",
+            "legal_name": "ZOHO(BEIJING) TECHNOLIGY CO., LTD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 435943000
+          },
+          {
+            "name": "ZOHOCORP MEXICI S.A de C.V.",
+            "legal_name": "ZOHOCORP MEXICI S.A de C.V.",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 3009000
+          },
+          {
+            "name": "ZOHOCORP MEXICI S.A de C.V.",
+            "legal_name": "ZOHOCORP MEXICI S.A de C.V.",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 425822000
+          },
+          {
+            "name": "Zoho Corporation LLC",
+            "legal_name": "Zoho Corporation LLC",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 240000
+          },
+          {
+            "name": "Zoho Corporation W.L.L",
+            "legal_name": "Zoho Corporation W.L.L",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 44523000
+          },
+          {
+            "name": "Zoho Corporation W.L.L",
+            "legal_name": "Zoho Corporation W.L.L",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 240000
+          },
+          {
+            "name": "Zoho Private Limited PSC (Jordan)",
+            "legal_name": "Zoho Private Limited PSC (Jordan)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 62725000
+          },
+          {
+            "name": "Zoho Software Solutions Private Limited",
+            "legal_name": "Zoho Software Solutions Private Limited",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 48613000
+          },
+          {
+            "name": "Zoho Software Solutions Private Limited",
+            "legal_name": "Zoho Software Solutions Private Limited",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 252000
+          },
+          {
+            "name": "Zoho Technologies Corporation (W.e.f  18th November 2024)    (Formarly Zoho Corporation)",
+            "legal_name": "Zoho Technologies Corporation (W.e.f  18th November 2024)    (Formarly Zoho Corporation)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 4487806000
+          },
+          {
+            "name": "Zoho Technologies SDN BHD",
+            "legal_name": "Zoho Technologies SDN BHD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Others",
+            "amount": 44250000
+          },
+          {
+            "name": "Zoho Technologies SDN BHD",
+            "legal_name": "Zoho Technologies SDN BHD",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 17980000
+          },
+          {
+            "name": "Zoho Technology Company (Formerly Zoho Corporation Saudi Arabia for Design)",
+            "legal_name": "Zoho Technology Company (Formerly Zoho Corporation Saudi Arabia for Design)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 10314000
+          },
+          {
+            "name": "Zoho Technology Company (Formerly Zoho Corporation Saudi Arabia for Design)",
+            "legal_name": "Zoho Technology Company (Formerly Zoho Corporation Saudi Arabia for Design)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 1284519000
+          },
+          {
+            "name": "Zoho Technology Corporation US (Formerly Known as ZOHO CORPOATION U.S.A)",
+            "legal_name": "Zoho Technology Corporation US (Formerly Known as ZOHO CORPOATION U.S.A)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Expense",
+            "amount": 165304000
+          },
+          {
+            "name": "Zoho Technology Corporation US (Formerly Known as ZOHO CORPOATION U.S.A)",
+            "legal_name": "Zoho Technology Corporation US (Formerly Known as ZOHO CORPOATION U.S.A)",
+            "relationship": "Subsidiary",
+            "type_of_transaction": "Revenue",
+            "amount": 21083768000
+          }
+        ]
+      },
       {
         "financial_year": "2024-03-31",
         "company": [
@@ -7293,12 +8403,111 @@
         "exemption_status_edli": "UNEXEMPTED",
         "exemption_status_pension": "UNEXEMPTED",
         "exemption_status_pf": "UNEXEMPTED",
-        "latest_wage_month": "AUG-25",
+        "latest_wage_month": "FEB-26",
         "latest_date_of_credit": null,
-        "no_of_employees": 17648,
-        "amount": 236938966,
-        "payment_timeliness": "Paid on Time",
+        "no_of_employees": 17687,
+        "amount": 273392073,
+        "payment_timeliness": "Payment After Due Date in last 12 Months.",
         "filing_details": [
+          {
+            "wage_month": "FEB-26",
+            "trrn": "2603418057669",
+            "date_of_credit": "2026-03-11",
+            "payment_due_date": "2026-03-15",
+            "no_of_employees": 17687,
+            "amount": 273392073,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2602418049392",
+            "date_of_credit": "2026-02-12",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 1,
+            "amount": 10602,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2602418046000",
+            "date_of_credit": "2026-02-09",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 17667,
+            "amount": 269146990,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-25",
+            "trrn": "2602418046268",
+            "date_of_credit": "2026-02-09",
+            "payment_due_date": "2026-01-15",
+            "no_of_employees": 1,
+            "amount": 2461,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "DEC-25",
+            "trrn": "2601418036156",
+            "date_of_credit": "2026-01-12",
+            "payment_due_date": "2026-01-15",
+            "no_of_employees": 17677,
+            "amount": 288375987,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-25",
+            "trrn": "2512418026646",
+            "date_of_credit": "2025-12-11",
+            "payment_due_date": "2025-12-15",
+            "no_of_employees": 1,
+            "amount": 3995,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-25",
+            "trrn": "2512418024587",
+            "date_of_credit": "2025-12-10",
+            "payment_due_date": "2025-12-15",
+            "no_of_employees": 17636,
+            "amount": 281671548,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2512418026014",
+            "date_of_credit": "2025-12-11",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 1,
+            "amount": 2495,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2511418014637",
+            "date_of_credit": "2025-11-12",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 17632,
+            "amount": 236299322,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510418006024",
+            "date_of_credit": "2025-10-13",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 13160,
+            "amount": 184378510,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510418005973",
+            "date_of_credit": "2025-10-13",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 4469,
+            "amount": 52144104,
+            "payment_timeliness": "Paid on Time"
+          },
           {
             "wage_month": "AUG-25",
             "trrn": "4182509003294",
@@ -7630,114 +8839,6 @@
             "payment_due_date": "2024-04-15",
             "no_of_employees": 3420,
             "amount": 36238102,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "4182403003276",
-            "date_of_credit": "2024-03-11",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 3336,
-            "amount": 37906154,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "4182403003275",
-            "date_of_credit": "2024-03-11",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 12287,
-            "amount": 170164992,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "4182402006587",
-            "date_of_credit": "2024-02-14",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 12237,
-            "amount": 164406605,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "4182402006586",
-            "date_of_credit": "2024-02-14",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 3251,
-            "amount": 34986283,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "4182401005090",
-            "date_of_credit": "2024-01-11",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 12127,
-            "amount": 177676982,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "4182401005089",
-            "date_of_credit": "2024-01-12",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 3104,
-            "amount": 35354213,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "4182312003112",
-            "date_of_credit": "2023-12-12",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 12045,
-            "amount": 157029759,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "4182312003109",
-            "date_of_credit": "2023-12-13",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 2548,
-            "amount": 24811356,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "4182311003110",
-            "date_of_credit": "2023-11-11",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 11974,
-            "amount": 157751166,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "4182311003104",
-            "date_of_credit": "2023-11-10",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2507,
-            "amount": 24536334,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "4182310003190",
-            "date_of_credit": "2023-10-11",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 11897,
-            "amount": 139243553,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "4182310003177",
-            "date_of_credit": "2023-10-11",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2457,
-            "amount": 21787980,
             "payment_timeliness": "Paid on Time"
           }
         ]
@@ -9005,11 +10106,19 @@
           "share_holding_percentage": 99.6
         },
         {
+          "legal_name": "PT Zoho Technologies Indonesia",
+          "share_holding_percentage": 99.6
+        },
+        {
           "legal_name": "ZOH JAPAN CORPORATION",
           "share_holding_percentage": 100
         },
         {
           "legal_name": "ZOHO BEIJING TECHNOLOGY CO. LTD",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "ZOHO BUSINESS SERVICES INC",
           "share_holding_percentage": 100
         },
         {
@@ -9077,6 +10186,10 @@
           "share_holding_percentage": 100
         },
         {
+          "legal_name": "ZOHO CORPORATION VIETNAM Co. Ltd (English version)  (Vietnamese name : CÔNG TY TNHH ZOHO CORPORATION VIT NAM)",
+          "share_holding_percentage": 100
+        },
+        {
           "legal_name": "ZOHO PRIVATE LIMITED PSC ",
           "share_holding_percentage": 100
         },
@@ -9113,11 +10226,123 @@
           "share_holding_percentage": 100
         },
         {
+          "legal_name": "ZOHO TECHNOLOGIES SDN. BHD. (Malaysia)",
+          "share_holding_percentage": 100
+        },
+        {
           "legal_name": "ZOHO VENTURES PTE. LTD.",
           "share_holding_percentage": 100
         },
         {
           "legal_name": "ZOHOCORP MEXICO S.A. DE C.V.",
+          "share_holding_percentage": 99.81
+        },
+        {
+          "legal_name": "Zoho (China) Technology Co., Limited (CHINA)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Canada Corporation",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation\n\nBrasil Tecnologia\n\nLTDA",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation B.V. (THE NETHERLANDS)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Colombia S.A.S",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Egypt",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation France SAS",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation GmbH (Germany)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation LLC",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Limited, United Kingdom",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Ltd",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Pte. Ltd., Singapore",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation Pty Limited",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation S.r.l. (Italy)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation South Africa (Pty) Limited",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Corporation W.L.L",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Japan Corporation (JAPAN)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Private Limited PSC (Jordan)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Software Solutions Private Limited",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Software Trading L.L.C",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Software Trading S.L.",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Technologies (Mauritius) Private Limited",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Technologies Company (Foremerly Known As Zoho Corporation Saudi Arabia for Design)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Technologies Limited",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Technology Corporation (Formerly known as Zoho Corporation)",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zoho Ventures Pte. Ltd.",
+          "share_holding_percentage": 100
+        },
+        {
+          "legal_name": "Zohocorp Mexico S.A. de C.V.",
           "share_holding_percentage": 99.81
         }
       ]
@@ -9181,12 +10406,28 @@
       "llp": [],
       "others": [
         {
+          "legal_name": "BOSON MOTOR INC",
+          "share_holding_percentage": 35.75
+        },
+        {
           "legal_name": "BOSON MOTORS INC",
           "share_holding_percentage": 35.75
         },
         {
           "legal_name": "LUSA DYNAMICS INC",
           "share_holding_percentage": 35
+        },
+        {
+          "legal_name": "LUSA Dynamics Inc. dba Production Robotics",
+          "share_holding_percentage": 35
+        },
+        {
+          "legal_name": "VEMBU TECHNOLOGIES PRIVATE LIMITED",
+          "share_holding_percentage": 43.3
+        },
+        {
+          "legal_name": "ZENTRON LABS PRIVATE LIMITED",
+          "share_holding_percentage": 38.44
         }
       ]
     },
@@ -9224,40 +10465,66 @@
       {
         "bizIndustry": "Information Technology",
         "bizSegment": "Software Services",
-        "refYear": "2024",
+        "refYear": "2025",
         "peers": [
           {
             "cin": "U40100TN2010PTC075961",
             "legalName": "ZOHO CORPORATION PRIVATE LIMITED",
-            "revenue": 77271816000,
+            "revenue": 90020034000,
             "city": "Kanchipuram"
           },
           {
             "cin": "U72200KA1996PTC020063",
             "legalName": "SAP INDIA PRIVATE LIMITED",
-            "revenue": 73520000000,
+            "revenue": 85991000000,
             "city": "BENGALURU"
-          },
-          {
-            "cin": "U28111KA1996PTC020333",
-            "legalName": "NCR CORPORATION INDIA PRIVATE LIMITED",
-            "revenue": 53396000000,
-            "city": "KARNATAKA"
           },
           {
             "cin": "L72200MH1989PLC053666",
             "legalName": "ORACLE FINANCIAL SERVICES SOFTWARE LIMITED",
-            "revenue": 47845000000,
+            "revenue": 50991000000,
             "city": "MUMBAI"
           },
           {
-            "cin": "U29141TN1984FTC010913",
-            "legalName": "KONE ELEVATOR INDIA PRIVATE LIMITED",
-            "revenue": 33205000000,
-            "city": "KANCHIPURAM"
+            "cin": "U28111KA1996PTC020333",
+            "legalName": "NCR CORPORATION INDIA PRIVATE LIMITED",
+            "revenue": 45673000000,
+            "city": "KARNATAKA"
+          },
+          {
+            "cin": "U72900DL2010FTC206379",
+            "legalName": "SOFTWAREONE INDIA PRIVATE LIMITED",
+            "revenue": 41609740000,
+            "city": "NEW DELHI"
           }
         ],
         "benchMarks": [
+          {
+            "year": "2025",
+            "no_of_peers_in_sample": 30,
+            "revenue": 9002.0034,
+            "revenue_growth": 16.5,
+            "net_margin": 30.24,
+            "ebitda_margin": 34.79,
+            "return_on_equity": 17.38,
+            "sales_by_net_fixed_assets": 10.32,
+            "inventory_holding_period": 0,
+            "debtor_days_outstanding": 62.84,
+            "trade_payable_days": 11.56,
+            "cash_conversion_cycle": 51.28,
+            "debt_by_equity": 0,
+            "median_revenue": 1041.9363,
+            "median_revenue_growth": 16.73,
+            "median_net_margin": 10.245000000000001,
+            "median_ebitda_margin": 14.545,
+            "median_return_on_equity": 24.625,
+            "median_sales_by_net_fixed_assets": 11.215,
+            "median_inventory_holding_period": 0,
+            "median_debtor_days_outstanding": 67.78999999999999,
+            "median_trade_payable_days": 18.88,
+            "median_cash_conversion_cycle": 53.28,
+            "median_debt_by_equity": 0
+          },
           {
             "year": "2024",
             "no_of_peers_in_sample": 30,
@@ -9272,16 +10539,16 @@
             "trade_payable_days": 10.93,
             "cash_conversion_cycle": 21.939999999999998,
             "debt_by_equity": 0,
-            "median_revenue": 893.239,
-            "median_revenue_growth": 15.645,
-            "median_net_margin": 10.285,
-            "median_ebitda_margin": 16.884999999999998,
-            "median_return_on_equity": 21.28,
-            "median_sales_by_net_fixed_assets": 10.655,
+            "median_revenue": 892.31,
+            "median_revenue_growth": 17.854999999999997,
+            "median_net_margin": 9.725,
+            "median_ebitda_margin": 15.65,
+            "median_return_on_equity": 21.19,
+            "median_sales_by_net_fixed_assets": 11.045,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 64.965,
-            "median_trade_payable_days": 16.225,
-            "median_cash_conversion_cycle": 48.32,
+            "median_debtor_days_outstanding": 64.39500000000001,
+            "median_trade_payable_days": 16.455000000000002,
+            "median_cash_conversion_cycle": 46.79,
             "median_debt_by_equity": 0
           },
           {
@@ -9298,16 +10565,16 @@
             "trade_payable_days": 8.35,
             "cash_conversion_cycle": 33.92,
             "debt_by_equity": 0,
-            "median_revenue": 763.275,
+            "median_revenue": 750.0839,
             "median_revenue_growth": 31.68,
-            "median_net_margin": 12.31,
-            "median_ebitda_margin": 19.45,
-            "median_return_on_equity": 22.71,
-            "median_sales_by_net_fixed_assets": 11.935,
+            "median_net_margin": 10.405000000000001,
+            "median_ebitda_margin": 18.97,
+            "median_return_on_equity": 22.13,
+            "median_sales_by_net_fixed_assets": 13.525,
             "median_inventory_holding_period": 0,
             "median_debtor_days_outstanding": 64.08500000000001,
-            "median_trade_payable_days": 14.030000000000001,
-            "median_cash_conversion_cycle": 39.955,
+            "median_trade_payable_days": 19.1,
+            "median_cash_conversion_cycle": 39.595000000000006,
             "median_debt_by_equity": 0
           },
           {
@@ -9324,42 +10591,16 @@
             "trade_payable_days": 12.89,
             "cash_conversion_cycle": 12.370000000000001,
             "debt_by_equity": 0,
-            "median_revenue": 593.4635,
-            "median_revenue_growth": 33.79,
-            "median_net_margin": 9.735,
-            "median_ebitda_margin": 17.33,
-            "median_return_on_equity": 19.924999999999997,
-            "median_sales_by_net_fixed_assets": 12.309999999999999,
+            "median_revenue": 557.7005,
+            "median_revenue_growth": 29.8,
+            "median_net_margin": 10.190000000000001,
+            "median_ebitda_margin": 16.075,
+            "median_return_on_equity": 27.53,
+            "median_sales_by_net_fixed_assets": 12.37,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 64.985,
-            "median_trade_payable_days": 21.165,
+            "median_debtor_days_outstanding": 60.59,
+            "median_trade_payable_days": 25.695,
             "median_cash_conversion_cycle": 44.71,
-            "median_debt_by_equity": 0
-          },
-          {
-            "year": "2021",
-            "no_of_peers_in_sample": 30,
-            "revenue": 4311.1025,
-            "revenue_growth": 80.96,
-            "net_margin": 45.73,
-            "ebitda_margin": 55.08,
-            "return_on_equity": 35.83,
-            "sales_by_net_fixed_assets": 25.48,
-            "inventory_holding_period": 0,
-            "debtor_days_outstanding": 57.02,
-            "trade_payable_days": 3.88,
-            "cash_conversion_cycle": 53.14,
-            "debt_by_equity": 0,
-            "median_revenue": 431.107,
-            "median_revenue_growth": 12.13,
-            "median_net_margin": 7.824999999999999,
-            "median_ebitda_margin": 18.525,
-            "median_return_on_equity": 15.655,
-            "median_sales_by_net_fixed_assets": 12.495000000000001,
-            "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 70.97,
-            "median_trade_payable_days": 25.84,
-            "median_cash_conversion_cycle": 52.760000000000005,
             "median_debt_by_equity": 0
           }
         ]
@@ -16571,12 +17812,12 @@
     },
     "legal_cases_of_financial_disputes": [],
     "probe_financial_score": {
-      "overall_financial_score": 5,
-      "growth_score": 4,
+      "overall_financial_score": 4,
+      "growth_score": 5,
       "profitability_score": 4,
-      "liquidity_score": 4,
+      "liquidity_score": 2,
       "solvency_score": 5,
-      "efficiency_score": 5
+      "efficiency_score": 4
     },
     "key_indicators": {
       "revenue": "More than 1000 cr.",
@@ -16585,12 +17826,12 @@
       "pending_cases_filed_against_this_corporate": true,
       "bureau_defaults": false,
       "gst_filing_delay": false,
-      "epf_payment_delay": false
+      "epf_payment_delay": true
     },
     "filing_dates": {
       "aoc_4": {
-        "financial_year": "2024-03-31",
-        "filing_date": "2025-01-24"
+        "financial_year": "2025-03-31",
+        "filing_date": "2026-01-23"
       },
       "mgt_7": {
         "financial_year": "2025-03-31",

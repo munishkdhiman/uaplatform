@@ -1,0 +1,208 @@
+'use client';
+
+import React, { useState } from 'react';
+import styles from './IPOTrackerTab.module.css';
+import { PremiumGate } from '@/components/ui/PremiumGate/PremiumGate';
+import type { ProbeData } from '@/lib/probeTypes';
+import type { UserTier } from '@/lib/auth-types';
+import type { IPOSummaryResult } from '@/lib/aiEnrichment';
+
+type IPOStatus = 'DRHP Filed' | 'RHP Filed' | 'SEBI Observations' | 'SEBI Approved' | 'IPO Postponed' | 'No DRHP' | 'Listed' | 'Not Filed';
+
+interface IPODetails {
+  status?: IPOStatus;
+  bralmName?: string;
+  priceBand?: string;
+  lotSize?: number;
+  issueSize?: string;
+  gmp?: string;
+  openDate?: string;
+  closeDate?: string;
+  allotmentDate?: string;
+}
+
+const STATUS_CONFIG: Record<string, { label: string; color: string; bg: string; icon: string; sub: string }> = {
+  'DRHP Filed':        { label: 'DRHP Filed',           color: 'var(--color-accent)',    bg: 'var(--color-accent-dim)',    icon: '📄', sub: 'Draft Red Herring Prospectus submitted to SEBI' },
+  'RHP Filed':         { label: 'RHP Filed',             color: 'var(--color-primary)',   bg: 'var(--color-primary-dim)',   icon: '📋', sub: 'Red Herring Prospectus filed — IPO imminent' },
+  'SEBI Observations': { label: 'SEBI Observations',     color: 'var(--color-warning)',   bg: 'rgba(245,158,11,0.08)',      icon: '⚖️', sub: 'SEBI has issued observations on the filing' },
+  'SEBI Approved':     { label: 'SEBI Approved',         color: 'var(--color-tertiary)',  bg: 'var(--color-tertiary-dim)', icon: '✅', sub: 'SEBI has approved the DRHP — IPO listing pending' },
+  'IPO Postponed':     { label: 'IPO Postponed',         color: 'var(--color-secondary)', bg: 'var(--color-secondary-dim)', icon: '⏸️', sub: 'DRHP filed & approved, but IPO listing has been deferred' },
+  'Listed':            { label: 'Listed',                color: 'var(--color-success)',   bg: 'var(--color-success-dim)',   icon: '🏦', sub: 'Company is publicly listed on a stock exchange' },
+  'No DRHP':           { label: 'No DRHP Filed',         color: 'var(--color-slate)',     bg: 'var(--color-bg-secondary)', icon: '⏳', sub: 'No IPO filing on record with SEBI' },
+  'Not Filed':         { label: 'No DRHP Filed',         color: 'var(--color-slate)',     bg: 'var(--color-bg-secondary)', icon: '⏳', sub: 'No IPO filing on record with SEBI' },
+};
+
+const FILTER_OPTIONS: IPOStatus[] = ['DRHP Filed', 'RHP Filed', 'SEBI Observations', 'No DRHP'];
+
+export function IPOTrackerTab({ data, userTier }: { data: ProbeData; userTier: UserTier }) {
+  const [notified, setNotified] = useState(false);
+  const [filterStatus, setFilterStatus] = useState<IPOStatus | 'All'>('All');
+
+  const ipoDetails: IPODetails = (data as any).ipo_details ?? {};
+  const aiIpo: IPOSummaryResult | null = (data as any).ai_ipo ?? null;
+
+  // Status: prefer AI-derived, fall back to raw ipo_details, then Not Filed
+  const displayStatus: string = aiIpo?.ipoStatus ?? ipoDetails.status ?? 'Not Filed';
+  const statusCfg = STATUS_CONFIG[displayStatus] ?? STATUS_CONFIG['Not Filed'];
+  const isFiled = !['No DRHP', 'Not Filed'].includes(displayStatus);
+
+  const scoreColor = (s: number) =>
+    s >= 7 ? 'var(--color-success)' : s >= 4 ? 'var(--color-warning)' : 'var(--color-danger)';
+
+  return (
+    <PremiumGate requiredTier="free" userTier={userTier} label="IPO Tracker" id="gate-ipo">
+      <div className={styles.container}>
+
+        {/* ── Header: status badge + SEBI link ── */}
+        <div className={styles.headerRow}>
+          <div className={styles.statusBadge} style={{ background: statusCfg.bg, color: statusCfg.color }}>
+            <span className={styles.statusIcon}>{statusCfg.icon}</span>
+            <div className={styles.statusInfo}>
+              <span className={styles.statusLabel}>{statusCfg.label}</span>
+              <span className={styles.statusSub}>{statusCfg.sub}</span>
+            </div>
+          </div>
+
+          {/* SEBI filing link — shown when there's a filing */}
+          {isFiled && (
+            <a
+              href={
+                aiIpo?.sebiUrl ||
+                // SEBI DRHP issuer search page — pre-fill with company name
+                `https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpo=yes&fpoType=1&search=yes&companyName=${encodeURIComponent(data.company.legal_name)}`
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.sebiLink}
+            >
+              <span className={styles.sebiLinkIcon}>🏛️</span>
+              <div className={styles.sebiLinkText}>
+                <span className={styles.sebiLinkLabel}>View on SEBI</span>
+                <span className={styles.sebiLinkSub}>
+                  {aiIpo?.sebiUrl ? 'Direct filing link' : 'Search DRHP filings'}
+                </span>
+              </div>
+              <span className={styles.sebiArrow}>↗</span>
+            </a>
+          )}
+        </div>
+
+        {/* ── AI IPO Summary (generated by admin) ── */}
+        {aiIpo ? (
+          <div className={styles.summaryPanel}>
+            <p className={styles.contextLine}>{aiIpo.statusContext}</p>
+
+            {/* Readiness Score */}
+            <div className={styles.scoreRow}>
+              <span className={styles.scoreLabel}>IPO Readiness Score</span>
+              <div className={styles.scoreTrack}>
+                <div
+                  className={styles.scoreFill}
+                  style={{ width: `${aiIpo.ipoReadinessScore * 10}%`, background: scoreColor(aiIpo.ipoReadinessScore) }}
+                />
+              </div>
+              <span className={styles.scoreVal} style={{ color: scoreColor(aiIpo.ipoReadinessScore) }}>
+                {aiIpo.ipoReadinessScore}/10
+              </span>
+              {/* Show only the horizon label (SHORT TERM / MEDIUM TERM / LONG TERM) as a badge */}
+              <span className={styles.verdictBadge}>
+                {aiIpo.investorVerdict?.split(' - ')[0] ?? aiIpo.investorVerdict}
+              </span>
+            </div>
+            {/* Full rationale sits below the score row */}
+            {aiIpo.investorVerdict?.includes(' - ') && (
+              <p className={styles.verdictRationale}>
+                {aiIpo.investorVerdict.split(' - ').slice(1).join(' - ')}
+              </p>
+            )}
+
+            {/* DRHP Summary */}
+            {aiIpo.drhpSummary && (
+              <div className={styles.summaryBlock}>
+                <div className={styles.blockTitle}><span className={styles.blockIcon}>📑</span> DRHP Summary</div>
+                <p className={styles.summaryText}>{aiIpo.drhpSummary}</p>
+              </div>
+            )}
+
+            {/* Highlights + Watch Points */}
+            {(aiIpo.keyHighlights?.length > 0 || aiIpo.watchPoints?.length > 0) && (
+              <div className={styles.twoCols}>
+                {aiIpo.keyHighlights?.length > 0 && (
+                  <div className={styles.highlightsBlock}>
+                    <div className={styles.blockTitle}><span className={styles.blockIcon}>🚀</span> Key Highlights</div>
+                    <ul className={styles.pointsList}>
+                      {aiIpo.keyHighlights.map((h, i) => <li key={i} className={styles.bull}>{h}</li>)}
+                    </ul>
+                  </div>
+                )}
+                {aiIpo.watchPoints?.length > 0 && (
+                  <div className={styles.watchBlock}>
+                    <div className={styles.blockTitle}><span className={styles.blockIcon}>⚠️</span> Watch Points</div>
+                    <ul className={styles.pointsList}>
+                      {aiIpo.watchPoints.map((w, i) => <li key={i} className={styles.bear}>{w}</li>)}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
+
+            <div className={styles.modelTag}>
+              For Education purpose only · Not investment advice
+            </div>
+          </div>
+        ) : (
+          <div className={styles.emptyPrompt}>
+            <div className={styles.emptyIcon}>📊</div>
+            <p className={styles.emptyText}>
+              {isFiled
+                ? `${data.company.legal_name} has an active IPO filing. IPO analysis will appear here once generated by the research team.`
+                : `${data.company.legal_name} has not filed a DRHP with SEBI yet. Our research team monitors for IPO readiness — check back soon.`}
+            </p>
+          </div>
+        )}
+
+        {/* ── IPO Details grid (if filed) ── */}
+        {isFiled && (ipoDetails.bralmName || ipoDetails.priceBand || ipoDetails.openDate) && (
+          <div className={styles.detailsGrid}>
+            {ipoDetails.bralmName    && <DetailCard label="BRLM"       value={ipoDetails.bralmName} />}
+            {ipoDetails.priceBand   && <DetailCard label="Price Band"  value={ipoDetails.priceBand} />}
+            {ipoDetails.lotSize     && <DetailCard label="Lot Size"    value={String(ipoDetails.lotSize)} />}
+            {ipoDetails.issueSize   && <DetailCard label="Issue Size"  value={ipoDetails.issueSize} />}
+            {ipoDetails.gmp         && <DetailCard label="GMP"         value={ipoDetails.gmp} />}
+            {ipoDetails.openDate    && <DetailCard label="Open Date"   value={ipoDetails.openDate} />}
+            {ipoDetails.closeDate   && <DetailCard label="Close Date"  value={ipoDetails.closeDate} />}
+            {ipoDetails.allotmentDate && <DetailCard label="Allotment" value={ipoDetails.allotmentDate} />}
+          </div>
+        )}
+
+        {/* ── Compact Notify CTA ── */}
+        <div className={styles.notifyBar}>
+          <div className={styles.notifyText}>
+            <span className={styles.notifyIcon}>🔔</span>
+            <span>
+              <strong>Want to be the first to know?</strong>
+              {' '}Get alerts when {data.company.legal_name} files or updates its DRHP.
+            </span>
+          </div>
+          <button
+            className={`${styles.notifyBtn} ${notified ? styles.notifyBtnDone : ''}`}
+            onClick={() => setNotified(true)}
+            disabled={notified}
+          >
+            {notified ? '✓ Notified' : 'Notify Me on IPO'}
+          </button>
+        </div>
+
+      </div>
+    </PremiumGate>
+  );
+}
+
+function DetailCard({ label, value }: { label: string; value: string }) {
+  return (
+    <div style={{ background: 'var(--color-bg-secondary)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-sm)', padding: '10px 14px' }}>
+      <div style={{ fontSize: '0.65rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--color-text-muted)', marginBottom: '4px' }}>{label}</div>
+      <div style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--color-text-primary)' }}>{value}</div>
+    </div>
+  );
+}

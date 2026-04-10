@@ -1,7 +1,9 @@
 import { getAllCompanies } from '@/lib/companyDataLoader';
 import { HomeContent } from '@/components/home/HomeContent';
+import { getPricingPlans } from '@/lib/pricingLoader';
 
 export default function HomePage() {
   const companies = getAllCompanies();
-  return <HomeContent companies={companies} />;
+  const pricing = getPricingPlans();
+  return <HomeContent companies={companies} pricing={pricing} />;
 }

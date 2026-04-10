@@ -1,0 +1,71 @@
+{
+  "indicative_price": {
+    "price": 185,
+    "currency": "INR",
+    "source": "admin_manual",
+    "sourceLabel": "Admin Override",
+    "fetchedAt": "2026-04-09T19:06:09.492Z",
+    "note": "Manually set by admin"
+  },
+  "company": {
+    "cin": "U93030MH2011PTC222709",
+    "legal_name": "PhonePe Limited",
+    "efiling_status": "Active",
+    "incorporation_date": "2011-10-04",
+    "paid_up_capital": 712030310,
+    "sum_of_charges": 490700000,
+    "authorized_capital": 720000000,
+    "active_compliance": "ACTIVE compliant",
+    "cirp_status": null,
+    "lei": {
+      "number": "335800O7E5788A23E952",
+      "status": "ISSUED",
+      "registration_date": "2021-06-29",
+      "last_updated_date": "2025-07-24",
+      "next_renewal_date": "2026-07-25"
+    },
+    "registered_address": {
+      "full_address": "Unit No.709, 72 Corp, Saki Vihar Road, Bandi Bazar, Nair Wadi, Saki Naka , Mumbai, Mumbai, Mumbai, Maharashtra - 400072",
+      "address_line1": "Unit No.709, 72 Corp, Saki Vihar Road",
+      "address_line2": "Bandi Bazar, Nair Wadi, Saki Naka , Mumbai",
+      "city": "Mumbai",
+      "pincode": "400072",
+      "state": "Maharashtra"
+    },
+    "business_address": {
+      "address_line1": "709, 72 Corp, Saki Vihar Road,",
+      "address_line2": "Bandi Bazar, Nair Wadi, Saki Naka",
+      "city": "Mumbai",
+      "pincode": 400072,
+      "state": "MAHARASHTRA"
+    },
+    "pan": "AAJCA9563G",
+    "website": "https://indelauto.in/",
+    "classification": "Private Limited Indian Non-Government Company",
+    "status": "Unlisted",
+    "next_cin": null,
+    "last_agm_date": "2024-09-30",
+    "last_filing_date": "2024-03-31",
+    "email": "cs@indelcorp.in"
+  },
+  "ai_ipo": {
+    "ipoStatus": "IPO Postponed",
+    "filingDate": "2025-10-03",
+    "statusContext": "PhonePe initially filed confidential IPO papers in September 2024 and an updated DRHP in January 2026, receiving SEBI approval, but has temporarily paused its IPO plans due to geopolitical tensions and market volatility.",
+    "drhpSummary": "PhonePe's DRHP outlines a $1.3 billion (₹12,000 crore) IPO entirely as an Offer For Sale (OFS) of approximately 50.66 million equity shares by existing shareholders, including Walmart, Tiger Global, and Microsoft. The company will not receive any proceeds from the issue.",
+    "keyHighlights": [
+      "PhonePe reported strong revenue growth of 40% year-on-year in FY25, reaching ₹7,115 crore.",
+      "The company achieved a positive profit after tax of ₹630 crore and an adjusted EBITDA of ₹1,477 crore in FY25.",
+      "PhonePe dominates the UPI market in India with over 48% market share by value."
+    ],
+    "watchPoints": [
+      "The IPO is structured as a complete Offer For Sale, meaning PhonePe will not receive any direct funds from the IPO.",
+      "The company's new platforms, such as Share.Market and Indus Appstore, are currently incurring losses as the company prioritizes growth.",
+      "PhonePe's IPO plans have been temporarily paused due to geopolitical tensions and market volatility."
+    ],
+    "investorVerdict": "MEDIUM TERM - PhonePe demonstrates strong market leadership and improving financials, but the current IPO postponement and reliance on OFS warrant a cautious medium-term outlook for investors.",
+    "ipoReadinessScore": 6,
+    "sebiUrl": null,
+    "generatedAt": "2026-04-09T20:06:25.142Z"
+  }
+}

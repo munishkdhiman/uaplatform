@@ -2947,8 +2947,8 @@
               "legal_name": "ORBIS FINANCIAL CORPORATION LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "2005-11-28",
-              "paid_up_capital": 1253742100,
-              "sum_of_charges": 15195000000,
+              "paid_up_capital": 1254257600,
+              "sum_of_charges": 18195000000,
               "city": "Gurgaon",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -4658,7 +4658,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2007-08-24",
               "paid_up_capital": 3128230000,
-              "sum_of_charges": 39877135370.04,
+              "sum_of_charges": 38316218271.04,
               "city": "Kolkata",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -7731,7 +7731,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -37379,6 +37379,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Aditya Vikram Kedia",
+        "respondent": "ITC LIMITED",
+        "court": "City Civil Court, Calcutta",
+        "date": "2026-03-06",
+        "case_status": "Pending",
+        "case_number": "TS /1375/2019",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "Neelam Hanif",
         "respondent": "ITC LIMITED",
         "court": "City Civil Court, Calcutta",
@@ -37594,6 +37605,17 @@
         "date": "2025-10-13",
         "case_status": "Pending",
         "case_number": "OS /161/2023",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "KALYAN SHRAMIK SANGH",
+        "respondent": "ITC LIMITED",
+        "court": "Haridwar Civil Judge Junior Division",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "Original Civil Suit/132/2023",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -38166,6 +38188,17 @@
         "date": null,
         "case_status": "Pending",
         "case_number": "CSTAY/1315/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "PRAVEEN KUMAR SULTANIA",
+        "respondent": "ITC LIMITED",
+        "court": "City Civil Court, Calcutta",
+        "date": "2013-04-26",
+        "case_status": "Pending",
+        "case_number": "TS /16255/2014",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -39084,6 +39117,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "SHARMA AND CO",
+        "respondent": "ITC LIMITED",
+        "court": "District and Sessions Judge,New Delhi, PHC",
+        "date": "2026-03-30",
+        "case_status": "Pending",
+        "case_number": "CS /27/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "COTY INTERNATIONAL BV",
         "respondent": "ITC LIMITED",
         "court": "District and Sessions Judge,New Delhi, PHC",
@@ -39117,12 +39161,34 @@
         "severity": "low"
       },
       {
+        "petitioner": "ITC Food Employees Union",
+        "respondent": "ITC LIMITED",
+        "court": "Industrial Court, Pune",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "Application MRTU/6/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "Sitel Operating Corporation India Pvt Ltd.",
         "respondent": "ITC LIMITED",
         "court": "PRESIDING OFFICER, INDUSTRIAL TRIBUNAL, NYAYADEGULA, BENGALURU",
         "date": "2026-03-16",
         "case_status": "Pending",
         "case_number": "ESI/4/2024",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "SRIMATHI KRISHNA DEVI",
+        "respondent": "ITC LIMITED",
+        "court": "PRL. CITY CIVIL AND SESSIONS JUDGE",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "P and SC /603/2023",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -40124,6 +40190,17 @@
         "date": "2012-12-10",
         "case_status": "Disposed",
         "case_number": "CS CCC /2259/2000",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "VADILAL INTERNATIONAL PRIVATE LIMITED",
+        "respondent": "ITC LIMITED",
+        "court": "CITY CIVIL AND SESSIONS COURT, AHMEDABAD",
+        "date": "2025-12-13",
+        "case_status": "Disposed",
+        "case_number": "CS CCC /847/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -42379,6 +42456,39 @@
         "date": "2021-11-24",
         "case_status": "Disposed",
         "case_number": "MCC/2899/2019",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "Jarnail Singh, Karnail Singh, Bachitter Singh",
+        "respondent": "ITC LIMITED",
+        "court": "District and Sessions Court, Kapurthala",
+        "date": "2025-10-30",
+        "case_status": "Disposed",
+        "case_number": "CA /96/2020",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "BRAHMALAL BANERJEE",
+        "respondent": "ITC LIMITED",
+        "court": "City Civil Court, Calcutta",
+        "date": "2008-01-25",
+        "case_status": "Disposed",
+        "case_number": "TS /11825/2014",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "PHOOL CHAND SONI",
+        "respondent": "ITC LIMITED",
+        "court": "District and Sessions Judge, West, THC",
+        "date": "2021-04-01",
+        "case_status": "Disposed",
+        "case_number": "RCA DJ/61100/2016",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -46081,11 +46191,11 @@
       },
       {
         "petitioner": "ITC LIMITED",
-        "respondent": "Shiva Murthy. J, MAHADEVASWAMY, K.S. MANJU, MAHESH S, NITIN .M, PAVITRA KUMAR, SIDDAIAH K.J., SHIVARAJU, BVG INDIA LTD, TEJASHWINI ENTERPRISES",
+        "respondent": "Shiva Murthy. J, MAHADEVASWAMY, K.S. MANJU, MAHESH S, NITIN .M, PAVITRA KUMAR, SIDDAIAH K.J., SHIVARAJU, BVG INDIA LTD, DUSTERS TOTAL SOLUTIONS SERVICES PVT LTD., TEJASHWINI ENTERPRISES",
         "court": "PRL. CIVIL JUDGE AND JMFC, NANJANGUD",
-        "date": "2025-09-25",
+        "date": "2026-03-26",
         "case_status": "Pending",
-        "case_number": "O.S./588/2016",
+        "case_number": "O.S. /588/2016",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -48314,6 +48424,17 @@
       },
       {
         "petitioner": "ITC LIMITED",
+        "respondent": "M/S SHRI ROYAL CREATIONS ETC, MAYUR DHARAMCHAND SOLANKI PARTNER M/S SHRI ROYAL CREATIONS, GIRISH KUMAR CHINUBHAI SHAH, GIRISH KUMAR CHINUBHAI SHAH",
+        "court": "District and Sessions Court, Gurgram",
+        "date": "2026-03-27",
+        "case_status": "Pending",
+        "case_number": "CS /89/2022",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "ITC LIMITED",
         "respondent": "CONTRACT LOGISTICS PVT LTD",
         "court": "Civil Judge Senior Division, Gurugram",
         "date": "2018-12-21",
@@ -48418,6 +48539,17 @@
         "date": "2025-10-17",
         "case_status": "Pending",
         "case_number": "House Tax Appeal/1600002/2011",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "ITC LIMITED",
+        "respondent": "SMM Paper Marketing Pvt Ltd",
+        "court": "PDJ-cum-Family Courts, Medchal-Malkajgiri",
+        "date": "2026-03-06",
+        "case_status": "Pending",
+        "case_number": "OS /928/2022",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -61168,6 +61300,54 @@
         ],
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
+        "amount": 10000000
+      },
+      {
+        "rating_date": "2025-04-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facilities",
+        "currency": "INR",
+        "amount": 10000000
+      },
+      {
+        "rating_date": "2025-04-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facilities",
+        "currency": "INR",
+        "amount": 50000000
+      },
+      {
+        "rating_date": "2025-04-09",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facilities",
+        "currency": "INR",
         "amount": 180000000
       },
       {
@@ -61216,54 +61396,6 @@
         ],
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
-        "amount": 50000000
-      },
-      {
-        "rating_date": "2025-04-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 10000000
-      },
-      {
-        "rating_date": "2025-04-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 10000000
-      },
-      {
-        "rating_date": "2025-04-09",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -61296,22 +61428,6 @@
         ],
         "type_of_loan": "Short Term Bank Facilities",
         "currency": "INR",
-        "amount": 1740000000
-      },
-      {
-        "rating_date": "2025-04-09",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facilities",
-        "currency": "INR",
         "amount": 1650000000
       },
       {
@@ -61328,7 +61444,7 @@
         ],
         "type_of_loan": "Short Term Bank Facilities",
         "currency": "INR",
-        "amount": 2250000000
+        "amount": 1750000000
       },
       {
         "rating_date": "2025-04-09",
@@ -61360,7 +61476,7 @@
         ],
         "type_of_loan": "Short Term Bank Facilities",
         "currency": "INR",
-        "amount": 1750000000
+        "amount": 2250000000
       },
       {
         "rating_date": "2025-04-09",
@@ -61411,6 +61527,38 @@
         "amount": 2450000000
       },
       {
+        "rating_date": "2025-04-09",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facilities",
+        "currency": "INR",
+        "amount": 1740000000
+      },
+      {
+        "rating_date": "2024-09-26",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facility",
+        "currency": "INR",
+        "amount": 10000000
+      },
+      {
         "rating_date": "2024-09-26",
         "rating_agency": "crisil",
         "rating": "AAA (Stable/Reaffirmed)",
@@ -61440,7 +61588,7 @@
         ],
         "type_of_loan": "Long Term Bank Facility",
         "currency": "INR",
-        "amount": 100000000
+        "amount": 500000000
       },
       {
         "rating_date": "2024-09-26",
@@ -61456,7 +61604,23 @@
         ],
         "type_of_loan": "Long Term Bank Facility",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 50000000
+      },
+      {
+        "rating_date": "2024-09-26",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facility",
+        "currency": "INR",
+        "amount": 10000000
       },
       {
         "rating_date": "2024-09-26",
@@ -61488,38 +61652,6 @@
         ],
         "type_of_loan": "Long Term Bank Facility",
         "currency": "INR",
-        "amount": 10000000
-      },
-      {
-        "rating_date": "2024-09-26",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facility",
-        "currency": "INR",
-        "amount": 50000000
-      },
-      {
-        "rating_date": "2024-09-26",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facility",
-        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -61536,23 +61668,7 @@
         ],
         "type_of_loan": "Long Term Bank Facility",
         "currency": "INR",
-        "amount": 10000000
-      },
-      {
-        "rating_date": "2024-09-26",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1650000000
+        "amount": 100000000
       },
       {
         "rating_date": "2024-09-26",
@@ -61667,6 +61783,38 @@
         "amount": 1750000000
       },
       {
+        "rating_date": "2024-09-26",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 1650000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facility",
+        "currency": "INR",
+        "amount": 50000000
+      },
+      {
         "rating_date": "2023-08-25",
         "rating_agency": "crisil",
         "rating": "AAA (Stable/Reaffirmed)",
@@ -61713,22 +61861,6 @@
         "type_of_loan": "Long Term Bank Facility",
         "currency": "INR",
         "amount": 10000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facility",
-        "currency": "INR",
-        "amount": 50000000
       },
       {
         "rating_date": "2023-08-25",
@@ -61808,87 +61940,7 @@
         ],
         "type_of_loan": "Short Term Bank Facility",
         "currency": "INR",
-        "amount": 2350000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1850000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1800000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 20000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 4540000000
-      },
-      {
-        "rating_date": "2023-08-25",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1500000000
+        "amount": 1840000000
       },
       {
         "rating_date": "2023-08-25",
@@ -61920,7 +61972,119 @@
         ],
         "type_of_loan": "Short Term Bank Facility",
         "currency": "INR",
-        "amount": 1840000000
+        "amount": 1500000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 4540000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 20000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 1800000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 1850000000
+      },
+      {
+        "rating_date": "2023-08-25",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 2350000000
+      },
+      {
+        "rating_date": "2022-05-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facility",
+        "currency": "INR",
+        "amount": 10000000
+      },
+      {
+        "rating_date": "2022-05-30",
+        "rating_agency": "crisil",
+        "rating": "AAA (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AAA",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facility",
+        "currency": "INR",
+        "amount": 50000000
       },
       {
         "rating_date": "2022-05-30",
@@ -62021,34 +62185,18 @@
       {
         "rating_date": "2022-05-30",
         "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AAA",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Long Term Bank Facility",
+        "type_of_loan": "Short Term Bank Facility",
         "currency": "INR",
-        "amount": 50000000
-      },
-      {
-        "rating_date": "2022-05-30",
-        "rating_agency": "crisil",
-        "rating": "AAA (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AAA",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facility",
-        "currency": "INR",
-        "amount": 10000000
+        "amount": 3140000000
       },
       {
         "rating_date": "2022-05-30",
@@ -62064,7 +62212,55 @@
         ],
         "type_of_loan": "Short Term Bank Facility",
         "currency": "INR",
-        "amount": 3140000000
+        "amount": 1500000000
+      },
+      {
+        "rating_date": "2022-05-30",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 20000000
+      },
+      {
+        "rating_date": "2022-05-30",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 1840000000
+      },
+      {
+        "rating_date": "2022-05-30",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facility",
+        "currency": "INR",
+        "amount": 1850000000
       },
       {
         "rating_date": "2022-05-30",
@@ -62113,70 +62309,6 @@
         "type_of_loan": "Short Term Bank Facility",
         "currency": "INR",
         "amount": 4200000000
-      },
-      {
-        "rating_date": "2022-05-30",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1850000000
-      },
-      {
-        "rating_date": "2022-05-30",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1840000000
-      },
-      {
-        "rating_date": "2022-05-30",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 20000000
-      },
-      {
-        "rating_date": "2022-05-30",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facility",
-        "currency": "INR",
-        "amount": 1500000000
       },
       {
         "rating_date": "2021-03-22",
@@ -65586,6 +65718,12 @@
             "city": "KOLKATA"
           },
           {
+            "cin": "U74110HR1985PLC054735",
+            "legalName": "KHANNA PAPER MILLS LIMITED",
+            "revenue": 19003019000,
+            "city": "GURUGRAM"
+          },
+          {
             "cin": "U21029DD1996PLC003450",
             "legalName": "PARKSONS PACKAGING LIMITED",
             "revenue": 18125285000,
@@ -65596,12 +65734,6 @@
             "legalName": "TCPL PACKAGING LIMITED",
             "revenue": 16963818000,
             "city": "MUMBAI"
-          },
-          {
-            "cin": "U20200CH1996PLC042508",
-            "legalName": "VIRGO LAMINATES LIMITED",
-            "revenue": 11304694593,
-            "city": "CHANDIGARH"
           }
         ],
         "benchMarks": [
@@ -65619,16 +65751,16 @@
             "trade_payable_days": 22.08,
             "cash_conversion_cycle": 71.2,
             "debt_by_equity": 0,
-            "median_revenue": 558.3049882915,
+            "median_revenue": 587.9613382914999,
             "median_revenue_growth": 4.4350000000000005,
             "median_net_margin": 2.38,
             "median_ebitda_margin": 8.11,
             "median_return_on_equity": 7.4799999999999995,
             "median_sales_by_net_fixed_assets": 2.895,
-            "median_inventory_holding_period": 47.155,
-            "median_debtor_days_outstanding": 64.935,
-            "median_trade_payable_days": 33.48,
-            "median_cash_conversion_cycle": 77.555,
+            "median_inventory_holding_period": 47.519999999999996,
+            "median_debtor_days_outstanding": 64.295,
+            "median_trade_payable_days": 30.93,
+            "median_cash_conversion_cycle": 78.43,
             "median_debt_by_equity": 0.475
           },
           {
@@ -65645,17 +65777,17 @@
             "trade_payable_days": 24.35,
             "cash_conversion_cycle": 62.12,
             "debt_by_equity": 0,
-            "median_revenue": 520.52985,
+            "median_revenue": 576.31515,
             "median_revenue_growth": -4.855,
-            "median_net_margin": 4.01,
-            "median_ebitda_margin": 11.18,
-            "median_return_on_equity": 10.25,
+            "median_net_margin": 4.235,
+            "median_ebitda_margin": 11.325,
+            "median_return_on_equity": 10.855,
             "median_sales_by_net_fixed_assets": 2.7249999999999996,
-            "median_inventory_holding_period": 45.885,
-            "median_debtor_days_outstanding": 67.07499999999999,
-            "median_trade_payable_days": 30.21,
+            "median_inventory_holding_period": 45.915,
+            "median_debtor_days_outstanding": 64.53999999999999,
+            "median_trade_payable_days": 29.23,
             "median_cash_conversion_cycle": 80.695,
-            "median_debt_by_equity": 0.575
+            "median_debt_by_equity": 0.565
           },
           {
             "year": "2023",
@@ -65671,17 +65803,17 @@
             "trade_payable_days": 22.61,
             "cash_conversion_cycle": 44.489999999999995,
             "debt_by_equity": 0,
-            "median_revenue": 595.90225,
-            "median_revenue_growth": 15.67,
-            "median_net_margin": 4.015,
+            "median_revenue": 627.7263463,
+            "median_revenue_growth": 16.25,
+            "median_net_margin": 4.035,
             "median_ebitda_margin": 9.5,
-            "median_return_on_equity": 11.395,
+            "median_return_on_equity": 13.235,
             "median_sales_by_net_fixed_assets": 3.565,
             "median_inventory_holding_period": 44.7,
-            "median_debtor_days_outstanding": 56.075,
-            "median_trade_payable_days": 30.99,
+            "median_debtor_days_outstanding": 54.575,
+            "median_trade_payable_days": 27.66,
             "median_cash_conversion_cycle": 64.16499999999999,
-            "median_debt_by_equity": 0.6
+            "median_debt_by_equity": 0.56
           },
           {
             "year": "2022",
@@ -65697,17 +65829,17 @@
             "trade_payable_days": 25.8,
             "cash_conversion_cycle": 47.209999999999994,
             "debt_by_equity": 0,
-            "median_revenue": 524.5075219,
+            "median_revenue": 566.2373952,
             "median_revenue_growth": 49.71,
             "median_net_margin": 5.01,
             "median_ebitda_margin": 12.29,
-            "median_return_on_equity": 15.600000000000001,
+            "median_return_on_equity": 14.215,
             "median_sales_by_net_fixed_assets": 3.26,
-            "median_inventory_holding_period": 53.34,
-            "median_debtor_days_outstanding": 61.6,
-            "median_trade_payable_days": 35.45,
+            "median_inventory_holding_period": 53.65,
+            "median_debtor_days_outstanding": 59.21,
+            "median_trade_payable_days": 34.19,
             "median_cash_conversion_cycle": 73.58000000000001,
-            "median_debt_by_equity": 0.685
+            "median_debt_by_equity": 0.67
           }
         ]
       },

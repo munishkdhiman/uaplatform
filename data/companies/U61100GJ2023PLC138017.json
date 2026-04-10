@@ -2099,17 +2099,17 @@
             "trade_payable_days": 5.17,
             "cash_conversion_cycle": 144.32000000000002,
             "debt_by_equity": 0,
-            "median_revenue": 149.55535,
+            "median_revenue": 150.2752086,
             "median_revenue_growth": 4.76,
-            "median_net_margin": 6.78,
+            "median_net_margin": 4.945,
             "median_ebitda_margin": 13.18,
-            "median_return_on_equity": 12.875,
+            "median_return_on_equity": 12.285,
             "median_sales_by_net_fixed_assets": 2.54,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 39.730000000000004,
-            "median_trade_payable_days": 30.715,
+            "median_debtor_days_outstanding": 41.535,
+            "median_trade_payable_days": 31.919999999999998,
             "median_cash_conversion_cycle": 8.235,
-            "median_debt_by_equity": 0.4
+            "median_debt_by_equity": 0.415
           },
           {
             "year": "2024",
@@ -2125,17 +2125,17 @@
             "trade_payable_days": 26.82,
             "cash_conversion_cycle": 70.07,
             "debt_by_equity": 0,
-            "median_revenue": 141.5874,
+            "median_revenue": 155.2467,
             "median_revenue_growth": -5.15,
-            "median_net_margin": 5.63,
+            "median_net_margin": 5.17,
             "median_ebitda_margin": 13.8,
-            "median_return_on_equity": 15.68,
+            "median_return_on_equity": 15.31,
             "median_sales_by_net_fixed_assets": 4.17,
             "median_inventory_holding_period": 0,
-            "median_debtor_days_outstanding": 46.08,
+            "median_debtor_days_outstanding": 47.17,
             "median_trade_payable_days": 34.53,
-            "median_cash_conversion_cycle": 25.540000000000006,
-            "median_debt_by_equity": 0.15
+            "median_cash_conversion_cycle": 26.659999999999997,
+            "median_debt_by_equity": 0.18
           }
         ]
       }

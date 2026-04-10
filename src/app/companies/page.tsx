@@ -1,14 +1,32 @@
 import type { Metadata } from 'next';
-import { getAllCompanies } from '@/lib/companyDataLoader';
-import { CompanyDirectory } from '@/components/companies/CompanyDirectory';
+import {
+  getAllCompanies,
+  getScreenerData,
+  getLatestNews,
+  getIPOPipeline,
+  getOwnershipData,
+} from '@/lib/companyDataLoader';
+import { DiscoverPage } from '@/components/companies/DiscoverPage';
 
 export const metadata: Metadata = {
-  title: 'Company Directory — UA Platform',
+  title: 'Discover — Unlisted Assets',
   description:
-    'Browse unlisted Indian companies on UA Platform. Access financials, director networks, cap tables, and more for privately held companies.',
+    'Your personalised dashboard for India\'s unlisted market. Browse companies, track IPO pipelines, and filter by financials, sector, and ownership.',
 };
 
 export default function CompaniesPage() {
-  const companies = getAllCompanies();
-  return <CompanyDirectory companies={companies} />;
+  const companies  = getAllCompanies();
+  const screener   = getScreenerData();
+  const news       = getLatestNews(6);
+  const ipoPipeline = getIPOPipeline(6);
+  const ownership  = getOwnershipData();
+  return (
+    <DiscoverPage
+      companies={companies}
+      screener={screener}
+      news={news}
+      ipoPipeline={ipoPipeline}
+      ownership={ownership}
+    />
+  );
 }

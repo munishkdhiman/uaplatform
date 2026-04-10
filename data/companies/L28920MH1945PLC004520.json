@@ -1841,7 +1841,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -2650,7 +2650,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -5200,7 +5200,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -5715,7 +5715,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1989-03-09",
               "paid_up_capital": 1615718750,
-              "sum_of_charges": 182520134558,
+              "sum_of_charges": 187228467893,
               "city": "Chennai",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -6171,7 +6171,7 @@
               "incorporation_date": "1979-04-16",
               "paid_up_capital": 692106000,
               "sum_of_charges": 60126800000,
-              "city": "CHENNAI",
+              "city": "Chennai City Corporation",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
               "designation": "Director",
@@ -7045,7 +7045,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1919-09-18",
               "paid_up_capital": 3195339547,
-              "sum_of_charges": 184241835073.25,
+              "sum_of_charges": 189141835073.25,
               "city": "MUMBAI",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -19616,23 +19616,23 @@
         "severity": "medium"
       },
       {
+        "petitioner": "GAJALAKSHMI",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "City Civil Court, Chennai",
+        "date": "2026-02-20",
+        "case_status": "Pending",
+        "case_number": "OS /1723/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "Kanchan Motors",
         "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "court": "Civil Court Senior Division , Nashik",
         "date": "2020-03-13",
         "case_status": "Pending",
         "case_number": "Sum.Civ.Suit /30/2020",
-        "case_type": "Cases Filed Against This Corporate",
-        "case_category": "Civil Cases",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "Yojana Poultry Pvt. Ltd. Through Laxman Shankarrao Bhosale",
-        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "court": "Civil Court Senior Division ,Pune",
-        "date": "2025-04-05",
-        "case_status": "Pending",
-        "case_number": "Reg.Sum.Suit/22/2018",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -19842,6 +19842,17 @@
         "date": "2022-09-23",
         "case_status": "Pending",
         "case_number": "Civ Suit /824/2022",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "MOTORMIND",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "PRL. CITY CIVIL AND SESSIONS JUDGE",
+        "date": "2026-04-04",
+        "case_status": "Pending",
+        "case_number": "O.S. /1736/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Civil Cases",
         "severity": "medium"
@@ -20793,6 +20804,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Santosh Kumar",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Civil Judge Senior Division Courts, Jamshedpur",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "EXECUTION CASES/194/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
         "petitioner": "The New India Assurance Co. Ltd",
         "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "court": "District and Sessions Court, Karnal",
@@ -21310,6 +21332,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "Yojana Poultry Pvt. Ltd. Through Laxman Shankarrao Bhosale",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Civil Court Senior Division ,Pune",
+        "date": "2026-03-06",
+        "case_status": "Pending",
+        "case_number": "Reg.Sum.Suit /22/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "Rajpal singh",
         "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "court": "Civil Judge Senior Division",
@@ -21657,6 +21690,17 @@
         "date": "2025-07-07",
         "case_status": "Pending",
         "case_number": "Complaint ULP1/198/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Vinod Vitthal Khurangle",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Industrial Court, Pune",
+        "date": "2026-04-02",
+        "case_status": "Pending",
+        "case_number": "Complaint ULP I/138/2025",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -22361,6 +22405,28 @@
         "date": null,
         "case_status": "Pending",
         "case_number": "Motor Vehc Act/7097/2026",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Jaibai Ramu Durge",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Additional District Court Vadgaon Maval",
+        "date": "2026-03-14",
+        "case_status": "Pending",
+        "case_number": "M.A.C.P. /35/2025",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "M/s. Genix Automation Pvt.Ltd. through Uday Nikam, Uday Nikam",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Civil Court Senior Division ,Pune",
+        "date": "2026-03-11",
+        "case_status": "Pending",
+        "case_number": "Spl.C.S. /847/2016",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -32013,6 +32079,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "Anitha Jhunjhunwala, Satish Chand, Sunitha Jain, Sangeeta Garg",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Sr. Civil Courts, Secunderabad - C",
+        "date": "2022-04-13",
+        "case_status": "Disposed",
+        "case_number": "OP/42/2021",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "SUPER CASSETTES INDUSTRIES PRIVATE LIMITED",
         "respondent": "TATA MOTORS LIMITED",
         "court": "High Court of Delhi",
@@ -34444,6 +34521,17 @@
         "severity": "low"
       },
       {
+        "petitioner": "Kamlesh Gope",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Principal District and Session Judge",
+        "date": "2025-12-01",
+        "case_status": "Disposed",
+        "case_number": "Motor Accident Claim/154/2018",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "Dinesh minz",
         "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "court": "Principal District and Session Judge",
@@ -34736,6 +34824,17 @@
         "date": "2025-10-30",
         "case_status": "Disposed",
         "case_number": "Succ. Court /122/2017",
+        "case_type": "Cases Filed Against This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "Kamlesh Gope, Rajbir Gope, Laxmi Gope, Indramani Devi",
+        "respondent": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "court": "Principal District and Session Judge",
+        "date": "2025-12-01",
+        "case_status": "Disposed",
+        "case_number": "Motor Accident Claim/264/2017",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -38976,6 +39075,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Nirvaan Infrastructure, J P Joshi, Gagandeep",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2026-03-24",
+        "case_status": "Pending",
+        "case_number": "Summary case/5606564/2024",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Civil Cases",
+        "severity": "medium"
+      },
+      {
         "petitioner": "TATA MOTORS LTD AND ANR",
         "respondent": "GALAXY MOTORS AND 4 ORS",
         "court": "High Court of Bombay",
@@ -39631,17 +39741,6 @@
         "date": "2007-08-30",
         "case_status": "Pending",
         "case_number": "Spl .Dkst /200047/2007",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Enforcement of Orders",
-        "severity": "medium"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Bihar Urban Infrastructure Development and Others, Managing Director, Bihar Urban Infrastructure Development Corporation Limited, The General Manager, Bihar Urban Infrastructure Development Corporation Limited",
-        "court": "Civil Div. Patna Sadar",
-        "date": "2020-12-19",
-        "case_status": "Pending",
-        "case_number": "EXECUITION CASES/545/2018",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -40343,9 +40442,20 @@
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "Priyadarshini Stone Crushers",
         "court": "Additional Metropolitan Magistrate, Ballardpier, Mumbai",
-        "date": "2018-04-26",
+        "date": "2026-04-06",
         "case_status": "Pending",
         "case_number": "S S /2154/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Krishnakumar S",
+        "court": "JFCM NI Act Ernakulam",
+        "date": "2025-10-30",
+        "case_status": "Pending",
+        "case_number": "CC /15/2023",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -40379,6 +40489,28 @@
         "date": "2026-03-14",
         "case_status": "Pending",
         "case_number": "Ss cases s /725189/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "UNKNOWN PERSON",
+        "court": "PRL. CIVIL JUDGE AND JMFC, DHARWAD",
+        "date": "2026-03-05",
+        "case_status": "Pending",
+        "case_number": "P.C.R. /369/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "H. V. Lakshmana Gowda",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2026-03-07",
+        "case_status": "Pending",
+        "case_number": "Misc. cases/7000895/2024",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -40500,193 +40632,6 @@
         "date": "2020-01-07",
         "case_status": "Pending",
         "case_number": "REVOCATION /2/2020",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Rashtrawadi Maharashtra General Kamgar Union",
-        "court": "Industrial Court, Pune",
-        "date": "2022-06-20",
-        "case_status": "Pending",
-        "case_number": "Reference IT/30/2022",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Ranjan Konwar",
-        "court": "District Judge Charaideo",
-        "date": "2021-05-21",
-        "case_status": "Pending",
-        "case_number": "Money Execution(arbitration)/4/2021",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Nagar Nigam, Agra",
-        "court": "Civil Judge Junior Division",
-        "date": "2025-08-19",
-        "case_status": "Pending",
-        "case_number": "Misc. Civil Cases/119/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Nagar Nigam, Agra",
-        "court": "Civil Judge Junior Division",
-        "date": "2025-08-19",
-        "case_status": "Pending",
-        "case_number": "Misc. Civil Cases/120/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Nagar Nigam agra",
-        "court": "Civil Judge Junior Division",
-        "date": "2025-08-19",
-        "case_status": "Pending",
-        "case_number": "Misc. Civil Cases/117/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Nagar Nigam, Agra",
-        "court": "Civil Judge Junior Division",
-        "date": "2025-08-19",
-        "case_status": "Pending",
-        "case_number": "Misc. Civil Cases/121/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "CHANDIGARH TRANSPORT UNDERTAKING",
-        "court": "District and Sessions Court, Chandigarh",
-        "date": "2025-10-13",
-        "case_status": "Pending",
-        "case_number": "ARB /664/2024",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Government of Maharashtra etc 1, 2. The Electrical Inspector",
-        "court": "Civil Court Senior Division ,Pune",
-        "date": "2025-10-13",
-        "case_status": "Pending",
-        "case_number": "Spl.C.S. /202377/2011",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "KARNATAKA STATE ROAD TRANSPORT CORPORATION LIMITED, NORTH EASTERN KARNATAKA ROAD TRANSPORT CORPORATION",
-        "court": "COMMERCIAL COURT,BENGALURU",
-        "date": "2019-04-16",
-        "case_status": "Pending",
-        "case_number": "Com.O.S. /361/2018",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "KARNATAKA STATE ROAD TRANSPORT CORPORATION LIMITED",
-        "court": "COMMERCIAL COURT,BENGALURU",
-        "date": "2019-04-16",
-        "case_status": "Pending",
-        "case_number": "Com.O.S. /363/2018",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Santosh Kumar Sahoo",
-        "court": "District and Sessions Judge, Dhenkanal",
-        "date": "2025-11-27",
-        "case_status": "Pending",
-        "case_number": "G.R.Case /94/2025",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Vishal Manohar Budhwant, Dagdu Tulshram Kesare",
-        "court": "Chief Judicial Magistrate, Pune",
-        "date": "2012-11-28",
-        "case_status": "Pending",
-        "case_number": "R.C.C. /404717/2012",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "State of Maharashtra Govt. etc 1, The Electrical Inspector ,",
-        "court": "Civil Court Senior Division ,Pune",
-        "date": "2013-02-08",
-        "case_status": "Pending",
-        "case_number": "Spl.C.S. /200187/2013",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Vishal Manohar Budhwant, Bhanupratap Santprasad Singh",
-        "court": "Chief Judicial Magistrate, Pune",
-        "date": "2012-11-28",
-        "case_status": "Pending",
-        "case_number": "R.C.C. /404715/2012",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Abdul Gaffar",
-        "court": "Chief Judicial Magistrate",
-        "date": "2017-04-20",
-        "case_status": "Pending",
-        "case_number": "COMPLAINT/3301254/2015",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Ajit Anilrao Deshmukh,etc.1, Satish Govindrao Deshmukh, Mr.Satish Govindrao Deshmukh",
-        "court": "Chief Judicial Magistrate, Pune",
-        "date": "2012-11-28",
-        "case_status": "Pending",
-        "case_number": "R.C.C. /404716/2012",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Nagar Nigam, Agra",
-        "court": "Civil Judge Junior Division",
-        "date": "2025-08-19",
-        "case_status": "Pending",
-        "case_number": "Misc. Civil Cases/118/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"
@@ -42436,6 +42381,17 @@
         "date": "2019-03-28",
         "case_status": "Disposed",
         "case_number": "AP/285/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Arbitration Matters",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "JAINUR UDDIN, INGLEI BIBI",
+        "court": "Civil Judge Senior Division",
+        "date": "2025-11-01",
+        "case_status": "Disposed",
+        "case_number": "Money Execution(arbitration)/14/2025",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Arbitration Matters",
         "severity": "medium"
@@ -51528,6 +51484,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Bihar Urban Infrastructure Development and Others, Managing Director, Bihar Urban Infrastructure Development Corporation Limited, The General Manager, Bihar Urban Infrastructure Development Corporation Limited",
+        "court": "Civil Div. Patna Sadar",
+        "date": "2025-10-30",
+        "case_status": "Disposed",
+        "case_number": "EXECUITION CASES/545/2018",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "M/s Ashok Brother Impex",
         "court": "Civil Judge Senior Division Courts, Jamshedpur",
         "date": "2022-12-22",
@@ -51632,6 +51599,17 @@
         "date": "2010-09-24",
         "case_status": "Disposed",
         "case_number": "EX /50188/2010",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Enforcement of Orders",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "V. K. Pandey",
+        "court": "Civil Judge Senior Division Courts, Jamshedpur",
+        "date": "2026-01-20",
+        "case_status": "Disposed",
+        "case_number": "EXECUTION CASES/110/2024",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -52782,6 +52760,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "RAMJEE SINGH",
+        "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
+        "date": "2012-03-04",
+        "case_status": "Disposed",
+        "case_number": "Ss cases s /6237091/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "K T DAS",
         "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
         "date": "2011-12-18",
@@ -53051,6 +53040,17 @@
         "date": "2017-04-15",
         "case_status": "Disposed",
         "case_number": "Ss cases s /742435/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "MUTHU KRISHNAN P",
+        "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
+        "date": "2012-03-04",
+        "case_status": "Disposed",
+        "case_number": "Ss cases s /6236361/2009",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -53398,6 +53398,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "V MORE",
+        "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
+        "date": "2012-03-04",
+        "case_status": "Disposed",
+        "case_number": "Ss cases s /6245443/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "ATMARAM OVHAL",
         "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
         "date": "2012-03-04",
@@ -53491,6 +53502,28 @@
         "date": "2011-09-18",
         "case_status": "Disposed",
         "case_number": "Ss cases s /6206513/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "GONESH PEGU",
+        "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
+        "date": "2011-12-18",
+        "case_status": "Disposed",
+        "case_number": "Ss cases s /6242301/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "AMJAD ANSARI",
+        "court": "Additional Metropolitan Magistrate, Bhoiwada, Dadar, Mumbai",
+        "date": "2011-12-18",
+        "case_status": "Disposed",
+        "case_number": "Ss cases s /6229511/2009",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -54569,6 +54602,17 @@
         "date": "2008-05-28",
         "case_status": "Disposed",
         "case_number": "S S /3305961/2008",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "LAXMI P",
+        "court": "Additional Metropolitan Magistrate, Ballardpier, Mumbai",
+        "date": "2008-05-12",
+        "case_status": "Disposed",
+        "case_number": "S S /3306978/2008",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -55840,6 +55884,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Daya Wati",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2011-02-06",
+        "case_status": "Disposed",
+        "case_number": "Summons cases SS/2004970/2007",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "Shree Gopal Enterprises",
         "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
         "date": "2011-09-18",
@@ -56076,6 +56131,17 @@
         "date": "2011-09-18",
         "case_status": "Disposed",
         "case_number": "Summons cases SS/2003618/2007",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Mashkoor Mohd Khan So Nazar Mohd Khan.",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2013-03-03",
+        "case_status": "Disposed",
+        "case_number": "Summons cases SS/2002570/2007",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -56874,6 +56940,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Muthupandi P",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2009-09-12",
+        "case_status": "Disposed",
+        "case_number": "Summons cases SS/2003658/2008",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "Ashwani - Awasthi",
         "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
         "date": "2011-02-06",
@@ -57077,6 +57154,17 @@
         "date": "2011-02-06",
         "case_status": "Disposed",
         "case_number": "Summons cases SS/5530679/2009",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Lingaraj Parija",
+        "court": "Additional Metropolitan Magistrate, Mazgaon, Mumbai",
+        "date": "2011-06-23",
+        "case_status": "Disposed",
+        "case_number": "Summons cases SS/5622897/2009",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -57935,6 +58023,17 @@
         "date": "2012-03-04",
         "case_status": "Disposed",
         "case_number": "Summons Cases SS/3101494/2008",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "Laxmi Prasad Gupta",
+        "court": "Additional Metropolitan Magistrate, Vikroli, Mumbai",
+        "date": "2011-05-08",
+        "case_status": "Disposed",
+        "case_number": "Summons Cases SS/3101846/2008",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -58931,6 +59030,17 @@
       },
       {
         "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
+        "respondent": "K.Krishnappa G",
+        "court": "Additional Metropolitan Magistrate, Vikroli, Mumbai",
+        "date": "2011-12-18",
+        "case_status": "Disposed",
+        "case_number": "Summons Cases SS/5003694/2008",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "NI Act / Company Offences",
+        "severity": "medium"
+      },
+      {
+        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
         "respondent": "Mathavan G",
         "court": "Additional Metropolitan Magistrate, Vikroli, Mumbai",
         "date": "2011-09-18",
@@ -59480,17 +59590,6 @@
         "severity": "low"
       },
       {
-        "petitioner": "TATA MOTORS PASSENGER VEHICLES LIMITED",
-        "respondent": "Shri Dadu Dagadu Oval",
-        "court": "Labour Court, Pune.",
-        "date": "2015-06-11",
-        "case_status": "Disposed",
-        "case_number": "Reference IDA /5100545/2006",
-        "case_type": "Cases Filed By This Corporate",
-        "case_category": "Others",
-        "severity": "low"
-      },
-      {
         "petitioner": "Self",
         "respondent": null,
         "court": "National Company Law Tribunal",
@@ -59703,103 +59802,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1250000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 18000000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 500000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 4750000000
-      },
-      {
-        "rating_date": "2025-11-26",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
       },
       {
         "rating_date": "2025-11-26",
@@ -59831,7 +59834,103 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 4750000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 500000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-11-26",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1250000000
       },
       {
         "rating_date": "2025-11-26",
@@ -60039,6 +60138,22 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
+        "amount": 300000000
+      },
+      {
+        "rating_date": "2025-10-20",
+        "rating_agency": "crisil",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
         "amount": 6000000000
       },
       {
@@ -60072,22 +60187,6 @@
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
         "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-10-20",
-        "rating_agency": "crisil",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
-        "amount": 300000000
       },
       {
         "rating_date": "2025-10-20",
@@ -60151,22 +60250,6 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 4750000000
-      },
-      {
-        "rating_date": "2025-08-08",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 1000000000
       },
       {
@@ -60183,7 +60266,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 2500000000
+        "amount": 500000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60247,7 +60330,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 2500000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60279,7 +60362,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 18000000000
+        "amount": 4750000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60296,6 +60379,22 @@
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
         "amount": 10000000000
+      },
+      {
+        "rating_date": "2025-08-08",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 18000000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60343,7 +60442,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 30000000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60359,7 +60458,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 30000000000
+        "amount": 5000000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60375,55 +60474,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-08-08",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
-        "amount": 5800000000
-      },
-      {
-        "rating_date": "2025-08-08",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
-        "amount": 2000000000
-      },
-      {
-        "rating_date": "2025-08-08",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
-        "amount": 200000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60455,7 +60506,55 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 200000000
+      },
+      {
+        "rating_date": "2025-08-08",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2025-08-08",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
+        "amount": 2000000000
+      },
+      {
+        "rating_date": "2025-08-08",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
+        "amount": 5800000000
       },
       {
         "rating_date": "2025-08-08",
@@ -60535,7 +60634,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 2500000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60567,7 +60666,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1250000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60599,23 +60698,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2025-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
+        "amount": 1250000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60647,7 +60730,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 2500000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60664,6 +60747,22 @@
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
         "amount": 4750000000
+      },
+      {
+        "rating_date": "2025-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60695,7 +60794,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 5000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60711,7 +60810,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 5000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60743,7 +60842,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 32000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60775,7 +60874,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 32000000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2025-05-19",
@@ -60887,23 +60986,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2025-04-15",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2025-04-15",
@@ -60983,7 +61066,23 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 2500000000
+      },
+      {
+        "rating_date": "2025-04-15",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61015,7 +61114,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 2500000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61031,7 +61130,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61111,7 +61210,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 2000000000
+        "amount": 5800000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61127,7 +61226,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 2000000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61191,7 +61290,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5800000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2025-04-15",
@@ -61255,7 +61354,87 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1250000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 500000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 2500000000
       },
       {
         "rating_date": "2025-03-03",
@@ -61319,87 +61498,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 2500000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 500000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1250000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 18000000000
       },
       {
         "rating_date": "2025-03-03",
@@ -61479,55 +61578,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 5800000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 2000000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 200000000
-      },
-      {
-        "rating_date": "2025-03-03",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 32000000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2025-03-03",
@@ -61559,23 +61610,55 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 32000000000
       },
       {
         "rating_date": "2025-03-03",
         "rating_agency": "crisil",
-        "rating": "Withdrawn",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": null,
-            "action": "Withdrawn",
+            "rating": "A1+",
+            "action": "Reaffirmed",
             "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Proposed Long Term Bank Loan Facility",
+        "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 15000000000
+        "amount": 200000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 2000000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 5800000000
       },
       {
         "rating_date": "2025-03-03",
@@ -61592,6 +61675,22 @@
         "type_of_loan": "Proposed Long Term Bank Loan Facility",
         "currency": "INR",
         "amount": 20500000000
+      },
+      {
+        "rating_date": "2025-03-03",
+        "rating_agency": "crisil",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Proposed Long Term Bank Loan Facility",
+        "currency": "INR",
+        "amount": 15000000000
       },
       {
         "rating_date": "2025-03-03",
@@ -61655,23 +61754,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2024-10-07",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1250000000
+        "amount": 18000000000
       },
       {
         "rating_date": "2024-10-07",
@@ -61703,7 +61786,23 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 18000000000
+        "amount": 1250000000
+      },
+      {
+        "rating_date": "2024-10-07",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-10-07",
@@ -61735,23 +61834,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2024-10-07",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2024-10-07",
@@ -61797,9 +61880,41 @@
             "remarks": null
           }
         ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-10-07",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
         "type_of_loan": "Long Term Loan",
         "currency": "INR",
         "amount": 4500000000
+      },
+      {
+        "rating_date": "2024-10-07",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2024-10-07",
@@ -61836,38 +61951,6 @@
       {
         "rating_date": "2024-10-07",
         "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2024-10-07",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 200000000
-      },
-      {
-        "rating_date": "2024-10-07",
-        "rating_agency": "crisil",
         "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
@@ -61895,23 +61978,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2024-10-07",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 4000000000
+        "amount": 2000000000
       },
       {
         "rating_date": "2024-10-07",
@@ -61943,7 +62010,39 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 2000000000
+        "amount": 4000000000
+      },
+      {
+        "rating_date": "2024-10-07",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-10-07",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 200000000
       },
       {
         "rating_date": "2024-10-07",
@@ -62007,22 +62106,6 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 18000000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 1000000000
       },
       {
@@ -62039,39 +62122,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1250000000
+        "amount": 2500000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62119,7 +62170,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62135,7 +62186,55 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 2500000000
+        "amount": 1250000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "AA+ (Stable/Upgraded from AA/Positive)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62183,7 +62282,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62215,7 +62314,39 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 4000000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 32000000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62232,6 +62363,22 @@
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
         "amount": 5800000000
+      },
+      {
+        "rating_date": "2024-06-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62264,54 +62411,6 @@
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
         "amount": 2000000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 32000000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2024-06-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
       },
       {
         "rating_date": "2024-06-13",
@@ -62375,7 +62474,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 1250000000
       },
       {
         "rating_date": "2024-03-13",
@@ -62392,86 +62491,6 @@
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
         "amount": 500000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 18000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 2500000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
       },
       {
         "rating_date": "2024-03-13",
@@ -62503,6 +62522,38 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 2500000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -62519,7 +62570,55 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1250000000
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-03-13",
@@ -62599,55 +62698,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 2000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 32000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 5800000000
+        "amount": 200000000
       },
       {
         "rating_date": "2024-03-13",
@@ -62679,7 +62730,55 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 200000000
+        "amount": 5800000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 32000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 4000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 2000000000
       },
       {
         "rating_date": "2024-03-13",
@@ -62743,6 +62842,102 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 2500000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 4750000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -62775,119 +62970,23 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2024-02-01",
+        "rating_agency": "crisil",
+        "rating": "AA (Positive/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Reaffirmed",
+            "outlook": "Positive",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 2500000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 18000000000
-      },
-      {
-        "rating_date": "2024-02-01",
-        "rating_agency": "crisil",
-        "rating": "AA (Positive/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Reaffirmed",
-            "outlook": "Positive",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 4750000000
       },
       {
         "rating_date": "2024-02-01",
@@ -62919,7 +63018,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-02-01",
@@ -62951,7 +63050,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2024-02-01",
@@ -62967,7 +63066,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 200000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2024-02-01",
@@ -63031,7 +63130,7 @@
         ],
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
-        "amount": 4000000000
+        "amount": 200000000
       },
       {
         "rating_date": "2024-02-01",
@@ -63111,6 +63210,22 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
+        "amount": 4750000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Upgraded from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
         "amount": 500000000
       },
       {
@@ -63127,55 +63242,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1250000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Upgraded from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Upgraded from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 1000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Upgraded from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 18000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63255,7 +63322,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 4750000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63269,9 +63336,25 @@
             "remarks": null
           }
         ],
-        "type_of_loan": "Long Term Loan",
+        "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 4750000000
+        "amount": 1250000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Upgraded from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 18000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63301,89 +63384,57 @@
             "remarks": null
           }
         ],
+        "type_of_loan": "Long Term Loan",
+        "currency": "INR",
+        "amount": 4750000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Upgraded from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Upgraded from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "AA (Stable/Upgraded from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Upgraded",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 20000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Upgraded from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "AA (Stable/Upgraded from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Upgraded",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 2000000000
-      },
-      {
-        "rating_date": "2023-05-19",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Facility",
-        "currency": "INR",
-        "amount": 32000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63400,6 +63451,22 @@
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
         "amount": 200000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 32000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63432,6 +63499,38 @@
         "type_of_loan": "Non Fund Based Facility",
         "currency": "INR",
         "amount": 5800000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 2000000000
+      },
+      {
+        "rating_date": "2023-05-19",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Facility",
+        "currency": "INR",
+        "amount": 4000000000
       },
       {
         "rating_date": "2023-05-19",
@@ -63495,38 +63594,6 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1250000000
-      },
-      {
-        "rating_date": "2023-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 4750000000
-      },
-      {
-        "rating_date": "2023-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
         "amount": 1000000000
       },
       {
@@ -63543,7 +63610,23 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 18000000000
+        "amount": 1250000000
+      },
+      {
+        "rating_date": "2023-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63607,7 +63690,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 18000000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63623,7 +63706,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63653,9 +63736,9 @@
             "remarks": null
           }
         ],
-        "type_of_loan": "Long Term Loan",
+        "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 7250000000
+        "amount": 4750000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63685,6 +63768,54 @@
             "remarks": null
           }
         ],
+        "type_of_loan": "Long Term Loan",
+        "currency": "INR",
+        "amount": 7250000000
+      },
+      {
+        "rating_date": "2023-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2023-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 20000000000
@@ -63692,34 +63823,18 @@
       {
         "rating_date": "2023-01-12",
         "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AA-",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Non Convertible Debenture",
+        "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
+        "amount": 200000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63751,39 +63866,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 4000000000
-      },
-      {
-        "rating_date": "2023-01-12",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
         "amount": 2000000000
-      },
-      {
-        "rating_date": "2023-01-12",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
-        "amount": 200000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63820,18 +63903,18 @@
       {
         "rating_date": "2023-01-12",
         "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": "AA-",
+            "rating": "A1+",
             "action": "Reaffirmed",
-            "outlook": "Stable",
+            "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Proposed Long Term Bank Loan Facility",
+        "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 28000000000
+        "amount": 4000000000
       },
       {
         "rating_date": "2023-01-12",
@@ -63852,6 +63935,22 @@
       {
         "rating_date": "2023-01-12",
         "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Proposed Long Term Bank Loan Facility",
+        "currency": "INR",
+        "amount": 28000000000
+      },
+      {
+        "rating_date": "2023-01-12",
+        "rating_agency": "crisil",
         "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
@@ -63880,54 +63979,6 @@
         "type_of_loan": "Commercial Paper",
         "currency": "INR",
         "amount": 60000000000
-      },
-      {
-        "rating_date": "2022-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
-      },
-      {
-        "rating_date": "2022-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2022-01-12",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 500000000
       },
       {
         "rating_date": "2022-01-12",
@@ -64037,6 +64088,54 @@
             "remarks": null
           }
         ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2022-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2022-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
+      },
+      {
+        "rating_date": "2022-01-12",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
         "type_of_loan": "Long Term Loan",
         "currency": "INR",
         "amount": 10000000000
@@ -64103,7 +64202,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 1000000000
       },
       {
         "rating_date": "2022-01-12",
@@ -64119,7 +64218,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 1000000000
+        "amount": 500000000
       },
       {
         "rating_date": "2022-01-12",
@@ -64151,7 +64250,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 3000000000
+        "amount": 18000000000
       },
       {
         "rating_date": "2022-01-12",
@@ -64167,7 +64266,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 18000000000
+        "amount": 3000000000
       },
       {
         "rating_date": "2022-01-12",
@@ -64263,7 +64362,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 4500000000
+        "amount": 500000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64279,7 +64378,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 4500000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64343,23 +64442,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 500000000
-      },
-      {
-        "rating_date": "2022-01-04",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Fund Based Facility",
-        "currency": "INR",
-        "amount": 1000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64391,7 +64474,23 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 1000000000
+      },
+      {
+        "rating_date": "2022-01-04",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Fund Based Facility",
+        "currency": "INR",
+        "amount": 500000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64471,22 +64570,6 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 18000000000
-      },
-      {
-        "rating_date": "2022-01-04",
-        "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Fund Based Limit",
-        "currency": "INR",
         "amount": 3000000000
       },
       {
@@ -64503,7 +64586,23 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 8500000000
+        "amount": 18000000000
+      },
+      {
+        "rating_date": "2022-01-04",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
+        "amount": 500000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64535,7 +64634,7 @@
         ],
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
-        "amount": 500000000
+        "amount": 8500000000
       },
       {
         "rating_date": "2022-01-04",
@@ -64631,7 +64730,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 60000000000
       },
       {
         "rating_date": "2021-03-15",
@@ -64647,7 +64746,7 @@
         ],
         "type_of_loan": "Fund Based Facility",
         "currency": "INR",
-        "amount": 60000000000
+        "amount": 10000000000
       },
       {
         "rating_date": "2021-03-15",
@@ -64679,55 +64778,39 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2021-03-15",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2021-03-15",
-        "rating_agency": "crisil",
-        "rating": "AA- (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA-",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
         "amount": 20000000000
       },
       {
         "rating_date": "2021-03-15",
         "rating_agency": "crisil",
-        "rating": "A1+ (Reaffirmed)",
+        "rating": "AA- (Stable/Reaffirmed)",
         "rating_details": [
           {
-            "rating": "A1+",
+            "rating": "AA-",
             "action": "Reaffirmed",
-            "outlook": null,
+            "outlook": "Stable",
             "remarks": null
           }
         ],
-        "type_of_loan": "Non Fund Based Limit",
+        "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 18000000000
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2021-03-15",
+        "rating_agency": "crisil",
+        "rating": "AA- (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA-",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2021-03-15",
@@ -64744,6 +64827,22 @@
         "type_of_loan": "Non Fund Based Limit",
         "currency": "INR",
         "amount": 22000000000
+      },
+      {
+        "rating_date": "2021-03-15",
+        "rating_agency": "crisil",
+        "rating": "A1+ (Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Reaffirmed",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Fund Based Limit",
+        "currency": "INR",
+        "amount": 18000000000
       },
       {
         "rating_date": "2021-03-15",
@@ -64936,22 +65035,6 @@
       {
         "rating_date": "2025-07-03",
         "rating_agency": "icra",
-        "rating": "Withdrawn (AA+/Stable)",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture Programme",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2025-07-03",
-        "rating_agency": "icra",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -64964,6 +65047,22 @@
         "type_of_loan": "Non Convertible Debenture Programme",
         "currency": "INR",
         "amount": 11000000000
+      },
+      {
+        "rating_date": "2025-07-03",
+        "rating_agency": "icra",
+        "rating": "Withdrawn (AA+/Stable)",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture Programme",
+        "currency": "INR",
+        "amount": 0
       },
       {
         "rating_date": "2025-07-03",
@@ -65608,22 +65707,6 @@
       {
         "rating_date": "2025-10-10",
         "rating_agency": "care",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2025-10-10",
-        "rating_agency": "care",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -65636,6 +65719,22 @@
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
         "amount": 18000000000
+      },
+      {
+        "rating_date": "2025-10-10",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Long Term Bank Facilities",
+        "currency": "INR",
+        "amount": 0
       },
       {
         "rating_date": "2025-10-10",
@@ -65710,22 +65809,6 @@
       {
         "rating_date": "2025-10-10",
         "rating_agency": "care",
-        "rating": "A1+ (Assigned)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Assigned",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facilities",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2025-10-10",
-        "rating_agency": "care",
         "rating": "Withdrawn",
         "rating_details": [
           {
@@ -65738,6 +65821,22 @@
         "type_of_loan": "Short Term Bank Facilities",
         "currency": "INR",
         "amount": 0
+      },
+      {
+        "rating_date": "2025-10-10",
+        "rating_agency": "care",
+        "rating": "A1+ (Assigned)",
+        "rating_details": [
+          {
+            "rating": "A1+",
+            "action": "Assigned",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Short Term Bank Facilities",
+        "currency": "INR",
+        "amount": 10000000000
       },
       {
         "rating_date": "2025-07-04",
@@ -65770,38 +65869,6 @@
         "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
         "amount": 55000000000
-      },
-      {
-        "rating_date": "2025-07-04",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 15000000000
-      },
-      {
-        "rating_date": "2025-07-04",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 25000000000
       },
       {
         "rating_date": "2025-07-04",
@@ -65822,6 +65889,38 @@
       {
         "rating_date": "2025-07-04",
         "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 25000000000
+      },
+      {
+        "rating_date": "2025-07-04",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 15000000000
+      },
+      {
+        "rating_date": "2025-07-04",
+        "rating_agency": "care",
         "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
@@ -65881,7 +65980,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 7000000000
+        "amount": 15000000000
       },
       {
         "rating_date": "2024-07-05",
@@ -65913,7 +66012,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 15000000000
+        "amount": 7000000000
       },
       {
         "rating_date": "2024-07-05",
@@ -65950,22 +66049,6 @@
       {
         "rating_date": "2024-04-02",
         "rating_agency": "care",
-        "rating": "AA+ (Stable/Assigned)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Assigned",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Long Term Bank Facilities",
-        "currency": "INR",
-        "amount": 20000000000
-      },
-      {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
         "rating": "AA+ (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -65982,18 +66065,18 @@
       {
         "rating_date": "2024-04-02",
         "rating_agency": "care",
-        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating": "AA+ (Stable/Assigned)",
         "rating_details": [
           {
             "rating": "AA+",
-            "action": "Reaffirmed",
+            "action": "Assigned",
             "outlook": "Stable",
             "remarks": null
           }
         ],
-        "type_of_loan": "Non Convertible Debenture",
+        "type_of_loan": "Long Term Bank Facilities",
         "currency": "INR",
-        "amount": 15000000000
+        "amount": 20000000000
       },
       {
         "rating_date": "2024-04-02",
@@ -66010,6 +66093,102 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "Withdrawn",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 0
+      },
+      {
+        "rating_date": "2024-04-02",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 7000000000
       },
       {
         "rating_date": "2024-04-02",
@@ -66041,87 +66220,23 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 7000000000
+        "amount": 15000000000
       },
       {
         "rating_date": "2024-04-02",
         "rating_agency": "care",
-        "rating": "Withdrawn",
+        "rating": "A1+ (Reaffirmed)",
         "rating_details": [
           {
-            "rating": null,
-            "action": "Withdrawn",
+            "rating": "A1+",
+            "action": "Reaffirmed",
             "outlook": null,
             "remarks": null
           }
         ],
-        "type_of_loan": "Non Convertible Debenture",
+        "type_of_loan": "Short Term Bank Facilities",
         "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
-        "rating": "Withdrawn",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 0
+        "amount": 10000000000
       },
       {
         "rating_date": "2024-04-02",
@@ -66140,22 +66255,6 @@
         "amount": 12000000000
       },
       {
-        "rating_date": "2024-04-02",
-        "rating_agency": "care",
-        "rating": "A1+ (Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A1+",
-            "action": "Reaffirmed",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Short Term Bank Facilities",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
         "rating_date": "2024-03-13",
         "rating_agency": "care",
         "rating": "A1+ (Reaffirmed)",
@@ -66201,87 +66300,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 7000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Revised from AA)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 10000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Revised from AA)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Revised from AA)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Revised from AA)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
         "amount": 15000000000
-      },
-      {
-        "rating_date": "2024-03-13",
-        "rating_agency": "care",
-        "rating": "AA+ (Stable/Revised from AA)",
-        "rating_details": [
-          {
-            "rating": "AA+",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 6500000000
       },
       {
         "rating_date": "2024-03-13",
@@ -66329,7 +66348,87 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Revised from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 6500000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Revised from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Revised from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
         "amount": 25000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Revised from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2024-03-13",
+        "rating_agency": "care",
+        "rating": "AA+ (Stable/Revised from AA)",
+        "rating_details": [
+          {
+            "rating": "AA+",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 7000000000
       },
       {
         "rating_date": "2024-03-13",
@@ -66393,7 +66492,23 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 10000000000
+        "amount": 15000000000
+      },
+      {
+        "rating_date": "2023-06-15",
+        "rating_agency": "care",
+        "rating": "AA (Stable/Revised from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 3000000000
       },
       {
         "rating_date": "2023-06-15",
@@ -66410,6 +66525,54 @@
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
         "amount": 7000000000
+      },
+      {
+        "rating_date": "2023-06-15",
+        "rating_agency": "care",
+        "rating": "AA (Stable/Revised from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 25000000000
+      },
+      {
+        "rating_date": "2023-06-15",
+        "rating_agency": "care",
+        "rating": "AA (Stable/Revised from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 10000000000
+      },
+      {
+        "rating_date": "2023-06-15",
+        "rating_agency": "care",
+        "rating": "AA (Stable/Revised from AA-)",
+        "rating_details": [
+          {
+            "rating": "AA",
+            "action": "Revised",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture",
+        "currency": "INR",
+        "amount": 5000000000
       },
       {
         "rating_date": "2023-06-15",
@@ -66457,71 +66620,7 @@
         ],
         "type_of_loan": "Non Convertible Debenture",
         "currency": "INR",
-        "amount": 5000000000
-      },
-      {
-        "rating_date": "2023-06-15",
-        "rating_agency": "care",
-        "rating": "AA (Stable/Revised from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 3000000000
-      },
-      {
-        "rating_date": "2023-06-15",
-        "rating_agency": "care",
-        "rating": "AA (Stable/Revised from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
         "amount": 6500000000
-      },
-      {
-        "rating_date": "2023-06-15",
-        "rating_agency": "care",
-        "rating": "AA (Stable/Revised from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 25000000000
-      },
-      {
-        "rating_date": "2023-06-15",
-        "rating_agency": "care",
-        "rating": "AA (Stable/Revised from AA-)",
-        "rating_details": [
-          {
-            "rating": "AA",
-            "action": "Revised",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture",
-        "currency": "INR",
-        "amount": 15000000000
       },
       {
         "rating_date": "2023-06-15",

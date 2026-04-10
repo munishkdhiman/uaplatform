@@ -17,6 +17,45 @@
   box-shadow: var(--shadow-1);
 }
 
+/* ── Indicative Price Card ── */
+.priceCard {
+  border-color: var(--color-success);
+  background: linear-gradient(135deg, var(--color-bg-card) 60%, var(--color-success-dim));
+}
+.priceHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px;
+}
+.priceLabel {
+  font-family: var(--font-sans); font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.7px; color: var(--color-slate);
+}
+.priceBadge {
+  font-family: var(--font-sans); font-size: 10px; font-weight: 700;
+  padding: 2px 8px; border-radius: var(--radius-full); border: 1px solid currentColor;
+}
+.src_admin_manual    { color: var(--color-primary); background: var(--color-primary-dim); }
+.src_inhouse_trade   { color: var(--color-success);  background: var(--color-success-dim); }
+.src_gemini_scrape   { color: var(--color-accent);   background: rgba(108,92,231,0.08); }
+.src_allotment_proxy { color: #92400e; background: var(--color-warning-dim); }
+
+.priceAmount {
+  font-family: var(--font-mono); font-size: 1.8rem; font-weight: 900;
+  color: var(--color-ink); letter-spacing: -1px; line-height: 1.1;
+}
+.priceCurrency {
+  font-family: var(--font-sans); font-size: 0.8rem; font-weight: 500;
+  color: var(--color-slate); letter-spacing: 0;
+}
+.priceDisclaimer {
+  font-family: var(--font-sans); font-size: 11px; color: var(--color-slate);
+  margin: 6px 0 0; line-height: 1.5;
+}
+.priceFetchDate {
+  font-family: var(--font-mono); font-size: 10px; color: var(--color-slate);
+  margin: 4px 0 0;
+}
+
 /* ── Astro Insight ── */
 .astroCard {
   background: var(--color-primary-dim);

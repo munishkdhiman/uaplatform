@@ -3497,7 +3497,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "1992-01-10",
               "paid_up_capital": 354671100,
-              "sum_of_charges": 4620552140,
+              "sum_of_charges": 4370552140,
               "city": "New Delhi",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -6847,7 +6847,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2008-02-18",
               "paid_up_capital": 268512050,
-              "sum_of_charges": 105529600000,
+              "sum_of_charges": 107029600000,
               "city": "Mumbai",
               "active_compliance": "ACTIVE compliant",
               "cirp_status": null,
@@ -17482,9 +17482,9 @@
         "petitioner": "Rajasthan Goverment",
         "respondent": "HLL LIFECARE LIMITED",
         "court": "CJM ACJM JM Baran HQ",
-        "date": "2024-06-04",
+        "date": "2026-03-10",
         "case_status": "Pending",
-        "case_number": "Cr. Reg. Case/1098/2018",
+        "case_number": "Cr. Reg. Case /1098/2018",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -20911,6 +20911,17 @@
         "severity": "medium"
       },
       {
+        "petitioner": "HLL LIFECARE LIMITED",
+        "respondent": "Professional Impex Pvt Limited",
+        "court": "District and Session Judge, South-West DWK",
+        "date": "2025-11-20",
+        "case_status": "Disposed",
+        "case_number": "Ex.COMM /10/2025",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
         "petitioner": "THE HINDUSTAN LATEX LTD.",
         "respondent": "THE LABOUR COURT, KOLLAM",
         "court": "High Court of Kerala",
@@ -21667,12 +21678,6 @@
         "refYear": "2025",
         "peers": [
           {
-            "cin": "L74999MH2018PLC316288",
-            "legalName": "RAYMOND LIFESTYLE LIMITED",
-            "revenue": 46812800000,
-            "city": "AURANGABAD"
-          },
-          {
             "cin": "U25193KL1966GOI002621",
             "legalName": "HLL LIFECARE LIMITED",
             "revenue": 44695100000,
@@ -21695,6 +21700,12 @@
             "legalName": "HINDUSTAN SYRINGES AND MEDICAL DEVICES LIMITED",
             "revenue": 8400265000,
             "city": "NEW DELHI"
+          },
+          {
+            "cin": "U33112KL1985PTC004531",
+            "legalName": "TERUMO PENPOL PRIVATE LIMITED",
+            "revenue": 7327260000,
+            "city": "THIRUVANANTHAPURAM"
           }
         ],
         "benchMarks": [
@@ -21712,17 +21723,17 @@
             "trade_payable_days": 0,
             "cash_conversion_cycle": 210.14000000000001,
             "debt_by_equity": 0.22,
-            "median_revenue": 255.821,
+            "median_revenue": 234.25615,
             "median_revenue_growth": 7.75,
             "median_net_margin": 5.15,
-            "median_ebitda_margin": 9.74,
-            "median_return_on_equity": 11.614999999999998,
+            "median_ebitda_margin": 9.97,
+            "median_return_on_equity": 11.95,
             "median_sales_by_net_fixed_assets": 3.99,
             "median_inventory_holding_period": 72.065,
-            "median_debtor_days_outstanding": 54.885,
+            "median_debtor_days_outstanding": 60.58,
             "median_trade_payable_days": 33.66,
-            "median_cash_conversion_cycle": 89.84,
-            "median_debt_by_equity": 0.27
+            "median_cash_conversion_cycle": 93.05,
+            "median_debt_by_equity": 0.32
           },
           {
             "year": "2024",
@@ -21738,17 +21749,17 @@
             "trade_payable_days": 0,
             "cash_conversion_cycle": 176.59,
             "debt_by_equity": 0.38,
-            "median_revenue": 196.5945,
-            "median_revenue_growth": 6.609999999999999,
-            "median_net_margin": 5.3100000000000005,
-            "median_ebitda_margin": 13.235,
+            "median_revenue": 190.33245,
+            "median_revenue_growth": 4.705,
+            "median_net_margin": 5.165,
+            "median_ebitda_margin": 12.370000000000001,
             "median_return_on_equity": 12.345,
             "median_sales_by_net_fixed_assets": 4.355,
             "median_inventory_holding_period": 62.230000000000004,
-            "median_debtor_days_outstanding": 57.545,
+            "median_debtor_days_outstanding": 59.61,
             "median_trade_payable_days": 37.015,
             "median_cash_conversion_cycle": 91.58499999999998,
-            "median_debt_by_equity": 0.25
+            "median_debt_by_equity": 0.33999999999999997
           },
           {
             "year": "2023",
@@ -21766,15 +21777,15 @@
             "debt_by_equity": 0,
             "median_revenue": 190.472,
             "median_revenue_growth": 13.305,
-            "median_net_margin": 6.37,
-            "median_ebitda_margin": 12.95,
+            "median_net_margin": 5.65,
+            "median_ebitda_margin": 12.715,
             "median_return_on_equity": 12.684999999999999,
-            "median_sales_by_net_fixed_assets": 4.27,
+            "median_sales_by_net_fixed_assets": 4.03,
             "median_inventory_holding_period": 64.555,
             "median_debtor_days_outstanding": 56.2,
-            "median_trade_payable_days": 35.83,
+            "median_trade_payable_days": 34.265,
             "median_cash_conversion_cycle": 86.91,
-            "median_debt_by_equity": 0.26
+            "median_debt_by_equity": 0.29000000000000004
           },
           {
             "year": "2022",
@@ -21790,15 +21801,15 @@
             "trade_payable_days": 9,
             "cash_conversion_cycle": 18.77,
             "debt_by_equity": 0,
-            "median_revenue": 165.7456,
-            "median_revenue_growth": 25.745,
-            "median_net_margin": 4.275,
+            "median_revenue": 159.2654,
+            "median_revenue_growth": 27.78,
+            "median_net_margin": 4.395,
             "median_ebitda_margin": 11.955,
             "median_return_on_equity": 11.57,
-            "median_sales_by_net_fixed_assets": 4.05,
+            "median_sales_by_net_fixed_assets": 3.74,
             "median_inventory_holding_period": 67.11500000000001,
-            "median_debtor_days_outstanding": 60.644999999999996,
-            "median_trade_payable_days": 39.905,
+            "median_debtor_days_outstanding": 58.825,
+            "median_trade_payable_days": 37.475,
             "median_cash_conversion_cycle": 84.47,
             "median_debt_by_equity": 0.45
           }

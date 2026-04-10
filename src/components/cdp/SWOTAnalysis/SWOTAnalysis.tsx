@@ -43,27 +43,38 @@ const DEFAULT_SWOT: SWOTData = {
 export function SWOTAnalysis({ swot = DEFAULT_SWOT }: { swot?: SWOTData | null }) {
   if (!swot) return null;
 
+  // Guard every field — ai_swot from overrides may be partial
+  const strengths     = swot.strengths     ?? [];
+  const weaknesses    = swot.weaknesses    ?? [];
+  const opportunities = swot.opportunities ?? [];
+  const threats       = swot.threats       ?? [];
+
+  // Show default if all are empty (no override yet)
+  const empty = strengths.length === 0 && weaknesses.length === 0 &&
+                opportunities.length === 0 && threats.length === 0;
+  const data = empty ? DEFAULT_SWOT : { strengths, weaknesses, opportunities, threats };
+
   return (
     <div className={styles.swotGrid} id="swot-analysis">
       
       <div className={`${styles.swotBox} ${styles.strengths}`}>
         <h4 className={styles.boxTitle}><span className={styles.icon}>+</span> Strengths</h4>
-        <ul className={styles.list}>{swot.strengths.map((item, i) => <li key={i}>{item}</li>)}</ul>
+        <ul className={styles.list}>{data.strengths.map((item, i) => <li key={i}>{item}</li>)}</ul>
       </div>
 
       <div className={`${styles.swotBox} ${styles.weaknesses}`}>
         <h4 className={styles.boxTitle}><span className={styles.icon}>−</span> Weaknesses</h4>
-        <ul className={styles.list}>{swot.weaknesses.map((item, i) => <li key={i}>{item}</li>)}</ul>
+        <ul className={styles.list}>{data.weaknesses.map((item, i) => <li key={i}>{item}</li>)}</ul>
       </div>
 
       <div className={`${styles.swotBox} ${styles.opportunities}`}>
         <h4 className={styles.boxTitle}><span className={styles.icon}>💡</span> Opportunities</h4>
-        <ul className={styles.list}>{swot.opportunities.map((item, i) => <li key={i}>{item}</li>)}</ul>
+        <ul className={styles.list}>{data.opportunities.map((item, i) => <li key={i}>{item}</li>)}</ul>
       </div>
 
       <div className={`${styles.swotBox} ${styles.threats}`}>
         <h4 className={styles.boxTitle}><span className={styles.icon}>⚠️</span> Threats</h4>
-        <ul className={styles.list}>{swot.threats.map((item, i) => <li key={i}>{item}</li>)}</ul>
+        <ul className={styles.list}>{data.threats.map((item, i) => <li key={i}>{item}</li>)}</ul>
       </div>
 
     </div>

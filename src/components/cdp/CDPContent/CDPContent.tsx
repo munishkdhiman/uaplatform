@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect } from 'react';
 import styles from './CDPContent.module.css';
 import { BusinessSummary } from '@/components/cdp/BusinessSummary/BusinessSummary';
 import { SWOTAnalysis } from '@/components/cdp/SWOTAnalysis/SWOTAnalysis';
@@ -10,6 +11,8 @@ import { PeersSection } from '@/components/cdp/PeersSection/PeersSection';
 import { DocsSection } from '@/components/cdp/DocsSection/DocsSection';
 import { GovernanceSection } from '@/components/cdp/GovernanceSection/GovernanceSection';
 import { ChartsSection } from '@/components/cdp/ChartsSection/ChartsSection';
+import { NewsSection } from '@/components/cdp/NewsSection/NewsSection';
+import { IPOTrackerTab } from '@/components/cdp/IPOTrackerTab/IPOTrackerTab';
 import { SectionBlock } from '@/components/cdp/SectionBlock/SectionBlock';
 import type { DirectorCard, Highlight } from '@/lib/probeMapper';
 import type { ProbeData } from '@/lib/probeTypes';
@@ -24,19 +27,47 @@ interface CDPContentProps {
 }
 
 export function CDPContent({ data, active, past, highlights, userTier }: CDPContentProps) {
+  const cin = data.company.cin;
+  const companyName = data.company.legal_name || cin;
+
+  // Track initial render (Overview)
+  useEffect(() => {
+    fetch('/api/analytics/track', {
+      method: 'POST',
+      body: JSON.stringify({ cin, companyName, tab: 'Overview' })
+    }).catch(console.error);
+  }, [cin, companyName]);
+
+  const trackTab = (tab: string) => {
+    fetch('/api/analytics/track', {
+      method: 'POST',
+      body: JSON.stringify({ cin, companyName, tab })
+    }).catch(console.error);
+  };
+
+  const NavLink = ({ href, label, isActive = false }: { href: string; label: string; isActive?: boolean }) => (
+    <li>
+      <a href={href} className={isActive ? styles.active : ''} onClick={() => trackTab(label)}>
+        {label}
+      </a>
+    </li>
+  );
+
   return (
     <div className={styles.wrapper}>
       {/* Sticky Navigation */}
       <nav className={styles.mainNav}>
         <div className={styles.navContainer}>
           <ul className={styles.navLinks}>
-            <li><a href="#overview" className={styles.active}>Overview</a></li>
-            <li><a href="#financials">Financials</a></li>
-            <li><a href="#governance">Governance</a></li>
-            <li><a href="#cap-table">Cap Table</a></li>
-            <li><a href="#charts">Charts & Ratios</a></li>
-            <li><a href="#peers">Peers</a></li>
-            <li><a href="#documents">Docs & Filings</a></li>
+            <NavLink href="#overview" label="Overview" isActive />
+            <NavLink href="#ipo-tracker" label="IPO Tracker" />
+            <NavLink href="#financials" label="Financials" />
+            <NavLink href="#governance" label="Governance" />
+            <NavLink href="#cap-table" label="Cap Table" />
+            <NavLink href="#charts" label="Charts & Ratios" />
+            <NavLink href="#peers" label="Peers" />
+            <NavLink href="#news" label="News" />
+            <NavLink href="#documents" label="Docs & Filings" />
           </ul>
         </div>
       </nav>
@@ -53,9 +84,9 @@ export function CDPContent({ data, active, past, highlights, userTier }: CDPCont
               <BusinessSummary data={data} highlights={highlights} active={active} past={past} userTier={userTier} />
             </div>
 
-            {/* ── SWOT ── lives after overview, outside its card */}
-            <SectionBlock id="swot" eyebrow="Strategic Analysis" title="SWOT Analysis" accent="secondary">
-              <SWOTAnalysis />
+            {/* ── IPO Tracker ── */}
+            <SectionBlock id="ipo-tracker" eyebrow="IPO Pipeline" title="IPO Tracker" accent="primary">
+              <IPOTrackerTab data={data} userTier={userTier} />
             </SectionBlock>
 
             {/* ── Financials ── */}
@@ -75,7 +106,7 @@ export function CDPContent({ data, active, past, highlights, userTier }: CDPCont
 
             {/* ── Governance ── */}
             <SectionBlock id="governance" eyebrow="Regulatory & Legal" title="Governance & Compliance" accent="tertiary">
-              <GovernanceSection data={data} />
+              <GovernanceSection data={data} userTier={userTier} />
             </SectionBlock>
 
             {/* ── Cap Table ── */}
@@ -85,12 +116,17 @@ export function CDPContent({ data, active, past, highlights, userTier }: CDPCont
 
             {/* ── Peers ── */}
             <SectionBlock id="peers" eyebrow="Industry Benchmarking" title="Peer Comparison" accent="tertiary">
-              <PeersSection />
+              <PeersSection data={data} />
+            </SectionBlock>
+
+            {/* ── News ── */}
+            <SectionBlock id="news" eyebrow="Market Sentiments" title="Latest News" accent="primary">
+              <NewsSection data={data} />
             </SectionBlock>
 
             {/* ── Docs & Filings ── */}
             <SectionBlock id="documents" eyebrow="MCA Filings" title="Documents & Filings" accent="success">
-              <DocsSection />
+              <DocsSection data={data} userTier={userTier} />
             </SectionBlock>
 
           </div>

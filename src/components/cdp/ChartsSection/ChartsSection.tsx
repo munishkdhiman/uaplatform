@@ -11,6 +11,9 @@ import { getFilteredFinancials, hasConsolidated, type FinancialNature } from '@/
 import type { ProbeData } from '@/lib/probeTypes';
 import type { UserTier } from '@/lib/auth-types';
 
+import { OcfPatChart } from '@/components/cdp/_charts/OcfPatChart';
+import { McapEbitdaCard } from '@/components/cdp/_charts/McapEbitdaCard';
+
 // Inline RatiosTable import to avoid separate file
 const RatiosTable = require('../FinancialsTab/RatiosTable').RatiosTable;
 
@@ -28,6 +31,17 @@ export function ChartsSection({ data, userTier }: ChartsSectionProps) {
   return (
     <div>
       <div className={styles.chartGrid}>
+        
+        {/* New EV/EBITDA Numeric Block */}
+        <div style={{ gridColumn: '1 / -1', marginBottom: 'var(--space-4)' }}>
+           <McapEbitdaCard data={data} />
+        </div>
+
+        <div className={styles.chartCard} style={{ gridColumn: 'span 2' }}>
+          <h3 className={styles.chartTitle}>OCF vs PAT Ratio</h3>
+          <div className={styles.chartArea}><OcfPatChart financials={filteredYears} /></div>
+        </div>
+
         <div className={styles.chartCard}>
           <h3 className={styles.chartTitle}>Revenue & Profit Trend</h3>
           <div className={styles.chartArea}><RevenueProfitChart financials={filteredYears} /></div>

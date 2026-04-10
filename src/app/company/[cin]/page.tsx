@@ -1,6 +1,13 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import styles from './page.module.css';
+
+// Always re-render from disk — never serve a cached version.
+// This ensures that admin overrides (indicative price, SWOT, etc.) are
+// immediately visible on the CDP without any cache invalidation step.
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
 
 import { auth } from '@/auth';
 import { getCompanyByCin } from '@/lib/companyDataLoader';
@@ -24,6 +31,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function CompanyPage({ params }: Props) {
+  // Force no-cache headers so browser/CDN never serves stale HTML
+  await headers(); // accessing headers opts the page out of static caching
+
   const { cin } = await params;
   const data = getCompanyByCin(cin);
   if (!data) notFound();
@@ -38,7 +48,7 @@ export default async function CompanyPage({ params }: Props) {
 
   return (
     <div className={styles.page}>
-      <IdentityBar data={identityBar} userTier={userTier} />
+      <IdentityBar data={identityBar} userTier={userTier} indicativePrice={data.indicative_price} />
       <CDPContent data={data} active={active} past={past} highlights={highlights} userTier={userTier} />
     </div>
   );

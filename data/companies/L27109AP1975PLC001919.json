@@ -2836,7 +2836,7 @@
               "legal_name": "RAPIDTRON ELECTRONIKA PRIVATE LIMITED",
               "company_status": "ACTIVE",
               "incorporation_date": "2019-04-25",
-              "paid_up_capital": 25000000,
+              "paid_up_capital": 34810000,
               "sum_of_charges": 77300000,
               "city": "Rangareddy",
               "active_compliance": null,
@@ -19312,10 +19312,10 @@
       {
         "petitioner": "PENNAR INDUSTRIES LIMITED",
         "respondent": "Ms Laxmi Nirmal Pratishthans",
-        "court": "Civil  Court Senior Division, Aurangabad",
-        "date": "2023-10-25",
+        "court": "Civil Court Senior Division, Aurangabad",
+        "date": "2026-01-29",
         "case_status": "Pending",
-        "case_number": "Spl .Dkst/9/2021",
+        "case_number": "Spl .Dkst /9/2021",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Enforcement of Orders",
         "severity": "medium"
@@ -19597,11 +19597,33 @@
       },
       {
         "petitioner": "PENNAR INDUSTRIES LIMITED",
+        "respondent": "M/s Novateck and another, Shivaaji",
+        "court": "Sr. Civil Courts, Sangareddy",
+        "date": "2026-04-06",
+        "case_status": "Pending",
+        "case_number": "OS /94/2021",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "PENNAR INDUSTRIES LIMITED",
         "respondent": "C.M. Mohan Reddy",
         "court": "Sr. Civil Courts, Zaheerabad",
         "date": "2020-03-14",
         "case_status": "Pending",
         "case_number": "OS /1/2020",
+        "case_type": "Cases Filed By This Corporate",
+        "case_category": "Others",
+        "severity": "low"
+      },
+      {
+        "petitioner": "PENNAR INDUSTRIES LIMITED",
+        "respondent": "Shameer Engineering Welding Works",
+        "court": "Spl. JFCM for Excise Cases Hyderabad - MSJ",
+        "date": "2026-04-08",
+        "case_status": "Pending",
+        "case_number": "CC.NI /17134/2022",
         "case_type": "Cases Filed By This Corporate",
         "case_category": "Others",
         "severity": "low"

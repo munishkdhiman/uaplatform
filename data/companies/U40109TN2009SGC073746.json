@@ -2054,45 +2054,6 @@
         ]
       },
       {
-        "pan": "AAFPR6179Q",
-        "din": "02639128",
-        "name": "GENGAMA NAIDU RAJAGOPAL",
-        "designation": "Company Secretary",
-        "din_status": null,
-        "gender": null,
-        "date_of_birth": null,
-        "age": 0,
-        "date_of_appointment": null,
-        "date_of_appointment_for_current_designation": "2010-12-07",
-        "date_of_cessation": "2011-09-30",
-        "nationality": null,
-        "dsc_status": null,
-        "dsc_expiry_date": null,
-        "father_name": null,
-        "address": {
-          "address_line1": null,
-          "address_line2": null,
-          "city": null,
-          "state": null,
-          "pincode": null,
-          "country": null
-        },
-        "association_history": [
-          {
-            "event": null,
-            "designation_after_event": "Company Secretary",
-            "event_date": "2010-12-07",
-            "filing_date": null
-          },
-          {
-            "event": null,
-            "designation_after_event": "Director",
-            "event_date": "2010-06-08",
-            "filing_date": null
-          }
-        ]
-      },
-      {
         "pan": null,
         "din": null,
         "name": "BALASUBRAMANIAN RAJESWARI",
@@ -2104,32 +2065,6 @@
         "date_of_appointment": null,
         "date_of_appointment_for_current_designation": "2021-08-05",
         "date_of_cessation": "2022-01-19",
-        "nationality": null,
-        "dsc_status": null,
-        "dsc_expiry_date": null,
-        "father_name": null,
-        "address": {
-          "address_line1": null,
-          "address_line2": null,
-          "city": null,
-          "state": null,
-          "pincode": null,
-          "country": null
-        },
-        "association_history": []
-      },
-      {
-        "pan": null,
-        "din": null,
-        "name": "KRISHNAN GOVINDAN",
-        "designation": "CFO(KMP)",
-        "din_status": null,
-        "gender": null,
-        "date_of_birth": null,
-        "age": 0,
-        "date_of_appointment": null,
-        "date_of_appointment_for_current_designation": "2015-04-30",
-        "date_of_cessation": "2015-09-30",
         "nationality": null,
         "dsc_status": null,
         "dsc_expiry_date": null,
@@ -2205,6 +2140,71 @@
             "event": null,
             "designation_after_event": "Director",
             "event_date": "2014-01-09",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": null,
+        "name": "KRISHNAN GOVINDAN",
+        "designation": "CFO(KMP)",
+        "din_status": null,
+        "gender": null,
+        "date_of_birth": null,
+        "age": 0,
+        "date_of_appointment": null,
+        "date_of_appointment_for_current_designation": "2015-04-30",
+        "date_of_cessation": "2015-09-30",
+        "nationality": null,
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": []
+      },
+      {
+        "pan": "AAFPR6179Q",
+        "din": "02639128",
+        "name": "GENGAMA NAIDU RAJAGOPAL",
+        "designation": "Company Secretary",
+        "din_status": null,
+        "gender": null,
+        "date_of_birth": null,
+        "age": 0,
+        "date_of_appointment": null,
+        "date_of_appointment_for_current_designation": "2010-12-07",
+        "date_of_cessation": "2011-09-30",
+        "nationality": null,
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Company Secretary",
+            "event_date": "2010-12-07",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2010-06-08",
             "filing_date": null
           }
         ]
@@ -53975,22 +53975,6 @@
       {
         "rating_date": "2025-06-27",
         "rating_agency": "icra",
-        "rating": "Withdrawn (A-(CE) (Stable)",
-        "rating_details": [
-          {
-            "rating": null,
-            "action": "Withdrawn",
-            "outlook": null,
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Bond Programme",
-        "currency": "INR",
-        "amount": 0
-      },
-      {
-        "rating_date": "2025-06-27",
-        "rating_agency": "icra",
         "rating": "A-(CE) (Stable/Reaffirmed)",
         "rating_details": [
           {
@@ -54003,6 +53987,22 @@
         "type_of_loan": "Non Convertible Bond Programme",
         "currency": "INR",
         "amount": 991700000
+      },
+      {
+        "rating_date": "2025-06-27",
+        "rating_agency": "icra",
+        "rating": "Withdrawn (A-(CE) (Stable)",
+        "rating_details": [
+          {
+            "rating": null,
+            "action": "Withdrawn",
+            "outlook": null,
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Bond Programme",
+        "currency": "INR",
+        "amount": 0
       },
       {
         "rating_date": "2024-06-28",
@@ -54146,39 +54146,23 @@
         ],
         "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
         "currency": "INR",
+        "amount": 161400000
+      },
+      {
+        "rating_date": "2021-06-11",
+        "rating_agency": "brickwork",
+        "rating": "A (CE) (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A(CE)",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
+        "currency": "INR",
         "amount": 2682000000
-      },
-      {
-        "rating_date": "2021-06-11",
-        "rating_agency": "brickwork",
-        "rating": "A (CE) (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A(CE)",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
-        "currency": "INR",
-        "amount": 612400000
-      },
-      {
-        "rating_date": "2021-06-11",
-        "rating_agency": "brickwork",
-        "rating": "A (CE) (Stable/Reaffirmed)",
-        "rating_details": [
-          {
-            "rating": "A(CE)",
-            "action": "Reaffirmed",
-            "outlook": "Stable",
-            "remarks": null
-          }
-        ],
-        "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
-        "currency": "INR",
-        "amount": 148000000
       },
       {
         "rating_date": "2021-06-11",
@@ -54210,7 +54194,23 @@
         ],
         "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
         "currency": "INR",
-        "amount": 161400000
+        "amount": 148000000
+      },
+      {
+        "rating_date": "2021-06-11",
+        "rating_agency": "brickwork",
+        "rating": "A (CE) (Stable/Reaffirmed)",
+        "rating_details": [
+          {
+            "rating": "A(CE)",
+            "action": "Reaffirmed",
+            "outlook": "Stable",
+            "remarks": null
+          }
+        ],
+        "type_of_loan": "Non Convertible Debenture/Bond (Long Term)",
+        "currency": "INR",
+        "amount": 612400000
       }
     ],
     "credit_rating_rationale": [

@@ -1,6 +1,5 @@
 'use client';
 
-import { useState } from 'react';
 import styles from './FinancialsTab.module.css';
 import { PnLTable } from './PnLTable';
 import { BalanceSheetTable } from './BalanceSheetTable';
@@ -15,7 +14,6 @@ import { CashFlowChart } from '@/components/cdp/_charts/CashFlowChart';
 import { SubSection } from '@/components/cdp/SectionBlock/SectionBlock';
 import {
   getFilteredFinancials,
-  hasConsolidated,
   hasNegativeReserves,
   type FinancialNature,
 } from '@/lib/probeMapper';
@@ -28,10 +26,9 @@ interface FinancialsTabProps {
 }
 
 export function FinancialsTab({ data, userTier }: FinancialsTabProps) {
-  const [nature, setNature] = useState<FinancialNature>('STANDALONE');
+  const nature: FinancialNature = 'STANDALONE';
   const financials = data.financials ?? [];
 
-  const hasConsolidatedData = hasConsolidated(financials);
   const allFilteredYears = getFilteredFinancials(financials, nature);
 
   const canSeeFullHistory = userTier === 'premium';
@@ -40,27 +37,6 @@ export function FinancialsTab({ data, userTier }: FinancialsTabProps) {
 
   return (
     <div className={styles.wrapper} id="financials-block">
-
-      {/* Standalone / Consolidated Toggle */}
-      <div className={styles.toggle}>
-        <button
-          id="fin-toggle-standalone"
-          className={`${styles.toggleBtn} ${nature === 'STANDALONE' ? styles.toggleActive : ''}`}
-          onClick={() => setNature('STANDALONE')}
-        >
-          Standalone
-        </button>
-        <button
-          id="fin-toggle-consolidated"
-          className={`${styles.toggleBtn} ${nature === 'CONSOLIDATED' ? styles.toggleActive : ''}`}
-          onClick={() => setNature('CONSOLIDATED')}
-          disabled={!hasConsolidatedData}
-          title={hasConsolidatedData ? '' : 'Consolidated data not available'}
-        >
-          Consolidated
-          {!hasConsolidatedData && <span className={styles.naTag}>N/A</span>}
-        </button>
-      </div>
 
       {negReserves && (
         <AlertBanner
@@ -77,10 +53,45 @@ export function FinancialsTab({ data, userTier }: FinancialsTabProps) {
         </div>
       )}
 
+      {/* ── Financial Parameters block ── */}
+      <div style={{ display: 'flex', gap: 'var(--space-4)', margin: 'var(--space-6) 0', flexWrap: 'wrap' }}>
+        <div style={{ flex: '1 1 200px', background: 'var(--color-bg-primary)', padding: 'var(--space-4)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--color-border)' }}>
+          <div style={{ fontSize: '0.8rem', color: 'var(--color-slate)', textTransform: 'uppercase', marginBottom: 'var(--space-2)' }}>Total Employees</div>
+          <div style={{ fontSize: '1.25rem', fontWeight: 600 }}>{data.key_indicators.employee_count ? data.key_indicators.employee_count.toLocaleString() : 'N/A'}</div>
+        </div>
+        <div style={{ flex: '1 1 200px', background: 'var(--color-bg-primary)', padding: 'var(--space-4)', borderRadius: 'var(--radius-sm)', border: '1px solid var(--color-border)' }}>
+          <div style={{ fontSize: '0.8rem', color: 'var(--color-slate)', textTransform: 'uppercase', marginBottom: 'var(--space-2)' }}>CSR Expenditure</div>
+          <div style={{ fontSize: '1.25rem', fontWeight: 600 }}>{(data as any).csr_expenditure ? `₹${(data as any).csr_expenditure}` : 'Not Specified'}</div>
+        </div>
+      </div>
+
       {filteredYears.length === 0 ? (
         <div className={styles.empty}>No financial data available for {nature.toLowerCase()} statements.</div>
       ) : (
         <div className={styles.tableStack}>
+          
+          {/* OCF/PAT Quality Signal */}
+          {(() => {
+            const latest = filteredYears[0];
+            const ocf = latest?.cash_flow?.cash_flows_from_used_in_operating_activities;
+            const pat = latest?.pnl?.lineItems?.profit_after_tax;
+            
+            if (ocf === undefined || ocf === null) {
+               return (
+                  <div className={styles.empty} style={{ margin: 'var(--space-4) 0', background: 'var(--color-slate-dim)' }}>
+                     ℹ Cash Flow Statement not filed for latest year.
+                  </div>
+               )
+            }
+            if (ocf > 0 && typeof pat === 'number' && pat < 0) {
+               return (
+                  <div style={{ padding: 'var(--space-4)', background: 'var(--color-success-dim)', color: 'var(--color-success-dark)', borderLeft: '4px solid var(--color-success)', margin: 'var(--space-4) 0', borderRadius: 'var(--radius-sm)' }}>
+                     <strong>Positive Signal:</strong> Strong Operating Cash Flow (₹{ocf.toLocaleString('en-IN')}) despite reporting net losses. Core operations are generating cash.
+                  </div>
+               )
+            }
+            return null;
+          })()}
 
           <SubSection title="Profit & Loss Statement">
             <div className={styles.tableScroll}>

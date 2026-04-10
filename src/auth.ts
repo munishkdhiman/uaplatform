@@ -88,7 +88,11 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   session: { strategy: 'jwt' },
 
   callbacks: {
-    async jwt({ token, user, account }) {
+    async jwt({ token, user, account, trigger, session }) {
+      if (trigger === 'update') {
+        if (session?.tier) token.tier = session.tier;
+        if (session?.role) token.role = session.role;
+      }
       if (user) {
         token.id = user.id;
         token.tier = user.tier;

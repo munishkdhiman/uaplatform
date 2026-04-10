@@ -1,7 +1,7 @@
 {
   "metadata": {
     "api_version": "1.3",
-    "last_updated": "2026-03-30",
+    "last_updated": "2026-04-09",
     "identifier_changed": false
   },
   "data": {
@@ -814,45 +814,6 @@
         ]
       },
       {
-        "pan": null,
-        "din": "10908926",
-        "name": "BANKIM CHANDRA SHAH",
-        "designation": "Director",
-        "din_status": "Approved",
-        "gender": "Male",
-        "date_of_birth": "1977-05-18",
-        "age": 49,
-        "date_of_appointment": "2025-01-22",
-        "date_of_appointment_for_current_designation": "2025-05-21",
-        "date_of_cessation": null,
-        "nationality": "India",
-        "dsc_status": null,
-        "dsc_expiry_date": null,
-        "father_name": null,
-        "address": {
-          "address_line1": null,
-          "address_line2": null,
-          "city": null,
-          "state": null,
-          "pincode": null,
-          "country": null
-        },
-        "association_history": [
-          {
-            "event": null,
-            "designation_after_event": "Director",
-            "event_date": "2025-05-21",
-            "filing_date": null
-          },
-          {
-            "event": null,
-            "designation_after_event": "Additional Director",
-            "event_date": "2025-01-22",
-            "filing_date": null
-          }
-        ]
-      },
-      {
         "pan": "AFDPG0773Q",
         "din": "09136934",
         "name": "YOGESH GUPTA",
@@ -887,6 +848,78 @@
             "event": null,
             "designation_after_event": "Additional Director",
             "event_date": "2022-05-11",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "11632491",
+        "name": "KUSHAL MUKHERJEE",
+        "designation": "Additional Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1988-11-27",
+        "age": 38,
+        "date_of_appointment": "2026-03-31",
+        "date_of_appointment_for_current_designation": "2026-03-31",
+        "date_of_cessation": null,
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2026-03-31",
+            "filing_date": null
+          }
+        ]
+      },
+      {
+        "pan": null,
+        "din": "10908926",
+        "name": "BANKIM CHANDRA SHAH",
+        "designation": "Additional Director",
+        "din_status": "Approved",
+        "gender": "Male",
+        "date_of_birth": "1977-05-18",
+        "age": 49,
+        "date_of_appointment": "2025-01-22",
+        "date_of_appointment_for_current_designation": "2025-01-22",
+        "date_of_cessation": "2025-05-20",
+        "nationality": "India",
+        "dsc_status": null,
+        "dsc_expiry_date": null,
+        "father_name": null,
+        "address": {
+          "address_line1": null,
+          "address_line2": null,
+          "city": null,
+          "state": null,
+          "pincode": null,
+          "country": null
+        },
+        "association_history": [
+          {
+            "event": null,
+            "designation_after_event": "Director",
+            "event_date": "2025-05-21",
+            "filing_date": null
+          },
+          {
+            "event": null,
+            "designation_after_event": "Additional Director",
+            "event_date": "2025-01-22",
             "filing_date": null
           }
         ]
@@ -2447,7 +2480,7 @@
               "company_status": "ACTIVE",
               "incorporation_date": "2021-09-28",
               "paid_up_capital": 20299190,
-              "sum_of_charges": 80013964,
+              "sum_of_charges": 77713964,
               "city": "Bangalore",
               "active_compliance": null,
               "cirp_status": null,
@@ -3462,21 +3495,6 @@
         "network": {
           "companies": [
             {
-              "cin": "U51909KA2011PTC060489",
-              "legal_name": "FLIPKART INDIA PRIVATE LIMITED",
-              "company_status": "ACTIVE",
-              "incorporation_date": "2011-09-19",
-              "paid_up_capital": 14621818,
-              "sum_of_charges": 66077742,
-              "city": "Devarabeesanahalli Village Bengaluru",
-              "active_compliance": "ACTIVE compliant",
-              "cirp_status": null,
-              "designation": "Director",
-              "date_of_appointment": "2025-01-22",
-              "date_of_appointment_for_current_designation": "2025-05-21",
-              "date_of_cessation": null
-            },
-            {
               "cin": "U74999KA2018PTC114121",
               "legal_name": "EXMYN BRANDS PRIVATE LIMITED",
               "company_status": "ACTIVE",
@@ -3504,6 +3522,46 @@
               "designation": "Director",
               "date_of_appointment": "2025-03-27",
               "date_of_appointment_for_current_designation": "2025-09-19",
+              "date_of_cessation": null
+            },
+            {
+              "cin": "U51909KA2011PTC060489",
+              "legal_name": "FLIPKART INDIA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2011-09-19",
+              "paid_up_capital": 14621818,
+              "sum_of_charges": 66077742,
+              "city": "Devarabeesanahalli Village Bengaluru",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2025-01-22",
+              "date_of_appointment_for_current_designation": "2025-01-22",
+              "date_of_cessation": "2025-05-20"
+            }
+          ],
+          "llps": []
+        }
+      },
+      {
+        "name": "KUSHAL MUKHERJEE",
+        "pan": null,
+        "din": "11632491",
+        "network": {
+          "companies": [
+            {
+              "cin": "U51909KA2011PTC060489",
+              "legal_name": "FLIPKART INDIA PRIVATE LIMITED",
+              "company_status": "ACTIVE",
+              "incorporation_date": "2011-09-19",
+              "paid_up_capital": 14621818,
+              "sum_of_charges": 66077742,
+              "city": "Devarabeesanahalli Village Bengaluru",
+              "active_compliance": "ACTIVE compliant",
+              "cirp_status": null,
+              "designation": "Additional Director",
+              "date_of_appointment": "2026-03-31",
+              "date_of_appointment_for_current_designation": "2026-03-31",
               "date_of_cessation": null
             }
           ],
@@ -7833,12 +7891,138 @@
         "exemption_status_edli": "UNEXEMPTED",
         "exemption_status_pension": "UNEXEMPTED",
         "exemption_status_pf": "UNEXEMPTED",
-        "latest_wage_month": "AUG-25",
+        "latest_wage_month": "FEB-26",
         "latest_date_of_credit": null,
-        "no_of_employees": 8220,
-        "amount": 36708692,
+        "no_of_employees": 12313,
+        "amount": 51825250,
         "payment_timeliness": "Payment After Due Date in last 12 Months.",
         "filing_details": [
+          {
+            "wage_month": "FEB-26",
+            "trrn": "2603248061215",
+            "date_of_credit": "2026-03-12",
+            "payment_due_date": "2026-03-15",
+            "no_of_employees": 12313,
+            "amount": 51825250,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2603248061321",
+            "date_of_credit": "2026-03-13",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 1,
+            "amount": 3822,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "JAN-26",
+            "trrn": "2602248049610",
+            "date_of_credit": "2026-02-11",
+            "payment_due_date": "2026-02-15",
+            "no_of_employees": 12303,
+            "amount": 51979914,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-25",
+            "trrn": "2601248036309",
+            "date_of_credit": "2026-01-12",
+            "payment_due_date": "2026-01-15",
+            "no_of_employees": 8291,
+            "amount": 37033435,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-25",
+            "trrn": "2512248024859",
+            "date_of_credit": "2025-12-10",
+            "payment_due_date": "2025-12-15",
+            "no_of_employees": 8199,
+            "amount": 36992691,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2602248057117",
+            "date_of_credit": "2026-03-13",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 1,
+            "amount": 4045,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2601248037099",
+            "date_of_credit": "2026-01-13",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 1,
+            "amount": 3898,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2511248016782",
+            "date_of_credit": "2025-11-14",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 2,
+            "amount": 7500,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "OCT-25",
+            "trrn": "2511248014733",
+            "date_of_credit": "2025-11-12",
+            "payment_due_date": "2025-11-15",
+            "no_of_employees": 8200,
+            "amount": 36876251,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2602248055769",
+            "date_of_credit": "2026-03-06",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 2,
+            "amount": 7184,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2601248037097",
+            "date_of_credit": "2026-01-13",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 1,
+            "amount": 3974,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510248007995",
+            "date_of_credit": "2025-11-12",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 8,
+            "amount": 25814,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "SEP-25",
+            "trrn": "2510248004376",
+            "date_of_credit": "2025-10-14",
+            "payment_due_date": "2025-10-15",
+            "no_of_employees": 8226,
+            "amount": 36826019,
+            "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "AUG-25",
+            "trrn": "2511248020467",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-09-15",
+            "no_of_employees": 4,
+            "amount": 15815,
+            "payment_timeliness": "Payment After Due Date"
+          },
           {
             "wage_month": "AUG-25",
             "trrn": "2482509009933",
@@ -7868,6 +8052,15 @@
           },
           {
             "wage_month": "JUL-25",
+            "trrn": "2511248020719",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-08-15",
+            "no_of_employees": 9,
+            "amount": 48179,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "JUL-25",
             "trrn": "2482508008064",
             "date_of_credit": "2025-08-18",
             "payment_due_date": "2025-08-15",
@@ -7883,6 +8076,15 @@
             "no_of_employees": 8095,
             "amount": 36509027,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-25",
+            "trrn": "2511248020365",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-07-15",
+            "no_of_employees": 9,
+            "amount": 51851,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "JUN-25",
@@ -7913,12 +8115,39 @@
           },
           {
             "wage_month": "APR-25",
+            "trrn": "2511248020465",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-05-15",
+            "no_of_employees": 1,
+            "amount": 4256,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "APR-25",
             "trrn": "2482505003626",
             "date_of_credit": "2025-05-12",
             "payment_due_date": "2025-05-15",
             "no_of_employees": 1178,
             "amount": 7932004,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "2602248055684",
+            "date_of_credit": "2026-03-06",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 1,
+            "amount": 4564,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "MAR-25",
+            "trrn": "2510248010969",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-04-15",
+            "no_of_employees": 1,
+            "amount": 4330,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "MAR-25",
@@ -7931,12 +8160,39 @@
           },
           {
             "wage_month": "FEB-25",
+            "trrn": "2602248055765",
+            "date_of_credit": "2026-03-06",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 1,
+            "amount": 4639,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "FEB-25",
+            "trrn": "2510248010604",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-03-15",
+            "no_of_employees": 1,
+            "amount": 4406,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "FEB-25",
             "trrn": "2482503003201",
             "date_of_credit": "2025-03-11",
             "payment_due_date": "2025-03-15",
             "no_of_employees": 1107,
             "amount": 7242847,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JAN-25",
+            "trrn": "2510248010803",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-02-15",
+            "no_of_employees": 1,
+            "amount": 4479,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "JAN-25",
@@ -7973,6 +8229,15 @@
             "no_of_employees": 1081,
             "amount": 7158035,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "DEC-24",
+            "trrn": "2510248010889",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2025-01-15",
+            "no_of_employees": 1,
+            "amount": 4554,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "DEC-24",
@@ -8018,6 +8283,15 @@
             "no_of_employees": 1026,
             "amount": 7024650,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "NOV-24",
+            "trrn": "2510248010794",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-12-15",
+            "no_of_employees": 2,
+            "amount": 27405,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "NOV-24",
@@ -8084,6 +8358,15 @@
           },
           {
             "wage_month": "OCT-24",
+            "trrn": "2510248010599",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-11-15",
+            "no_of_employees": 2,
+            "amount": 143100,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "OCT-24",
             "trrn": "2482507013961",
             "date_of_credit": "2025-08-13",
             "payment_due_date": "2024-11-15",
@@ -8144,6 +8427,15 @@
             "no_of_employees": 988,
             "amount": 7004161,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "SEP-24",
+            "trrn": "2510248011146",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-10-15",
+            "no_of_employees": 2,
+            "amount": 145403,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "SEP-24",
@@ -8219,6 +8511,15 @@
           },
           {
             "wage_month": "AUG-24",
+            "trrn": "2510248010598",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-09-15",
+            "no_of_employees": 2,
+            "amount": 147670,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "AUG-24",
             "trrn": "2482507013953",
             "date_of_credit": "2025-08-13",
             "payment_due_date": "2024-09-15",
@@ -8288,6 +8589,15 @@
             "no_of_employees": 955,
             "amount": 7010804,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUL-24",
+            "trrn": "2510248010596",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-08-15",
+            "no_of_employees": 2,
+            "amount": 149971,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "JUL-24",
@@ -8369,6 +8679,15 @@
             "no_of_employees": 934,
             "amount": 6943425,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "JUN-24",
+            "trrn": "2510248010790",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-07-15",
+            "no_of_employees": 2,
+            "amount": 152276,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "JUN-24",
@@ -8459,6 +8778,15 @@
             "no_of_employees": 939,
             "amount": 7039640,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "MAY-24",
+            "trrn": "2510248010595",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-06-15",
+            "no_of_employees": 2,
+            "amount": 154543,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "MAY-24",
@@ -8558,6 +8886,15 @@
             "no_of_employees": 924,
             "amount": 7257790,
             "payment_timeliness": "Paid on Time"
+          },
+          {
+            "wage_month": "APR-24",
+            "trrn": "2510248010789",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-05-15",
+            "no_of_employees": 2,
+            "amount": 156160,
+            "payment_timeliness": "Payment After Due Date"
           },
           {
             "wage_month": "APR-24",
@@ -8669,6 +9006,15 @@
           },
           {
             "wage_month": "MAR-24",
+            "trrn": "2510248011143",
+            "date_of_credit": "2025-11-28",
+            "payment_due_date": "2024-04-15",
+            "no_of_employees": 2,
+            "amount": 157752,
+            "payment_timeliness": "Payment After Due Date"
+          },
+          {
+            "wage_month": "MAR-24",
             "trrn": "2482507013941",
             "date_of_credit": "2025-08-13",
             "payment_due_date": "2024-04-15",
@@ -8756,672 +9102,6 @@
             "no_of_employees": 954,
             "amount": 7609410,
             "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482507013931",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482506012496",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 14065,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482503010936",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 2,
-            "amount": 30879,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482502011582",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482501010962",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482412011636",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482411011190",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482410011015",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482409011210",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482408011552",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 8,
-            "amount": 75148,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482404007620",
-            "date_of_credit": "2024-04-16",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "FEB-24",
-            "trrn": "2482403006441",
-            "date_of_credit": "2024-03-15",
-            "payment_due_date": "2024-03-15",
-            "no_of_employees": 961,
-            "amount": 7716808,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482507013930",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482506012495",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 14065,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482504011269",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482503010934",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 2,
-            "amount": 30879,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482502011575",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482501010957",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482412011635",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482411011189",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482410011014",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482409011207",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482408011551",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 8,
-            "amount": 75148,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482404007622",
-            "date_of_credit": "2024-04-17",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 1870,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482403001476",
-            "date_of_credit": "2024-03-14",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "JAN-24",
-            "trrn": "2482402004893",
-            "date_of_credit": "2024-02-15",
-            "payment_due_date": "2024-02-15",
-            "no_of_employees": 978,
-            "amount": 7886950,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482507013927",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482506012494",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 14065,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482503010933",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 2,
-            "amount": 30879,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482502011573",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482501010952",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482412011631",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482411011186",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482410011012",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482409011203",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482408011541",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 8,
-            "amount": 75148,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482403001456",
-            "date_of_credit": "2024-03-14",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 15,
-            "amount": 138731,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "DEC-23",
-            "trrn": "2482401004427",
-            "date_of_credit": "2024-01-13",
-            "payment_due_date": "2024-01-15",
-            "no_of_employees": 978,
-            "amount": 8006689,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482507013925",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482506012493",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 14065,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482503010930",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 2,
-            "amount": 30880,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482502011525",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482501010951",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482412011630",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482411011184",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482410011006",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482409011199",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482408011539",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 10,
-            "amount": 82647,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482403001444",
-            "date_of_credit": "2024-03-14",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 22,
-            "amount": 228577,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "NOV-23",
-            "trrn": "2482312005742",
-            "date_of_credit": "2023-12-16",
-            "payment_due_date": "2023-12-15",
-            "no_of_employees": 963,
-            "amount": 8063562,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482507013923",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482506012492",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 1,
-            "amount": 14065,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482503010926",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2,
-            "amount": 30879,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482502011520",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482501010949",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482412011614",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482411011182",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482410011005",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482409011196",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482408011538",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 10,
-            "amount": 82647,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482403001395",
-            "date_of_credit": "2024-03-14",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 26,
-            "amount": 243577,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "OCT-23",
-            "trrn": "2482311004222",
-            "date_of_credit": "2023-11-14",
-            "payment_due_date": "2023-11-15",
-            "no_of_employees": 972,
-            "amount": 8167472,
-            "payment_timeliness": "Paid on Time"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482507013920",
-            "date_of_credit": "2025-08-13",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 1,
-            "amount": 3750,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482506012477",
-            "date_of_credit": "2025-07-04",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 1,
-            "amount": 14547,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482503010917",
-            "date_of_credit": "2025-05-07",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 30879,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482502011503",
-            "date_of_credit": "2025-03-13",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 4,
-            "amount": 15000,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482501010948",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482412011612",
-            "date_of_credit": "2025-02-06",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482411011178",
-            "date_of_credit": "2024-12-10",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 1,
-            "amount": 13656,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482410010999",
-            "date_of_credit": "2024-11-04",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482409011195",
-            "date_of_credit": "2024-10-09",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 2,
-            "amount": 7500,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482408011537",
-            "date_of_credit": "2024-09-14",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 10,
-            "amount": 86322,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482403001161",
-            "date_of_credit": "2024-03-14",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 26,
-            "amount": 243578,
-            "payment_timeliness": "Payment After Due Date"
-          },
-          {
-            "wage_month": "SEP-23",
-            "trrn": "2482310005190",
-            "date_of_credit": "2023-10-14",
-            "payment_due_date": "2023-10-15",
-            "no_of_employees": 977,
-            "amount": 8088883,
-            "payment_timeliness": "Paid on Time"
           }
         ]
       }
@@ -9964,9 +9644,9 @@
         "petitioner": "Nitin Bansal",
         "respondent": "FLIPKART INDIA PRIVATE LIMITED",
         "court": "Chief Metropolitan Magistrate, Shahdara, KKD",
-        "date": "2024-11-12",
+        "date": "2026-02-26",
         "case_status": "Pending",
-        "case_number": "CT Cases/923/2024",
+        "case_number": "CT Cases /923/2024",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -9983,23 +9663,23 @@
         "severity": "medium"
       },
       {
-        "petitioner": "SENIOR LABOUR INSPECTOR 47TH CIRCLE  Advocate:  - APP, SENIOR LABOUR INSPECTOR 47TH CIRCLE",
+        "petitioner": "SENIOR LABOUR INSPECTOR 47TH CIRCLE",
         "respondent": "FLIPKART INDIA PRIVATE LIMITED",
         "court": "METROPOLITAN MAGISTRATE TRAFFIC COURT II, BENGALURU",
-        "date": "2024-03-30",
+        "date": "2026-04-06",
         "case_status": "Pending",
-        "case_number": "C.C./6146/2023",
+        "case_number": "C.C. /6146/2023",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
       },
       {
-        "petitioner": "SENIOR LABOUR INSPECTOR 47TH CIRCLE  Advocate:  - APP, SENIOR LABOUR INSPECTOR 47TH CIRCLE",
+        "petitioner": "SENIOR LABOUR INSPECTOR 47TH CIRCLE",
         "respondent": "FLIPKART INDIA PRIVATE LIMITED",
         "court": "METROPOLITAN MAGISTRATE TRAFFIC COURT II, BENGALURU",
-        "date": "2024-03-30",
+        "date": "2026-04-06",
         "case_status": "Pending",
-        "case_number": "C.C./6145/2023",
+        "case_number": "C.C. /6145/2023",
         "case_type": "Cases Filed Against This Corporate",
         "case_category": "NI Act / Company Offences",
         "severity": "medium"
@@ -12314,17 +11994,17 @@
             "trade_payable_days": 48.11,
             "cash_conversion_cycle": 14.579999999999998,
             "debt_by_equity": 2.3,
-            "median_revenue": 3077.655,
+            "median_revenue": 3248.16,
             "median_revenue_growth": 16.81,
-            "median_net_margin": -0.215,
-            "median_ebitda_margin": 0.02,
-            "median_return_on_equity": 12.84,
+            "median_net_margin": -0.47,
+            "median_ebitda_margin": -0.16,
+            "median_return_on_equity": 2.1,
             "median_sales_by_net_fixed_assets": 86.81,
             "median_inventory_holding_period": 16.075,
             "median_debtor_days_outstanding": 13.309999999999999,
-            "median_trade_payable_days": 41.51,
-            "median_cash_conversion_cycle": -5,
-            "median_debt_by_equity": 0.22
+            "median_trade_payable_days": 41.43,
+            "median_cash_conversion_cycle": -3.7399999999999984,
+            "median_debt_by_equity": 0.19
           },
           {
             "year": "2024",
@@ -12340,17 +12020,17 @@
             "trade_payable_days": 43.21,
             "cash_conversion_cycle": 22.96,
             "debt_by_equity": 0.4,
-            "median_revenue": 2434.84,
+            "median_revenue": 2899.2,
             "median_revenue_growth": 14.58,
-            "median_net_margin": 0.02,
-            "median_ebitda_margin": 0.11,
-            "median_return_on_equity": 2.93,
+            "median_net_margin": -0.38,
+            "median_ebitda_margin": 0.07,
+            "median_return_on_equity": 2.87,
             "median_sales_by_net_fixed_assets": 52.72,
             "median_inventory_holding_period": 16.16,
             "median_debtor_days_outstanding": 13.49,
-            "median_trade_payable_days": 38,
-            "median_cash_conversion_cycle": -6.319999999999997,
-            "median_debt_by_equity": 0.24
+            "median_trade_payable_days": 36.62,
+            "median_cash_conversion_cycle": -4.120000000000001,
+            "median_debt_by_equity": 0.2
           },
           {
             "year": "2023",
@@ -12366,17 +12046,17 @@
             "trade_payable_days": 54.24,
             "cash_conversion_cycle": 21.389999999999993,
             "debt_by_equity": 0.03,
-            "median_revenue": 2572.034,
-            "median_revenue_growth": 29.805,
-            "median_net_margin": -1.575,
-            "median_ebitda_margin": -0.7150000000000001,
-            "median_return_on_equity": -0.9950000000000001,
+            "median_revenue": 3271.269,
+            "median_revenue_growth": 26.29,
+            "median_net_margin": -3.415,
+            "median_ebitda_margin": -1.97,
+            "median_return_on_equity": -12.225,
             "median_sales_by_net_fixed_assets": 43.58,
             "median_inventory_holding_period": 21.935,
             "median_debtor_days_outstanding": 16.5,
-            "median_trade_payable_days": 52.155,
-            "median_cash_conversion_cycle": -8.434999999999999,
-            "median_debt_by_equity": 0.115
+            "median_trade_payable_days": 50.584999999999994,
+            "median_cash_conversion_cycle": -7.224999999999998,
+            "median_debt_by_equity": 0.015
           },
           {
             "year": "2022",
@@ -12392,17 +12072,17 @@
             "trade_payable_days": 42.05,
             "cash_conversion_cycle": 38.769999999999996,
             "debt_by_equity": 0.05,
-            "median_revenue": 1912.8095,
-            "median_revenue_growth": 36.04,
-            "median_net_margin": -2.31,
-            "median_ebitda_margin": -1.775,
-            "median_return_on_equity": -0.4650000000000001,
+            "median_revenue": 2188.2995,
+            "median_revenue_growth": 33.63,
+            "median_net_margin": -5.199999999999999,
+            "median_ebitda_margin": -2.7,
+            "median_return_on_equity": -8.629999999999999,
             "median_sales_by_net_fixed_assets": 30.33,
             "median_inventory_holding_period": 21.78,
             "median_debtor_days_outstanding": 17.52,
-            "median_trade_payable_days": 56.96,
-            "median_cash_conversion_cycle": -8.279999999999998,
-            "median_debt_by_equity": 0.035
+            "median_trade_payable_days": 48.120000000000005,
+            "median_cash_conversion_cycle": -5.550000000000004,
+            "median_debt_by_equity": 0.015
           }
         ]
       }
