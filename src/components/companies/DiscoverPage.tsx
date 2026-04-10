@@ -180,88 +180,6 @@ export function DiscoverPage({ companies, screener, news, ipoPipeline, ownership
       {/* ══ MAIN CONTENT ══ */}
       <div className={styles.w}>
 
-        {/* ── TOP BY SCORE (Market Movers analogue) ── */}
-        <div className={styles.block}>
-          <div className={styles.blockHeader}>
-            <h2 className={styles.blockTitle}>
-              <span className={styles.blockIcon}>📊</span> Top by Financial Score
-            </h2>
-            <Link href="/screener" className={styles.seeAll}>See all →</Link>
-          </div>
-
-          <div className={styles.moversTable}>
-            <div className={styles.moversHead}>
-              <span>Company</span>
-              <span>Revenue</span>
-              <span>PAT</span>
-              <span>D/E</span>
-              <span>Score</span>
-            </div>
-            {topByScore.map((r, i) => (
-              <Link key={r.cin} href={`/company/${r.cin}`} className={styles.moversRow}>
-                <span className={styles.moversRank}>{i + 1}</span>
-                <span className={styles.moversName}>
-                  <span className={styles.moversNameText}>{r.name}</span>
-                  <span className={styles.moversSector}>{r.sector}</span>
-                </span>
-                <span className={styles.moversMono}>{r.revenue}</span>
-                <span className={`${styles.moversMono} ${r.patRaw >= 0 ? styles.cg : styles.cr}`}>{r.pat}</span>
-                <span className={styles.moversMono}>{r.debtEquity != null ? `${r.debtEquity.toFixed(1)}×` : '—'}</span>
-                <span className={styles.moversScore} style={{
-                  color: r.probeScore! >= 7 ? 'var(--color-success)' : r.probeScore! >= 4 ? 'var(--color-warning)' : 'var(--color-danger)'
-                }}>
-                  {r.probeScore?.toFixed(1)}/10
-                </span>
-              </Link>
-            ))}
-            {topByScore.length === 0 && (
-              <div className={styles.emptyState}>No scored companies yet. Enrich companies from the admin panel.</div>
-            )}
-          </div>
-        </div>
-
-        {/* ── IPO PIPELINE ── */}
-        {ipoPipeline.length > 0 && (
-          <div className={styles.block}>
-            <div className={styles.blockHeader}>
-              <h2 className={styles.blockTitle}>
-                <span className={styles.blockIcon}>🚀</span> IPO Pipeline
-              </h2>
-              <Link href="/screener?ipo=filed" className={styles.seeAll}>See all →</Link>
-            </div>
-            <div className={styles.ipoGrid}>
-              {ipoPipeline.map(ipo => {
-                const { fg, bg } = ipoStatusColor(ipo.ipoStatus);
-                return (
-                  <Link key={ipo.cin} href={`/company/${ipo.cin}`} className={styles.ipoCard}>
-                    <div className={styles.ipoCardTop}>
-                      <div className={styles.ipoAvatar}>{initials(ipo.name)}</div>
-                      <span className={styles.ipoStatus} style={{ color: fg, background: bg }}>{ipo.ipoStatus}</span>
-                    </div>
-                    <div className={styles.ipoName}>{ipo.name}</div>
-                    <div className={styles.ipoMeta}>{ipo.sector ?? 'Private Company'}</div>
-                    {ipo.filingDate && (
-                      <div className={styles.ipoDate}>Filed: {new Date(ipo.filingDate).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</div>
-                    )}
-                    <div className={styles.ipoScore}>
-                      <span style={{ color: 'var(--color-text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '.06em' }}>Readiness</span>
-                      <div className={styles.ipoScoreBar}>
-                        <div className={styles.ipoScoreFill} style={{ width: `${ipo.ipoReadinessScore * 10}%`, background: fg }} />
-                      </div>
-                      <span style={{ fontFamily: 'var(--font-mono)', fontSize: '13px', color: fg }}>{ipo.ipoReadinessScore}/10</span>
-                    </div>
-                    {ipo.sebiUrl && (
-                      <a href={ipo.sebiUrl} target="_blank" rel="noopener noreferrer" className={styles.ipoSebiLink} onClick={e => e.stopPropagation()}>
-                        🏛️ SEBI Filing ↗
-                      </a>
-                    )}
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        )}
-
         {/* ── RECENTLY VIEWED ── */}
         {recentlyViewed.length > 0 && (
           <div className={styles.block}>
@@ -273,7 +191,7 @@ export function DiscoverPage({ companies, screener, news, ipoPipeline, ownership
             <div className={styles.recentList}>
               {recentlyViewed.map((r, i) => (
                 <Link key={r.cin} href={`/company/${r.cin}`} className={styles.recentRow}>
-                  <span className={styles.recentRank}>{i + 1}</span>
+                   <span className={styles.recentRank}>{i + 1}</span>
                   <div className={styles.recentAvatar}>{initials(r.name)}</div>
                   <div className={styles.recentInfo}>
                     <div className={styles.recentName}>{r.name}</div>
@@ -291,31 +209,6 @@ export function DiscoverPage({ companies, screener, news, ipoPipeline, ownership
                   </span>
                   <span className={styles.recentArrow}>→</span>
                 </Link>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {/* ── LATEST NEWS ── */}
-        {news.length > 0 && (
-          <div className={styles.block}>
-            <div className={styles.blockHeader}>
-              <h2 className={styles.blockTitle}>
-                <span className={styles.blockIcon}>📰</span> Latest Updates
-              </h2>
-            </div>
-            <div className={styles.newsList}>
-              {news.map((n, i) => (
-                <a key={i} href={n.link || '#'} target="_blank" rel="noopener noreferrer" className={styles.newsRow}>
-                  <span className={styles.newsSentiment} style={{ background: sentimentColor(n.sentiment) + '20', color: sentimentColor(n.sentiment) }}>
-                    {n.sentiment || 'Neutral'}
-                  </span>
-                  <div className={styles.newsContent}>
-                    <div className={styles.newsTitle}>{n.title}</div>
-                    <div className={styles.newsMeta}>{n.companyName} · {new Date(n.publishedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</div>
-                  </div>
-                  <span className={styles.newsArrow}>↗</span>
-                </a>
               ))}
             </div>
           </div>
@@ -416,6 +309,113 @@ export function DiscoverPage({ companies, screener, news, ipoPipeline, ownership
             ))}
           </div>
         </div>
+
+        {/* ── TOP BY SCORE (Market Movers analogue) ── */}
+        <div className={styles.block}>
+          <div className={styles.blockHeader}>
+            <h2 className={styles.blockTitle}>
+              <span className={styles.blockIcon}>📊</span> Top by Financial Score
+            </h2>
+            <Link href="/screener" className={styles.seeAll}>See all →</Link>
+          </div>
+
+          <div className={styles.moversTable}>
+             <div className={styles.moversHead}>
+                <span>Company</span>
+                <span>Revenue</span>
+                <span>PAT</span>
+                <span>D/E</span>
+                <span>Score</span>
+             </div>
+             {topByScore.map((r, i) => (
+               <Link key={r.cin} href={`/company/${r.cin}`} className={styles.moversRow}>
+                 <span className={styles.moversRank}>{i + 1}</span>
+                 <span className={styles.moversName}>
+                   <span className={styles.moversNameText}>{r.name}</span>
+                   <span className={styles.moversSector}>{r.sector}</span>
+                 </span>
+                 <span className={styles.moversMono}>{r.revenue}</span>
+                 <span className={`${styles.moversMono} ${r.patRaw >= 0 ? styles.cg : styles.cr}`}>{r.pat}</span>
+                 <span className={styles.moversMono}>{r.debtEquity != null ? `${r.debtEquity.toFixed(1)}×` : '—'}</span>
+                 <span className={styles.moversScore} style={{
+                   color: r.probeScore! >= 7 ? 'var(--color-success)' : r.probeScore! >= 4 ? 'var(--color-warning)' : 'var(--color-danger)'
+                 }}>
+                   {r.probeScore?.toFixed(1)}/10
+                 </span>
+               </Link>
+             ))}
+             {topByScore.length === 0 && (
+               <div className={styles.emptyState}>No scored companies yet. Enrich companies from the admin panel.</div>
+             )}
+          </div>
+        </div>
+
+        {/* ── IPO PIPELINE ── */}
+        {ipoPipeline.length > 0 && (
+          <div className={styles.block}>
+            <div className={styles.blockHeader}>
+              <h2 className={styles.blockTitle}>
+                <span className={styles.blockIcon}>🚀</span> IPO Pipeline
+              </h2>
+              <Link href="/screener?ipo=filed" className={styles.seeAll}>See all →</Link>
+            </div>
+            <div className={styles.ipoGrid}>
+              {ipoPipeline.map(ipo => {
+                const { fg, bg } = ipoStatusColor(ipo.ipoStatus);
+                return (
+                  <Link key={ipo.cin} href={`/company/${ipo.cin}`} className={styles.ipoCard}>
+                    <div className={styles.ipoCardTop}>
+                      <div className={styles.ipoAvatar}>{initials(ipo.name)}</div>
+                      <span className={styles.ipoStatus} style={{ color: fg, background: bg }}>{ipo.ipoStatus}</span>
+                    </div>
+                    <div className={styles.ipoName}>{ipo.name}</div>
+                    <div className={styles.ipoMeta}>{ipo.sector ?? 'Private Company'}</div>
+                    {ipo.filingDate && (
+                      <div className={styles.ipoDate}>Filed: {new Date(ipo.filingDate).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</div>
+                    )}
+                    <div className={styles.ipoScore}>
+                      <span style={{ color: 'var(--color-text-muted)', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '.06em' }}>Readiness</span>
+                      <div className={styles.ipoScoreBar}>
+                        <div className={styles.ipoScoreFill} style={{ width: `${ipo.ipoReadinessScore * 10}%`, background: fg }} />
+                      </div>
+                      <span style={{ fontFamily: 'var(--font-mono)', fontSize: '13px', color: fg }}>{ipo.ipoReadinessScore}/10</span>
+                    </div>
+                    {ipo.sebiUrl && (
+                      <a href={ipo.sebiUrl} target="_blank" rel="noopener noreferrer" className={styles.ipoSebiLink} onClick={e => e.stopPropagation()}>
+                        🏛️ SEBI Filing ↗
+                      </a>
+                    )}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* ── LATEST NEWS ── */}
+        {news.length > 0 && (
+          <div className={styles.block}>
+            <div className={styles.blockHeader}>
+              <h2 className={styles.blockTitle}>
+                <span className={styles.blockIcon}>📰</span> Latest Updates
+              </h2>
+            </div>
+            <div className={styles.newsList}>
+              {news.map((n, i) => (
+                <a key={i} href={n.link || '#'} target="_blank" rel="noopener noreferrer" className={styles.newsRow}>
+                  <span className={styles.newsSentiment} style={{ background: sentimentColor(n.sentiment) + '20', color: sentimentColor(n.sentiment) }}>
+                    {n.sentiment || 'Neutral'}
+                  </span>
+                  <div className={styles.newsContent}>
+                    <div className={styles.newsTitle}>{n.title}</div>
+                    <div className={styles.newsMeta}>{n.companyName} · {new Date(n.publishedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</div>
+                  </div>
+                  <span className={styles.newsArrow}>↗</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* ── ALL COMPANIES ── */}
         <div className={styles.block}>
