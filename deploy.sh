@@ -79,6 +79,8 @@ echo -e "${BLUE}Generating .env.local file from script credentials...${NC}"
 cat <<EOF > .env.local
 AUTH_SECRET=${AUTH_SECRET}
 NEXTAUTH_URL=${NEXTAUTH_URL}
+AUTH_URL=${NEXTAUTH_URL}
+AUTH_TRUST_HOST=true
 
 AUTH_GOOGLE_ID=${AUTH_GOOGLE_ID}
 AUTH_GOOGLE_SECRET=${AUTH_GOOGLE_SECRET}
