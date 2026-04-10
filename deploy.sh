@@ -10,7 +10,8 @@
 # ==============================================================================
 
 # ─── CORE CONFIGURATION ────────────────────────────────────────────────────────
-NEXTAUTH_URL="http://localhost:3000"  # Change to your production domain, e.g. https://example.com
+APP_PORT="3005"                       # Change this if port 3000 is already in use by another app
+NEXTAUTH_URL="http://localhost:${APP_PORT}"  # Change to your production domain if deploying live
 AUTH_SECRET="ua_platform_secret_key_32chars_dev_only" # Change to a secure random 32 character string
 
 # ─── GOOGLE OAUTH ──────────────────────────────────────────────────────────────
@@ -113,8 +114,10 @@ echo -e "${BLUE}Building Next.js Application...${NC}"
 npm run build
 
 # 6. Start / Restart PM2
-echo -e "${BLUE}Starting / Restarting application in PM2...${NC}"
-pm2 start npm --name "ua-platform" -- start || pm2 restart "ua-platform"
+echo -e "${BLUE}Starting / Restarting application in PM2 on Port ${APP_PORT}...${NC}"
+# We safely stop and delete any old versions of the process to ensure the port argument updates
+pm2 delete "ua-platform" &> /dev/null || true
+pm2 start npm --name "ua-platform" -- start -- -p ${APP_PORT}
 
 # Save PM2 process list to reload automatically on server restart
 pm2 save
