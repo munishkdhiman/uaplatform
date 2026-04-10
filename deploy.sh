@@ -107,7 +107,7 @@ echo -e "${GREEN}.env.local successfully created!${NC}"
 
 # 4. Install Dependencies
 echo -e "${BLUE}Installing Project Dependencies...${NC}"
-npm install --production=false
+npm install --legacy-peer-deps
 
 # 5. Build Next.js
 echo -e "${BLUE}Building Next.js Application...${NC}"
